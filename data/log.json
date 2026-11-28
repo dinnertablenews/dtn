@@ -5486,5 +5486,29 @@
   "publish_run": 46139763188,
   "published": "https://www.instagram.com/p/DgSUAS8EVeI/",
   "published_at": "2026-11-28T13:00:30+0000"
+ },
+ {
+  "slug": "2026-11-28-noon",
+  "date": "2026-11-28",
+  "slot": "noon",
+  "category": "Security",
+  "headline": "A ship ran the US blockade of Iran. A plane stopped it.",
+  "cluster_headline": "U.S. military says it disabled another ship that tried to breach naval blockade on Iranian ports",
+  "outlet": "PBS NewsHour",
+  "photo": false,
+  "photo_subject": null,
+  "cover_band": "5-7",
+  "publish_target": "2026-11-28T12:08-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-11-28-noon-alt",
+   "category": "World",
+   "headline": "Quebec can keep its ban on hijabs at work.",
+   "photo": false,
+   "photo_subject": null,
+   "cluster_headline": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
+   "outlet": "BBC News"
+  },
+  "note": "Rule 3: the last Good news entry is 2026-11-28-morning, the orcas, so the count is zero and this slot is not the positive one. Rule 5: noon takes the highest remaining cluster, #1, the Pacific Archer disabled while running the Iran blockade (AP x2, PBS text, The Hill RSS), Security, shielded at 5-7. It was the alternate at 2026-11-27-evening and 2026-11-28-morning and never ran, so it stays fair game. #2, Canada's Supreme Court on Bill 21, sits within one outlet, but Security and World each appear twice in the last seven days, so the tie-break gives no preference and #1 holds. Skipped under rule 1: #7, #8 and #9, the storm outages and the postponed parade, are 2026-11-26-morning's Macy's story continued; #11, lead azide, ran 2026-11-24-morning; #13, the DEA tip line, ran 2026-11-27-evening; #15, the orcas, ran this morning. Rule 2: no lead subject repeats today. Alternate: rule 8 takes the highest remaining cluster of another category, #2, the Bill 21 ruling (PBS/AP text, BBC text, AP RSS), World, not a hard story, which suits a hard primary. Photos: none on either, because the last two entries, Sheinbaum and the orca, both had photos. The outlets are not reachable from here, so the primary is written from the PBS NewsHour text and the alternate from the BBC text, with the AP text on PBS for the dissent and the override clause. Cover band rotates to 5-7 after the morning's 13-17. The primary rendered exit 0 on the first pass; the alternate took six rounds of cuts on the 8-12 and 13-17 cards, and the headline and cover question were shortened once each to hold two lines on the cover. reel.py built the primary's reel in one pass, 13.4s."
  }
 ]
