@@ -5620,5 +5620,29 @@
   "publish_run": 46328465885,
   "published": "https://www.instagram.com/p/DgWRmixGlay/",
   "published_at": "2026-11-30T01:56:33+0000"
+ },
+ {
+  "slug": "2026-11-30-morning",
+  "slot": "morning",
+  "date": "2026-11-30",
+  "category": "Culture",
+  "headline": "Mike Love of the Beach Boys died at 85. One founder is left.",
+  "cluster_headline": "Mike Love, co-founder of the Beach Boys, has died at 85",
+  "outlet": "PBS NewsHour",
+  "photo": false,
+  "photo_subject": null,
+  "cover_band": "13-17",
+  "publish_target": "2026-11-30T06:52-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-11-30-morning-alt",
+   "category": "World",
+   "headline": "Spain voted out Sánchez. The far right may help govern.",
+   "photo": true,
+   "photo_subject": "Alberto Núñez Feijóo",
+   "cluster_headline": "Conservative and far-right parties win Spain's national election, defeating Pedro Sánchez",
+   "outlet": "Axios"
+  },
+  "note": "Run fired at 05:12 CT for the 07:00 morning slot, an hour earlier than the ~06:10 the task describes. Target drawn once at 05:13 CT: 06:52. Rule 3: the last Good news entry is 2026-11-29-evening, the bee hotels, and nothing has run since, so this is not the positive slot; the count stands at 1 after this slot. Rule 4: morning takes the #1 cluster, Mike Love's death (AP RSS x2, PBS/AP text, BBC text; 3 outlets). It was last night's alternate and never ran, so it does not count as having run and rule 4 does not pass it over. Rule 1: not in the log as a run. Rule 2: lead subject Mike Love, first slot of the day. Alternate: rule 8 takes the highest remaining cluster of another category, #2, Spain's election (AP RSS, PBS/AP text; 2 outlets), World. Not in the log, no lead-subject repeat. The primary is a death, shielded at 5-7, so a non-hard alternate is the right one. Facts: the PBS/AP text for Spain was captured before the polls closed and carries no result. The result (Sanchez's concession, 133/116/52 seats with 93% counted, Vox up 19, the rent and wage figures, the Trump quote) is from the Axios item on the same story, which rank.py did not cluster with it, and from the PBS RSS summary (Feijoo to be prime minister if PP and Vox agree next month). Axios is in feeds.yaml, and the alternate is attributed to it; the PBS/AP text supplies the housing context, the 176-seat rule and the 68% turnout. The primary is written from the AP text on PBS NewsHour, with the BBC text for 1961, Jardine as the last founder, the October 11 Nashville show and the 2024 interview. Photos: the last two entries were none and the insect hotel, so a photo was allowed. None on the primary: the subject would be Mike Love on a story about his death. The alternate takes Alberto Nunez Feijoo: Commons returned ALBERTO_NUNEZ_FEIJOO.jpg (Partido Popular PP, CC0, 2773x4160, a single photograph, zoom 1.0). Cover band 13-17 after last night's 8-12. Both renders exit 0 after four rounds of cuts to the 8-12 and 13-17 scripts, why lines and Try answers on both posts; the alternate's three why_long lines were cut to sit under its 335-character summary. No GitHub MCP tool was loaded in this session, so both dispatches went through gh api, which accepted them. The clone's checked-out branch was the session branch and its local main was 50 commits stale, so the run built on a branch from origin/main and pushed HEAD to main."
  }
 ]
