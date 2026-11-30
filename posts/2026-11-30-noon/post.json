@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-30",
+  "category": "Security",
+  "outlet": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/politics/top-trump-economic-adviser-downplays-security-risk-of-huang-affair-as-nvidia-ceo-heads-to-d-c",
+  "source_domain": "pbs.org/newshour",
+  "headline": "Huang goes to Congress. Did chips reach China?",
+  "summary": "Jensen Huang meets three House committees behind closed doors on Tuesday and testifies in public to the Senate on Thursday. Nvidia's board fired him, then took him back after Trump stepped in. Lawmakers want to know what he told Alice Huang, a Megaspeed executive US officials suspect spied for China, and whether Nvidia chips got there.",
+  "cover_question": {
+    "band": "5-7",
+    "q": "Is the chip boss in trouble?"
+  },
+  "cover_answer": "He kept his job. Congress still wants answers.",
+  "table_question": "Should someone keep a job if they're the only one who can do it?",
+  "ages": {
+    "5-7": {
+      "chip": "Bring it up if it fits the day",
+      "shield": true,
+      "script": "A man who runs a big computer-chip company is going to Washington to answer questions. Chips are the brain inside a computer, and some of his aren't allowed to go to China. It's like a toy that must stay in the classroom turning up at someone's house. Nobody is hurt, and the grown-ups are sorting out how it happened.",
+      "why": "They can't follow export rules, but they know a thing that isn't allowed to leave the room. Keep it to that, and keep your voice flat.",
+      "why_long": "A five-year-old takes one vivid feature for the whole event, and here it could be 'spy', so the script never says it. It hands them a rule they know, the toy that stays in the classroom, and a chip in the wrong place. Cantor found they read your face before your words. Say it flat. Expect 'will he go to jail?' Nobody has said that."
+    },
+    "8-12": {
+      "chip": "Bring it up if it fits the day",
+      "script": "Since 2022, America's best chips can't be sold to China. Nvidia's boss, Jensen Huang, had an affair with Alice Huang, who ran a big chip buyer and who US officials suspect spied for China. Chips turned up in Shanghai. Congress is the referee: Tuesday it asks what he knew.",
+      "why": "A rule, a way round it, and a referee: a chain they can hold.",
+      "why_long": "Kids this age are working out rules and whether adults apply them evenly, so the script is a chain: a rule since 2022, a relationship that may have opened a door, chips found where they can't be. The referee gives Congress a job they recognise. Expect 'why did he get his job back?' The board changed its mind after Trump called."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Who decides if a CEO keeps his job: the board, the president, or Congress? Nvidia's board fired Jensen Huang, took him back after Trump leaned on it, and now Congress gets three days of questions. Second: Hassett says even if a few chips reached China, the US still wins. Do you buy that?",
+      "why": "A board picks its boss; a country asks what he gave away.",
+      "why_long": "A teenager can hold two true things: a board may pick its own boss, and a country may ask what that boss handed to a suspected spy. The script asks who decides, then hands them Hassett's claim that a few lost chips don't matter, to test. Expect 'why is the affair anyone's business?' Because of who officials think she worked for."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Is the chip boss in trouble?",
+        "a": "Maybe. The people who make the rules want to ask him what happened. He still has his job."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why would a girlfriend be a security problem?",
+        "a": "If she spied for China, what he told her could reach China. Nobody knows yet what that was."
+      },
+      {
+        "q": "Why did he get his job back?",
+        "a": "The board fired him, then took him back after Trump called. He said it did 'what we wanted'."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Why is his affair the government's business?",
+        "a": "Who it was with: an executive US officials suspect spied for China."
+      },
+      {
+        "q": "Can Congress fire him?",
+        "a": "No. Only its board can. Congress can grill him and write chip laws."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#JensenHuang",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 7,
+    "8-12": 12,
+    "13-17": 17
+  },
+  "caption": "He kept his job. Congress still wants answers.\n\nJensen Huang meets three House committees behind closed doors on Tuesday and testifies in public to the Senate on Thursday. Nvidia's board fired him, then took him back after Trump stepped in. Lawmakers want to know what he told Alice Huang, a Megaspeed executive US officials suspect spied for China, and whether Nvidia chips got there.\n\nSource: PBS NewsHour\n\nSwipe for what to say at age 7, at 12, and at 17.\n\nThe dinner table question: Should someone keep a job if they're the only one who can do it? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #JensenHuang #DinnerTableNews"
+}
