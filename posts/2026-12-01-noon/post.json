@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-01",
+  "category": "Economy",
+  "outlet": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china",
+  "source_domain": "pbs.org/newshour",
+  "headline": "Six new rules in China. The US warns its companies.",
+  "summary": "Three US departments told American companies on Monday that China's investment climate has seen a \"significant deterioration.\" Six new Chinese decrees could let Beijing seize a firm's assets for following US export rules, and bar its executives from leaving. Huang testifies on Nvidia's chips this week.",
+  "cover_question": {
+    "band": "5-7",
+    "q": "Can the workers come home?"
+  },
+  "cover_answer": "Usually. China's new rules could stop some of them.",
+  "table_question": "If two rule-makers disagree, whose rules do you follow?",
+  "ages": {
+    "5-7": {
+      "chip": "Bring it up if it fits the day",
+      "shield": false,
+      "script": "Lots of American companies do business in China. On Monday the US government sent them a warning note: China made six new rules that could let it keep a company's things, or stop its workers from flying home. It's like a friend's house where the rules keep changing and your toys might not come back. The grown-ups in charge are reading the rules closely.",
+      "why": "A note home, a friend's house, toys that might stay: things they know.",
+      "why_long": "A five-year-old reasons from what is in front of them, so the script turns six decrees into a friend's house where the rules change and the toys might stay. The warning note is the anchor: they know what a note home means. Expect \"will they get in trouble?\" Say the note is there so they don't."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "China wrote six new decrees. One lets it seize what a foreign company owns there if the firm follows US export rules. Another can stop its executives from leaving. So three US departments sent American firms a warning, like a note home before a field trip: the rules changed.",
+      "why": "A rule, what it costs, and a note home.",
+      "why_long": "A child this age is working out rules and whether they are fair, and this story hands them a rule that punishes obeying a different rule. The chain runs from decree to seized property to a note home they know. Expect \"so who's right?\" Say both governments think they are, so the companies are stuck."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Trump hosts Xi in Miami in two weeks and wants a stable relationship with China. So why a warning this blunt now? A State Department official says it wasn't timed to anything. Second: the decrees punish firms for obeying US law. When two laws collide, which do you follow, and who decides?",
+      "why": "Timing to test against the calendar, then a real conflict of laws.",
+      "why_long": "A teenager can hold two true things at once: a summit in two weeks and a warning that every US company in China should be concerned. The script sets \"not timed to anything\" against the calendar, then a conflict of laws with no referee. Expect \"what would you do?\" Say it depends what the company sells."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Can the workers come home?",
+        "a": "Usually. China's new rules could stop some of them from leaving, so the US sent a warning note."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why punish a company for following US rules?",
+        "a": "One decree allows it: assets can be seized for complying with foreign sanctions or export controls."
+      },
+      {
+        "q": "Will the companies leave China?",
+        "a": "The US says they may rethink their ties there. That is each company's call."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Why warn now, with Xi coming to Miami?",
+        "a": "A State Department official said the timing wasn't about Xi or Nvidia. Six decrees were."
+      },
+      {
+        "q": "Is this about Nvidia?",
+        "a": "The official said no. Huang testifies this week on chips diverted to China."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#USChina",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 7,
+    "8-12": 9,
+    "13-17": 14
+  },
+  "caption": "Usually. China's new rules could stop some of them.\n\nThree US departments told American companies on Monday that China's investment climate has seen a \"significant deterioration.\" Six new Chinese decrees could let Beijing seize a firm's assets for following US export rules, and bar its executives from leaving. Huang testifies on Nvidia's chips this week.\n\nSource: PBS NewsHour\n\nSwipe for what to say at age 7, at 9, and at 14.\n\nThe dinner table question: If two rule-makers disagree, whose rules do you follow? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #USChina #DinnerTableNews"
+}
