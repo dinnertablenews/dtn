@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-02",
+  "category": "Climate",
+  "outlet": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o",
+  "source_domain": "bbc.com",
+  "headline": "Nine inches of rain in one day. LA gets that in a year.",
+  "summary": "A slow winter storm stalled over Southern California on Tuesday. One part of Ventura County got 8.99 inches of rain in 24 hours, about what downtown Los Angeles gets in a whole year. Crews in boats and helicopters pulled people from cars and off a river island. A 72-year-old man swept from his home near Lake Sherwood is presumed dead.",
+  "cover_question": {
+    "band": "5-7",
+    "q": "Why did the cars go underwater?"
+  },
+  "cover_answer": "Too much rain, too fast. The streets filled like bathtubs.",
+  "table_question": "Big storm, school still open. Would you go, or stay home?",
+  "ages": {
+    "5-7": {
+      "chip": "Good one to bring up",
+      "shield": false,
+      "script": "A giant rainstorm sat over Los Angeles yesterday. In one place a whole year of rain fell in one day, so the streets filled up like a bathtub with the drain too small, and some cars went under. Firefighters in boats and helicopters brought people home, and two dogs too. Everyone they reached is safe, and the rain is moving away.",
+      "why": "A bathtub with the drain too small is the whole storm at this age.",
+      "why_long": "A five-year-old takes one vivid picture for the whole event, and here it is a car under water, so the script gives them a bathtub with the drain too small, then firefighters in boats to end it. They read your face, not the rain total. Expect 'could that happen to our street?' Answer with where you live and what you would do."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "A storm called an atmospheric river stalled over Ventura County and dropped 8.99 inches of rain in a day. Hillsides burned in the 2025 fires have no plants left to hold the soil, so rain turns them to mud. So the evacuation orders went to the burn scars first: a checklist that starts at the weakest spot.",
+      "why": "One chain: fire takes the plants, rain takes the hill.",
+      "why_long": "A child this age is building chains of cause and effect, and this one has three links they can hold: fire burned the plants, plants held the soil, rain moved the soil. The evacuation checklist is a rule applied in order, the thing they test adults on. Expect 'why do people live there, then?' The hills were safe before the fire."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Los Angeles told people to work from home and stay off the roads, then kept half a million kids in school. Right call? The mayor said thousands of parents had to work. Second: the mudslides hit hillsides the 2025 fires burned, and the risk lasts years. Rebuild there, or not?",
+      "why": "Two true things: parents had to work, and the roads were under water.",
+      "why_long": "A teenager can hold two true things at once: thousands of parents had to work, and the roads were under water, so keeping schools open was a choice with a cost either way. The rebuilding question asks them to weigh a risk that is not in front of them yet. Expect 'what would you have done?' Say it, then let them argue."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Why did the cars go underwater?",
+        "a": "Rain fell faster than the streets could drain it. Firefighters pulled the people out."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why did the hills slide?",
+        "a": "Fires in 2025 burned off the plants that held the soil. Bare hills slide."
+      },
+      {
+        "q": "Why did LA keep schools open?",
+        "a": "The district said many parents had to work. The mayor said stay home."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Was anyone killed?",
+        "a": "A 72-year-old man swept from his home is presumed dead. One, so far."
+      },
+      {
+        "q": "Is this climate change?",
+        "a": "The BBC says a strong El Niño fed the storm. One storm is one storm."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#LosAngeles",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 6,
+    "8-12": 9,
+    "13-17": 13
+  },
+  "caption": "Too much rain, too fast. The streets filled like bathtubs.\n\nA slow winter storm stalled over Southern California on Tuesday. One part of Ventura County got 8.99 inches of rain in 24 hours, about what downtown Los Angeles gets in a whole year. Crews in boats and helicopters pulled people from cars and off a river island. A 72-year-old man swept from his home near Lake Sherwood is presumed dead.\n\nSource: BBC News\n\nSwipe for what to say at age 6, at 9, and at 13.\n\nThe dinner table question: Big storm, school still open. Would you go, or stay home? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #LosAngeles #DinnerTableNews"
+}
