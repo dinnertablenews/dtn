@@ -5755,5 +5755,29 @@
   "publish_run": 46689710233,
   "published": "https://www.instagram.com/p/DgalR7alJ5K/",
   "published_at": "2026-12-01T18:05:27+0000"
+ },
+ {
+  "slug": "2026-12-01-evening",
+  "slot": "evening",
+  "date": "2026-12-01",
+  "category": "Government",
+  "headline": "Schumer 38, Van Hollen 12. Democrats keep their leader.",
+  "cluster_headline": "Schumer is reelected Democratic leader, defeating an insurgent challenge from Van Hollen",
+  "outlet": "PBS NewsHour",
+  "photo": true,
+  "photo_subject": "Chuck Schumer",
+  "cover_band": "8-12",
+  "publish_target": "2026-12-01T19:55-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-01-evening-alt",
+   "category": "World",
+   "headline": "Settlers set a church on fire. No arrests.",
+   "photo": false,
+   "photo_subject": null,
+   "cluster_headline": "2 churches and a monastery attacked in the West Bank as Israeli settler violence surges",
+   "outlet": "PBS NewsHour"
+  },
+  "note": "Evening 2026-12-01. Rank: #1 Schumer reelected Senate Democratic leader (AP News, Axios, PBS NewsHour, Semafor, The Hill; 5 outlets, 12 items), #2 Huang's testimony (4 outlets), #3 Supreme Court cases, #4 West Bank churches (AP, BBC, PBS; 3 outlets), #5 UN on Lebanon war crimes, #6 lawmakers on the Iowa lead azide, #11 Spain's election and Europe. Rule 3: the last Good news entry is 2026-11-29-evening, the bee hotels, and five stories have run since (Mike Love, Huang to Congress, the Davis Cup, Spain, the China warning), so this is the positive slot, and noon carried it here. Nothing in the top 15 qualifies: no science, rescue, record, recovery or win; the closest is the Netflix fine over a joke about Michelangelo's David, which is a court fine. The count carries again; tomorrow morning tries. Rule 1: #2 and #7 are 11-30-noon's Huang story moved on; #6 is 11-29-morning's lead azide story moved on; #11 ran this morning. The Schumer race only ever ran as an alternate (11-13 three times, 11-18 morning), never published, so the vote is fair game. Rule 2: lead subject Schumer and Senate Democrats; today's log has Spain's far right (morning) and the Trump administration on China (noon), so no clash. Rule 5: #1 leads #3, the next eligible cluster, by two outlets, so no diversity tie-break. Government; one Government post in the last 7 days (11-28-evening). Not a hard story, no shield. Facts from the AP text carried on PBS NewsHour (the long 'WATCH' item with the 38-12 count), plus BBC (leader since 2017, nine flipped seats, largest majority in 17 years), Axios (56 seats, first contested race in 30 years) and Semafor (King's World Series line, Daschle-Dodd 32 years ago). Photo: Chuck Schumer, Commons official portrait, public domain; the last two entries had one photo and one none, and the last three subjects were Abascal, none, Musetti. Single photograph, no photo_zoom needed. Alternate: rule 8 takes the highest remaining cluster of another category that passes 1, 2 and 6: #3 is Government, the same as the primary, so #4, the West Bank church attacks (World). Hard story, shield on the 5-7 card. Facts from the AP text on PBS NewsHour; the BBC items are RSS only. No photo: no single public subject, and the victims are churches. Cover band: the last entry with a cover_band was 5-7, so this slot is 8-12 on both posts. render.py drew 7, 8 and 15 for the primary and 6, 8 and 15 for the alternate. Render: both exit 0 after cutting the 8-12 and 13-17 scripts and Try answers to one line each; the primary cover question was shortened to two lines under a two-line headline, and the alternate headline to two lines. Reel built for the primary, 13.4s, caption 1,840 characters. Dispatch: no GitHub MCP tool is attached to this session, so commons.yml and publish.yml are dispatched with gh api, which worked at noon."
  }
 ]
