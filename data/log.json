@@ -5889,5 +5889,29 @@
   "publish_run": 47095042993,
   "published": "https://www.instagram.com/p/DgfK9Gjkacv/",
   "published_at": "2026-12-03T12:51:33+0000"
+ },
+ {
+  "slug": "2026-12-03-noon",
+  "slot": "noon",
+  "date": "2026-12-03",
+  "category": "Good news",
+  "headline": "The world's biggest animal bridge just opened near LA.",
+  "cluster_headline": "California wildlife crossing, considered the largest in the world, officially opens",
+  "outlet": "The Hill",
+  "photo": false,
+  "photo_subject": null,
+  "cover_band": "5-7",
+  "publish_target": "2026-12-03T11:51-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-03-noon-alt",
+   "category": "Government",
+   "headline": "The Army's first execution since 1961. By firing squad.",
+   "photo": false,
+   "photo_subject": null,
+   "cluster_headline": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
+   "outlet": "PBS NewsHour"
+  },
+  "note": "Noon 2026-12-03. Run fired at 10:12 CT, an hour before the task's 11:10, for the 12:00 slot. Target drawn once at 10:12 CT: 11:51. The headline set was 16 hours old (00:14Z) and the hourly fetch cron had not fired since, so the run dispatched fetch.yml first and ranked the 16:15Z pull (439 items). Rank: #1 Huang's public Senate Banking hearing (AP, Semafor, The Hill, plus two more; 5 outlets, 13 items), #2 the Fort Hood execution (The Hill, BBC, PBS, AP; 4 outlets once the Axios AR-15 item rank.py merged in is set aside), #3 the Supreme Court on AR-15 bans (AP, BBC, PBS, The Hill; 4), #4 Huang's 'willful blindness' (4), #5 the Epstein bill (4), #6 Rubio at NATO (4), #7 Huang again (3), #8 the ICE training watchdog (3, RSS only), #9 the Iowa detonation's independent result (3), #10 Huang (2), #11 the MLB lockout (2), #12 the Wallis Annenberg Wildlife Crossing opening (AP, The Hill; 2), #13 Norway ousting the Nobel Peace Prize chair (2), #14 the tech giants' encryption warning (2), #15 Nepal's flood deaths (2). Rule 3: the last Good news entry is 2026-11-29-evening, the bee hotels, and ten stories have run since, so this is the positive slot, carried from six slots already. #12 qualifies as the story: a record, the largest wildlife crossing of its kind in the world, and a win, a bridge opening. It takes the slot and the count resets. Neither article has text: The Hill returned 403 to the fetcher and the AP item is a Google News link with no article URL, so the post rests on The Hill's one-sentence RSS summary and AP's headline, as the task allows. The post says only what those say: the name, the ribbon-cutting and grand opening, over a freeway near Los Angeles, believed to be the largest of its kind in the world, animals can roam safely. It names no species, no freeway number, no cost and no date, and two Try answers say the articles don't say. Credited to The Hill, whose summary carries the name and the ceremony. Rule 1: #1, #4, #7 and #10 are 11-30-noon's Huang story moved on; #5 ran last night; #6 ran this morning; #9 is 11-29-morning's lead azide story moved on. The MLB lockout only ever ran as an alternate and stays fair game. Rule 2: today's log has Rubio; no clash with either pick. Not a hard story, no shield. Photo: commons.yml was dispatched for 'Wallis Annenberg Wildlife Crossing' and found the Wikipedia article but no infobox image, so no photo. The last two entries both had photos (the Capitol, Rubio); the positive story could have taken one anyway. Alternate: rule 8 on a positive slot takes the highest remaining cluster of any other category that passes 1, 2 and 6, which is #2, the Fort Hood execution, ahead of #3 the AR-15 arguments at the same 4 outlets on recency. Government: an appeals court, a district judge, the Supreme Court and a presidential approval. A hard story, so the 5-7 card carries the shield and the cover question is the one a child asks if they overhear it. Facts from the AP text carried on PBS NewsHour (the 10th Circuit on Wednesday overturning Judge Tony Mattivi's Monday order, 13 killed and about 30 injured in 2009, the military's first execution since 1961 and first by firing squad since World War II, Mattivi's 'nation of laws' and 'same force' lines, the appeals court's 'heinous nature' line, Trump's October approval, the cancelled livestream, the self-defence argument and the unlawful command influence claim), The Hill's RSS summaries (the emergency application to the Supreme Court late Wednesday) and AP's headline (the Army says Saturday). BBC and The Hill's own articles are RSS only. No photo: the subject is a convicted murderer facing execution, and there is no other single subject. Cover band: the last entry with a cover_band was 13-17, so this slot is 5-7 on both posts. render.py drew 7, 12 and 17 for the primary and 6, 12 and 13 for the alternate. Render: the primary passed on the second pass after the 8-12 and 13-17 scripts lost a line each and the Try answers were cut to one line; the alternate took four passes, the 8-12 script coming down from 381 to 297 characters and the 13-17 from 352 to 287, with the why lines shortened. The why_long lines were cut to sit under each post's summary. One Try answer on the primary that called Wallis Annenberg a donor was changed after the first look, since the articles do not say so, and the primary was re-rendered. Reel built for the primary, 13.4s, caption 1,848 characters. Dispatch: no GitHub MCP tool is attached to this session, so fetch.yml, commons.yml and publish.yml are dispatched with gh api, as this morning. python3 here is 3.11 without the deps; the run used python3.13."
  }
 ]
