@@ -5836,5 +5836,29 @@
   "publish_run": 46925262965,
   "published": "https://www.instagram.com/p/DgdKp-WljCJ/",
   "published_at": "2026-12-02T18:10:32+0000"
+ },
+ {
+  "slug": "2026-12-02-evening",
+  "slot": "evening",
+  "date": "2026-12-02",
+  "category": "Government",
+  "headline": "Epstein files bill: 419-9, then not one senator objected.",
+  "cluster_headline": "US Senate passes bill to compel release of more Epstein documents",
+  "outlet": "BBC News",
+  "photo": true,
+  "photo_subject": "United States Capitol",
+  "cover_band": "8-12",
+  "publish_target": "2026-12-02T20:00-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-02-evening-alt",
+   "category": "Sports",
+   "headline": "Baseball locked out its players. Opening day is in doubt.",
+   "photo": false,
+   "photo_subject": null,
+   "cluster_headline": "Hours after MLB starts lockout, union head vows players will not be bullied into salary cap",
+   "outlet": "PBS NewsHour"
+  },
+  "note": "Evening 2026-12-02. Run fired at 18:11 CT, an hour before the task's 19:10, for the 20:00 slot. Target drawn once at 18:12 CT: 20:00 exactly. The headline set was eight hours old (16:13Z) and the hourly fetch cron had not fired since, so the run dispatched fetch.yml first and ranked the 00:16Z pull (437 items). Rank: #1 the Epstein Files Transparency Act II clearing the Senate (AP, Axios, BBC, PBS, Semafor, The Hill; 6 outlets, 14 items, newest 23:45Z), #2 Lutnick's testimony moved behind closed doors (4), #3 and #6 Buffett (4, 3), #4 Rubio warning the Ukraine war could spread (4), #5 the storm (3), #7 the Iowa detonation's independent result (3), #8 Huang (3), #9 the Fort Hood execution (3), #10 the MLB lockout (3), #11 John Wayne airport (3), #12 Pressley out of hospital (3), #13 Russian strikes on Kyiv (3), #14 and #15 Huang again. Rule 3: the last Good news entry is 2026-11-29-evening, the bee hotels, and eight stories have run since, so this is the positive slot, carried from four slots already. Nothing in the top 15 qualifies as the story. The nearest are #7, the independent team confirming no toxic plume in Iowa, which is 11-29-morning's EPA result moved on and barred by rule 1, and #12, Pressley released after one night for acute severe hypertension, which is three RSS summaries with no article text about a medical scare, and calling that Good news would be the run's framing. The count carries a fifth time; tomorrow morning tries again. Rule 1: Buffett ran this morning, the storm at noon, the Huang clusters are 11-30-noon's story moved on, Lutnick only ever ran as an alternate and stays fair game. Rule 2: today's log has Buffett and the storm; no clash. Rule 5: #1 leads #2 by two outlets, the clear top story, so no tie-break. Government, the third in seven days after the ACLU suit and Schumer. A hard story: the 5-7 card carries the shield and names what Epstein did in one plain sentence. Facts from the BBC (unanimous consent on Wednesday, 419-9 in the House a day earlier, the bill's name, who may sue and over what, the original act last year, Epstein's death in jail in 2019 awaiting trial on sex-trafficking charges, more than three million documents released, the victims' claim of millions withheld, the Justice Department's two stated reasons, Lauren Bis's line and her silence on signing, Massie, Khanna, Carter). PBS NewsHour's wrap confirms it passed and the states-and-victims mechanism; AP, Axios, Semafor and The Hill are RSS only. Photo: United States Capitol, the Commons east-side photograph by Martin Falbisoner, CC BY-SA 3.0. The institution is the subject; never Epstein, and not Massie or Khanna, who share the story. The last two entries had no photo; the last three run subjects were Schumer, none, none. Both of today's alternates carried the same Capitol file and neither ran. Single photograph, no photo_zoom needed. Alternate: rule 8 takes the highest remaining cluster of another category that passes 1, 2 and 6, and the primary is a hard story, so a non-hard alternate is preferred. #2 Lutnick is Government. #4 Rubio warning that the Ukraine war could spread is the next cluster by rank but is a war story, so the run passed it for #10, the MLB lockout, Sports, which is clean at every age; Sports has run once in seven days. Facts from the AP text carried on PBS NewsHour (the lockout hours old, Meyer's quotes, the $258.2 million cap from 2028, the 15% rule, the 35 contracts, Skenes and the 11-year-olds, Carroll, 25 meetings since May, the Milwaukee-Tampa Bay World Series as the first bottom-half matchup since 1991, the 10th stoppage since 1972, opening day March 24) and the BBC (00:00 EST Wednesday, no contact with teams or facilities, Manfred's letter, the MLBPA statement, spring training Feb. 19, 1994). AP's own two items are RSS only. No photo: the story has two sides and no single subject, and the Major League Baseball infobox image is a logo. Cover band: the last entry with a cover_band was 5-7, so this slot is 8-12 on both posts. render.py drew 7, 10 and 16 for the primary and 7, 10 and 14 for the alternate. Render: the primary passed on the sixth pass after the 8-12 script came down from 448 to 290 characters and the 13-17 from 326 to 267, with every Try answer cut to one line; the alternate took five passes, the 8-12 card losing the leagues sentence to its Try answer. The why_long lines were cut to sit under each post's summary. Reel built for the primary, 13.6s, caption 1,880 characters. Dispatch: no GitHub MCP tool is attached to this session, so fetch.yml, commons.yml and publish.yml are dispatched with gh api, as at noon. python3 here is 3.11 with a broken Pillow; the run used python3.13 for render.py and reel.py."
  }
 ]
