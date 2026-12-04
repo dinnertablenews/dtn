@@ -5943,5 +5943,26 @@
   "publish_run": 47236053933,
   "published": "https://www.instagram.com/p/DggleO5GrFO/",
   "published_at": "2026-12-04T02:02:30+0000"
+ },
+ {
+  "slug": "2026-12-04-morning",
+  "slot": "morning",
+  "date": "2026-12-04",
+  "category": "Government",
+  "headline": "Trump signed the permitting bill. Build faster, sue less.",
+  "cluster_headline": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment",
+  "outlet": "PBS NewsHour",
+  "photo": true,
+  "photo_subject": "Donald Trump",
+  "cover_band": "13-17",
+  "publish_target": "2026-12-04T06:56-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-04-morning-alt",
+   "category": "World",
+   "headline": "Nobel Peace Prize chair ousted. A first in 125 years.",
+   "photo": true
+  },
+  "note": "Morning 2026-12-04. Run fired at 05:11 CT for the 07:00 slot. Target drawn once at 05:12 CT: 06:56. Headlines were the 09:43Z pull, 90 minutes old, so no fetch dispatch. Rank: #1 Huang's Senate hearing (6 outlets), #2 Trump signing the permitting bill (AP, PBS, The Hill; 3), #3 the Fort Hood execution (3), #4 the encryption warning (3), #5 Norway dropping the Nobel Peace Prize chair (AP, BBC, The Hill; 3), #6 a Democrat flipping a Minnesota House seat (2), #7 the Lutnick subpoena (2), #9 Edmundo Gonzalez back in Venezuela (2), #10 the stolen moon rover wheel (2), #12 3,000 billionaires (2), #13 Taylor Swift on AI fakes (2). Rule 3: the last Good news entry is 2026-12-03-noon and one story has run since, so this is not the positive slot; the count stands at 2 after this slot. Rule 1: #1 is 11-30-noon's story moved on, as last night's run also found; #4 ran last night. Rule 4: morning takes the top remaining cluster, #2. The permitting bill ran only as 12-02-morning's alternate, which does not count. Rule 2: today's log is empty, no clash. Category Government, the label the 12-02 alternate used. Alternate, rule 8: #3 Fort Hood is Government too, so #5, the Nobel chair, World, 3 outlets, never run. Facts: one PBS NewsHour article (the AP wire) has text for the permitting bill; The Hill's three are 403 and AP's own is empty, so their RSS summaries supplied the bill's name and the Senate's tribal tweaks, neither of which the post uses. Axios's 12-02 and 12-03 pieces in the cache supplied the 249-176 House vote, which the post also leaves out. The Nobel story is the BBC article; AP's has no text and The Hill's is 403. Photos: the last two entries ran none, so both posts take one. Primary Donald Trump, the official portrait, last used 11-27. Alternate Nobel Peace Prize, the medal, since the ousted chair is the story's loser and off limits. The alternate's first Commons run found the medal and lost a push race with the primary's; a second dispatch landed it. Cover band: the last entry was 8-12, so this slot is 13-17 on both posts. render.py drew 6, 10 and 16 for the primary and 6, 11 and 15 for the alternate. Render: the primary passed on the third pass after the 8-12 script came down from 371 to 275 characters, the 13-17 from 385 to 299, the four Try answers on those cards cut to one line each, and the 8-12 and 13-17 why_long lines cut under the 318-character summary. A fourth pass replaced the cover question, which ran three lines under a two-line headline, with a 28-character one, and the 13-17 script now opens on it. The alternate passed on the third pass with the same cuts, the 8-12 script down from 398 to 313 and the 13-17 from 343 to 290. Reel built for the primary after the final render, 13.6s, caption 1,825 characters. Dispatch: no GitHub MCP tool is attached to this session, so commons.yml and publish.yml are dispatched with gh api, as in the last runs."
  }
 ]
