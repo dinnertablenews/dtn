@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-03",
+  "category": "Technology",
+  "outlet": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
+  "source_domain": "pbs.org/newshour",
+  "headline": "AI threatens the internet's locks, the NSA warns.",
+  "summary": "The NSA said Wednesday that AI companies have found weaknesses in some of the encryption that guards the internet. Eight tech giants, from Apple to OpenAI, backed its call to move to new standards. The agency says the threat is not yet immediate or widespread. Britain's advice: keep your devices up to date.",
+  "cover_question": {
+    "band": "8-12",
+    "q": "Can a computer read my messages?"
+  },
+  "cover_answer": "Not yet. That's why they want the locks changed first.",
+  "table_question": "If you heard your lock might fail one day, would you change it today?",
+  "ages": {
+    "5-7": {
+      "chip": "Bring it up if it fits the day",
+      "script": "Your messages, and the money in your parents' bank, travel across the internet inside a kind of locked box. Some very clever computers may one day learn to pick that lock. So the people who make phones and computers are putting on stronger locks, like swapping a padlock for a bank vault door. Nothing is broken, and the grown-ups have it.",
+      "why": "One object, a locked box, and a fix already under way.",
+      "why_long": "A five-year-old reasons from what is in front of them, so the script gives them one object, a locked box, and one action, swapping the lock for a stronger one. 'Not yet' is a hard idea at this age; a fix already under way is not. Expect 'can they open my tablet?' No. Nothing is broken today."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "A text, a bank transfer, a password: all locked by math so only the key opens it. AI is getting better at that math, and the NSA says weak spots have turned up. So eight tech giants will switch to tougher locks, like a school changing every locker code before anyone cracks the old ones.",
+      "why": "Math to a locker combination they already use.",
+      "why_long": "A child this age builds chains of cause and effect, and this one runs clean: math scrambles the message, AI gets better at math, so the math changes first. The locker combination is a rule they live with. Expect 'why not wait until it breaks?' The NSA says spies are saving scrambled data to open later."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Cloudflare's boss posted \"Yes, it's a big deal. No, we can't give you all the details yet.\" Britain's former cyber chief called that grotesquely irresponsible. Who was right? Second: Anthropic's own AI found the weak spot, and the company reported it. Publish that, or keep it quiet?",
+      "why": "Two named adults disagreeing in public.",
+      "why_long": "A teenager can hold two true things: the warning is real, and the man who shouted it was called irresponsible by the man who ran Britain's cyber defence. Argument is a skill you practise, so hand them a live one with names. Expect 'so is my phone safe?' Yes, today. Update it, as Britain's government said."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Can a computer read my messages?",
+        "a": "Not today. The grown-ups are putting stronger locks on first."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Can a computer read my messages?",
+        "a": "Not yet. The NSA says it isn't an immediate threat."
+      },
+      {
+        "q": "What is encryption?",
+        "a": "Math that scrambles a message so only the key can read it."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Is this a real emergency or hype?",
+        "a": "The NSA says not immediate. Cloudflare's CEO says no longer a drill."
+      },
+      {
+        "q": "Why would Anthropic tell everyone?",
+        "a": "It says the method is theoretical. Defenders get the head start."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#Encryption",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 6,
+    "8-12": 10,
+    "13-17": 15
+  },
+  "caption": "Not yet. That's why they want the locks changed first.\n\nThe NSA said Wednesday that AI companies have found weaknesses in some of the encryption that guards the internet. Eight tech giants, from Apple to OpenAI, backed its call to move to new standards. The agency says the threat is not yet immediate or widespread. Britain's advice: keep your devices up to date.\n\nSource: PBS NewsHour\n\nSwipe for what to say at age 6, at 10, and at 15.\n\nThe dinner table question: If you heard your lock might fail one day, would you change it today? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #Encryption #DinnerTableNews"
+}
