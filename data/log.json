@@ -6020,5 +6020,29 @@
   "publish_run": 47453836322,
   "published": "https://www.instagram.com/p/DgjJsOLjHMg/",
   "published_at": "2026-12-05T01:57:33+0000"
+ },
+ {
+  "slug": "2026-12-05-morning",
+  "slot": "morning",
+  "date": "2026-12-05",
+  "category": "Good news",
+  "headline": "Billie Holiday was pardoned. She died in 1959.",
+  "cluster_headline": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
+  "outlet": "BBC News",
+  "photo": true,
+  "photo_subject": "Billie Holiday",
+  "cover_band": "13-17",
+  "publish_target": "2026-12-05T06:57-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-05-morning-alt",
+   "category": "Government",
+   "headline": "The Supreme Court won't stop today's firing squad.",
+   "photo": false,
+   "photo_subject": null,
+   "cluster_headline": "Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan",
+   "outlet": "PBS NewsHour"
+  },
+  "note": "Morning 2026-12-05. Run fired at 05:11 CT, an hour before the task's 06:10, for the 07:00 slot. Target drawn once at 05:12 CT: 06:57. Headlines were the 10:46Z pull, 25 minutes old, so no fetch dispatch. Rank: #1 the Supreme Court refusing to halt the Fort Hood firing squad (AP, Axios, BBC, PBS, The Hill; 5 outlets, 7 items), #2 the F-16 down in the Strait of Hormuz and the drone-boat rescue (AP, Axios, BBC, PBS, The Hill; 5), #3 Waltz named press secretary (4), #4 Bolton jailed (4), #5 Trump's posthumous pardon of Billie Holiday (AP, BBC, PBS, The Hill; 4), #6 Trump defending Huang (4), then at 3: the ICE shooting in San Antonio, Huang's 250 'I don't recall's, the second arch ruling, the Havana leaflets; at 2: the John Wayne forest, the purple fences in South Africa, 129 members leaving Congress, the flu surge, stock-trading limits. Rule 3: the last Good news entry is 2026-12-03-noon, the wildlife crossing, and four stories have run since (encryption, the permitting bill, the VIPER wheel, the Kennedy Center), so this is the positive slot. The most uplifting cluster in the top 15 is #5, the Billie Holiday pardon: a 1947 conviction forgiven, a singer kids can go and listen to. #2 is a rescue in the literal sense, but the BBC's own text says the jet is believed to have been shot down and Axios expects retaliation, so it is a war story with a rescue in it, not a positive one. #12, the purple fences, would have qualified but AP's text is empty and the Semafor item in the cluster is a false merge about Circle, so there was nothing to write it from. Primary: #5, labelled Good news. The count resets. Rule 2: first slot of the day, nothing to check. Rule 1: Fort Hood ran only as the alternate on 12-03 noon and 12-03 evening, never as the primary, so it stays fair game. Alternate, rule 8: with rule 3 in force the alternate is the highest remaining cluster of any other category, which is #1, the Fort Hood execution, labelled Government as the earlier alternates were. It is a hard story: shield on the 5-7 card, no photo. Facts: the primary leans on the BBC article (died 1959 at 44, Strange Fruit, blacklisted by radio stations, the theory about the arrest, barred from New York clubs, the pardon symbolic), with PBS NewsHour's AP wire for the 63 clemency grants, the Attucks Hotel raid, the year-and-a-day sentence and the rapper who endorsed Trump; AP's own is empty and The Hill's is 403. BBC says the pardon was issued Wednesday and PBS says the White House said Trump signed the batch Thursday, so the post says only that it was announced Friday. The alternate leans on PBS NewsHour's AP wire (1 p.m. Saturday, first military execution since 1961, no reasons, no dissents, the livestream cancelled, the Army's silence on method) with the BBC for 'unarmed soldiers', the Kansas filing and Trump's approval in October, and Axios for the 2013 conviction and the Monday stay. Photos: the last two entries were photo true then false, so a photo was allowed. Primary: Billie Holiday, a public figure; the story is a pardon, not an arrest, and the positive story takes a photo more freely. commons.yml dispatched with gh api at 05:15 CT, run 47513525149, landed at 05:18: the 1947 Gottlieb portrait with her dog, Library of Congress, public domain, 4512x5022, a single photograph, so no photo_zoom. The alternate takes none: an execution. Cover band: the last entry was 8-12, so this slot is 13-17 on both posts. render.py drew 6, 9 and 17 for the primary and 6, 11 and 16 for the alternate. Render: the primary passed on the fourth pass. The first failed TOO LOW on 8-12 and 13-17 (142px over on each) and WHY TOO LONG on 13-17; the 8-12 script came down from 360 to 277 characters, the 13-17 from 354 to 291, the Try answers to one line each. The first look at the JPGs found the cover question 'Why pardon someone who's dead?' on three lines under a two-line headline, so it became 'Can you pardon the dead?' with the Try answer and cover_answer rewritten to match; it sits on two. The alternate passed on the fourth pass: the 5-7 script from 372 to 355, the 8-12 from 378 to 288, the 13-17 from 382 to 289, and three why_long cut to fit under a 332-character summary. voice.py flags nothing on either. reel.py built the primary's reel in 53 seconds after the cover question changed, caption 1,862 characters. Dispatch: no GitHub MCP tool is attached to this session, so commons.yml and publish.yml go out with gh api, as in the last runs."
  }
 ]
