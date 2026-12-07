@@ -6182,5 +6182,29 @@
   "publish_run": 47722234732,
   "published": "https://www.instagram.com/p/DgoTSHsDiqa/",
   "published_at": "2026-12-07T01:57:35+0000"
+ },
+ {
+  "slug": "2026-12-07-morning",
+  "slot": "morning",
+  "date": "2026-12-07",
+  "category": "World",
+  "headline": "Eisenkot is ready to govern. Israel votes within a week.",
+  "cluster_headline": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+  "outlet": "PBS NewsHour",
+  "photo": true,
+  "photo_subject": "Gadi Eisenkot",
+  "cover_band": "13-17",
+  "publish_target": "2026-12-07T07:10-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-07-morning-alt",
+   "category": "Security",
+   "headline": "The US downed its own F-16. A drone boat saved the pilot.",
+   "photo": true,
+   "photo_subject": "General Dynamics F-16 Fighting Falcon",
+   "cluster_headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+   "outlet": "BBC News"
+  },
+  "note": "Morning 2026-12-07. Run fired at 05:11 CT, an hour before the task's 06:10, for the 07:00 slot; the schedule is still pinned to UTC. Target drawn once at 05:12 CT: 07:10. Headlines were the 09:52Z pull, 80 minutes old, so no fetch dispatch. Rank: #1 Schumer not seeking re-election in 2028 (AP, Axios, BBC, PBS, The Hill; 5 outlets), #2 Eisenkot telling Herzog he has formed a government (AP, Axios, BBC, PBS; 4), #3 Barrow's third term in Gambia (3), #4 the F-16 downed by another US aircraft near Hormuz (BBC, PBS, The Hill; 3), #5 a false merge of the Caribbean drug-boat strike with the Gaza strike (2), then at 2: the Pakistan mine attack, the Arkansas tornado, Trump demanding a Fed rate cut, the GOP 2028 field, the Houthi strike on a Riyadh skyscraper, Ebola workers killed in Congo, a shark death in Australia; at 1: Wake Forest's first top five and playoff berth (AP, 3 items), Schumer reaction, the Bondi Beach anniversary. Rule 3: the last Good news entry is 2026-12-05-morning, Billie Holiday, and five stories have run since (Bolton, Fort Hood, Waltz, the Gaza strike, Schumer), so this was the positive slot. The one uplifting cluster in the top 15 is Wake Forest, and all three of its items are AP titles with no article text and summaries that repeat the title, so there is nothing to write from. Nothing else qualified: Gambia is a contested third term, the F-16 is a friendly-fire finding with a rescue inside it, the rest are a retirement, a coalition fight, a tornado, strikes and deaths. So rule 4 ran and the count carries at 6 to noon. Rule 1: Schumer ran last night, so #1 is out; the Gaza strike ran 12-06 noon. Rule 4: #2 Eisenkot. He was last night's alternate and never ran, so fair game. Rule 2: first slot of the day, nothing to clash with. Category World. Not a hard story. Alternate, rule 8: #3 Gambia is World, the primary's category, so skipped; #4 the F-16, Security, is the highest remaining cluster in another category. Lead subject the US military, no clash. Shield on its 5-7 card: a war mishap a small child cannot use, though the rescue is the part to hold if it reaches them. Sources: Eisenkot from PBS NewsHour (AP text, cc9b80d5e0d8) for the 47 seats, the 61 line, the minority-government rule, Kenig's quote and Netanyahu's post; the BBC (c59296b5e11a) for the deadline and the Arab parties' 19 seats; Axios (4c7f40f3d002) for the extension he passed up and the draft talks; the AP's own item had no text. F-16 from the BBC (cje39dnq1lplo) for Centcom's statement, the drone boat, Parnell's rename and the CRS count; PBS NewsHour (AP) for the second drone-boat rescue and the earlier friendly-fire cases; The Hill's item had no text. Photos: the last two entries were not both photos, so both posts take one. Primary: Gadi Eisenkot, the Yahav Trudler portrait, CC BY-SA 3.0; last night's alternate used it but never ran, and the last three entries' subjects were Waltz, none and the Capitol. Alternate: General Dynamics F-16 Fighting Falcon, a Master Sgt. Andy Dunaway photo, public domain. Both commons dispatches went out with gh api at 05:14 CT and landed in under five minutes. Cover band 13-17 after last night's 8-12. Render: the primary passed on the sixth pass (8-12 and 13-17 scripts cut from 364 and 387 to about 290 and 275, why lines to one line, all four Try answers to one line, three why_long cut under the 327-character summary); the cover headline then wrapped to three lines and was rewritten from 'Eisenkot says he has a government. Vote within a week.' to 'Eisenkot is ready to govern. Israel votes within a week.' The alternate passed on the fifth (summary 348 to 327, 8-12 script 353 to 305, 13-17 script 370 to 265, Try answers to one line). voice.py flags nothing on either. reel.py built the primary's reel in 60 seconds, caption 1,896 characters. No GitHub MCP tool is attached to this session, so commons.yml and publish.yml go out with gh api, as in the last runs."
  }
 ]

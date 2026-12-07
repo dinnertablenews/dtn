@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07",
+  "category": "Security",
+  "outlet": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+  "source_domain": "bbc.com",
+  "headline": "The US downed its own F-16. A drone boat saved the pilot.",
+  "summary": "An American F-16 that went down near the Strait of Hormuz on Friday was hit after \"incorrect targeting by another US aircraft\", Central Command said on Sunday. The pilot ejected, a drone boat pulled him from the water, and he is in good condition. An investigation is under way. The Pentagon will no longer say \"friendly fire\".",
+  "cover_question": {
+    "band": "13-17",
+    "q": "How do you shoot your own plane?"
+  },
+  "cover_answer": "A wrong target call in a crowded sky. Not the first time.",
+  "table_question": "Does giving a mistake a new name change what happened?",
+  "photo_subject": "General Dynamics F-16 Fighting Falcon",
+  "ages": {
+    "5-7": {
+      "shield": true,
+      "chip": "Only if they hear about it",
+      "script": "Far away, over the sea near a country called Iran, an American pilot's plane got hit by mistake, and his seat shot him out before it went down. A boat with nobody on it came and picked him up out of the water, and he is okay. That sea is a whole night on a plane from here. The grown-ups have it.",
+      "why": "Nothing to raise. If it reaches them, the rescue is the part to hold: the pilot got out, a boat came, he is okay.",
+      "why_long": "A five-year-old takes one vivid feature for the whole event, so the script picks the feature: a boat came and he is okay. Who fired, and from which side, stays out; they cannot do anything with it. Expect \"could our plane fall?\" No. This was a fighter jet in a war, far away. One sentence, then back to breakfast."
+    },
+    "8-12": {
+      "chip": "Bring it up if it fits the day",
+      "script": "A US fighter jet crashed into the sea near Iran on Friday. On Sunday the military said why: another American plane fired at it by mistake, in a sky full of Iranian drones and missiles. The pilot ejected, and a drone boat, with nobody aboard, picked him up. An own goal, and the next step is finding out how.",
+      "why": "A chain with its cause at the end, and an own goal from the pitch.",
+      "why_long": "A child this age is working out cause and effect, and this story runs backwards: a crash on Friday, the cause on Sunday. The script walks the chain in that order and gives them the own goal to see it by. Expect \"will the other pilot get in trouble?\" The articles don't say. There is an investigation, and that is its job."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Does a new name change the thing? On Sunday the military confirmed another US aircraft downed the F-16 near Hormuz, and the Pentagon swapped \"friendly fire\" for \"incorrect targeting\". Second: the Congressional Research Service counts 80-plus US aircraft lost in nine months. A lot? Who decides?",
+      "why": "A rename and a number. Teenagers can tell a rename from a fix.",
+      "why_long": "A teenager can hold two true things at once: the military owned the mistake within two days, and renamed it the same afternoon. The script puts the rename beside the count of aircraft lost and asks what each is for. Expect \"is the war going badly?\" The articles don't settle it. Say what the number is and what it leaves out."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Did the pilot get hurt?",
+        "a": "No. He got out before the plane went down, a boat found him in the water, and he is doing fine."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Is the pilot okay?",
+        "a": "Yes. He ejected, a drone boat picked him up, and he is in good condition."
+      },
+      {
+        "q": "What's a drone boat?",
+        "a": "A boat with nobody aboard. The second time one has rescued downed US crew."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "How do you shoot your own plane?",
+        "a": "Another US aircraft picked the wrong target in a crowded sky, Centcom says."
+      },
+      {
+        "q": "Why rename \"friendly fire\"?",
+        "a": "Sean Parnell: \"There is nothing 'friendly' about so-called friendly fire.\""
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#StraitOfHormuz",
+    "#DinnerTableNews"
+  ],
+  "photo": "data/images/2026-12-07-morning-alt.jpg",
+  "photo_credit": "Photo: Master Sgt. Andy Dunaway, Wikimedia Commons, Public domain",
+  "ages_named": {
+    "5-7": 6,
+    "8-12": 10,
+    "13-17": 14
+  },
+  "caption": "A wrong target call in a crowded sky. Not the first time.\n\nAn American F-16 that went down near the Strait of Hormuz on Friday was hit after \"incorrect targeting by another US aircraft\", Central Command said on Sunday. The pilot ejected, a drone boat pulled him from the water, and he is in good condition. An investigation is under way. The Pentagon will no longer say \"friendly fire\".\n\nSource: BBC News\nPhoto: Master Sgt. Andy Dunaway, Wikimedia Commons, Public domain\n\nSwipe for what to say at age 6, at 10, and at 14.\n\nThe dinner table question: Does giving a mistake a new name change what happened? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #StraitOfHormuz #DinnerTableNews"
+}
