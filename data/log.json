@@ -6209,5 +6209,29 @@
   "publish_run": 47809725736,
   "published": "https://www.instagram.com/p/DgpgTHhG1wG/",
   "published_at": "2026-12-07T13:10:32+0000"
+ },
+ {
+  "slug": "2026-12-07-noon",
+  "slot": "noon",
+  "date": "2026-12-07",
+  "category": "Technology",
+  "headline": "Tesla and SpaceX won't merge. No deal on price.",
+  "cluster_headline": "Tesla and SpaceX call off merger talks after failing to agree to terms",
+  "outlet": "BBC News",
+  "photo": false,
+  "photo_subject": null,
+  "cover_band": "5-7",
+  "publish_target": "2026-12-07T12:01-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-07-noon-alt",
+   "category": "Economy",
+   "headline": "US stocks now trade 23 hours a day. The bell still rings.",
+   "photo": false,
+   "photo_subject": null,
+   "cluster_headline": "Wall Street was up all night as first day of 23-hour trading kicks off",
+   "outlet": "BBC News"
+  },
+  "note": "Noon 2026-12-07. Run fired at 10:11 CT, an hour before the task's 11:10, for the 12:00 slot; the schedule is still pinned to UTC. Target drawn once at 10:12 CT: 12:01. Headlines were the 09:52Z pull, six hours old, and the hourly fetch had skipped again, so fetch.yml was dispatched with gh api at 10:14 CT (run 47863849173) and the ranking re-run on the 16:15Z pull (332 items) at 10:17 CT. Fresh rank: #1 Schumer not seeking re-election (AP, Axios, BBC, PBS, The Hill; 5 outlets), #2 Tesla and SpaceX calling off merger talks (AP, Axios, BBC, The Hill; 4), #3 the first day of 23-hour trading on five US exchanges (AP, BBC, PBS; 3), #4 Eisenkot's government (3), then at 2: the F-16 and the Pentagon retiring 'friendly fire', the Caribbean drug-boat strike, Eisenkot's coalition talks, the Golden Globes nominations, a German sentence in a US teen suicide case, the Supreme Court on parental rights and gender care, the Globes list, a Trump inflation fact-check, the death of Navajo Code Talker Thomas Begay, Waltz's briefing room, Barrow's third term in Gambia, and at 16 the MH370 search resuming. On the stale set the top 15 had been Schumer, Eisenkot, Gambia, the F-16, the drug boat, the Pakistan mine attack, the Arkansas tornado, Trump and the Fed, the GOP 2028 field, the Riyadh skyscraper, Ebola workers killed in Congo, Wake Forest, Schumer reaction, the Bondi anniversary and college basketball; nothing was built on it. Rule 3: the last Good news entry is 2026-12-05-morning, Billie Holiday, and six stories have run since (Bolton, Fort Hood, Waltz, the Gaza strike, Schumer, Eisenkot), so this was the positive slot. Nothing in the top 15 qualified: the Globes are a nominations list, MH370 is a search for 239 dead, Gambia is a contested third term, the rest are a merger that died, market hours, a sentence, a death and strikes. So rule 5 ran and the count carries at 7 to this evening. Rule 1: Schumer ran last night, Eisenkot this morning, so #1, #4 and #7 are out. Rule 5: #2 Tesla/SpaceX and #3 the 23-hour market are within one outlet of each other, so the diversity tie-break ran: Technology has run once in seven days, Economy twice, so Tesla/SpaceX is the primary, category Technology (two technology companies, and Musk's stated reason for merging was chips and AI). Rule 2: today's lead was Eisenkot; this one is Musk's companies, no clash. Not a hard story. Alternate, rule 8: #3 the 23-hour market, Economy, the highest remaining cluster in another category, not hard; lead subject the exchanges, no clash. The F-16, this morning's alternate, sits below it at 2 outlets and stays fair game. Sources: Tesla/SpaceX from the BBC (9399465d671d) for the terms, the 11.8% fall, Wilson's and Luria's and Ives's lines; Axios (4724d746921e) for the filing text, Musk's 'conflicted party' line and the market caps; the AP's own and The Hill's items had no text. 23-hour trading from the BBC (1a67b2031c0a) for the five exchanges, the hours, Martin's and Ives's lines and the Robinhood point; PBS NewsHour (AP, c5d0e8aad5a7) for the 0.8% figure and Szakacs; the AP's own item had no text. Photos: the last two entries both had photos (the Capitol, Eisenkot), so neither post takes one; no commons dispatch. Cover band 5-7 after this morning's 13-17; both covers lead with the 5-7 question. Render: the primary passed on the third pass (8-12 script 348 to 273, 13-17 script 303 to 271, all four Try answers to one line, three why_long cut under the 337-character summary); the cover headline then wrapped to three lines and was cut from 'Tesla and SpaceX won't merge. They couldn't agree a price.' to 'Tesla and SpaceX won't merge. No deal on price.', and the reel rebuilt. The alternate passed on the third (5-7 script 346 to 337, 8-12 script 369 to 264, 13-17 script 319 to 268, Try answers to one line, three why_long cut under the 320-character summary). voice.py flags 'Cars and robots on one side, rockets and satellites on the other' on the primary, two pairs, judged fine, and 'Nasdaq and NYSE Arca among them' on the alternate, two examples, judged fine. reel.py built the primary's reel in about 60 seconds, caption 1,859 characters. No GitHub MCP tool is attached to this session, so fetch.yml and publish.yml go out with gh api, as in the last runs."
  }
 ]
