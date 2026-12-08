@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-07",
+  "category": "Good news",
+  "outlet": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o",
+  "source_domain": "bbc.com",
+  "headline": "NASA's new telescope sent its first pictures home.",
+  "summary": "NASA released the first images from the Nancy Grace Roman Space Telescope on Monday. It launched August 30 and sits 1.5 million kilometres away. Each picture holds 100 times more sky than Hubble or Webb see at once. No screen on Earth can show one in full. A shot of the Large Magellanic Cloud took 24 hours. Older telescopes needed years.",
+  "cover_question": {
+    "band": "8-12",
+    "q": "Can a photo be too big for a screen?"
+  },
+  "cover_answer": "It has more dots than any screen. You'd need 300 TVs.",
+  "table_question": "Would you rather see one thing up close, or everything at once?",
+  "photo_subject": "Nancy Grace Roman Space Telescope",
+  "ages": {
+    "5-7": {
+      "chip": "Good one to bring up",
+      "script": "NASA has a new telescope in space, and on Monday it sent its first pictures home. It sees a piece of sky 100 times bigger than the old Hubble telescope can see at once, like looking through a window instead of a straw. Everything in the pictures is stars, more than anyone can count. It will be up there taking pictures for five years.",
+      "why": "The window and the straw is the whole idea at seven. The numbers can wait.",
+      "why_long": "A five-year-old reasons from what they can see and do, so the script hands them a straw and a window: look through each, and the telescope's one big trick is in their hands. The 163,000 light years stay out. Expect \"can it see aliens?\" Not yet. It will look for planets around other stars, and finding one is the first step."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "Roman's mirror is the same size as Hubble's, but it photographs 100 times more sky at once. A picture of the Large Magellanic Cloud that took older telescopes years took Roman 24 hours. A panorama against a keyhole. NASA will shoot the same patches over and over, a flip book of the sky.",
+      "why": "Same mirror, wider view, faster survey is a chain they can follow.",
+      "why_long": "An eight-to-twelve-year-old is working out chains of cause and effect, and this one has clean links: the same mirror as Hubble, a view 100 times wider, so a picture that took years now takes a day. The flip book shows what revisiting the same sky buys. Expect \"what is dark matter?\" Say nobody knows. Roman was built to map it."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "What is a telescope for: one object, or everything at once? Hubble stares at a target. Roman sweeps 100 times more sky to map dark matter and hunt planets. Second: it's named for Nancy Grace Roman, who got Hubble through Congress. Who else has earned that?",
+      "why": "Two true things: Hubble's close look and Roman's wide one are both science.",
+      "why_long": "A teenager can hold two true things at once: Hubble's deep stare at one object and Roman's wide sweep are both science, and each misses what the other sees. The script asks which they'd fund. Expect \"why spend billions on pictures?\" Dark matter and dark energy are about 95% of the universe and nobody knows what they are. Worth knowing?"
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Can it see aliens?",
+        "a": "Not yet. First it will look for planets around other stars. Finding one is step one."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Can a photo be too big for a screen?",
+        "a": "About 30,000 by 20,000 dots. Showing them all takes almost 300 TVs."
+      },
+      {
+        "q": "Why is it named after a person?",
+        "a": "NASA's first chief astronomer, in the 1960s. She helped get Hubble built."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "What is dark matter?",
+        "a": "Nobody knows. Its gravity bends light. Roman will map it."
+      },
+      {
+        "q": "Will it find life on another planet?",
+        "a": "Planets, not life. Ben Dryer says maybe in our lifetimes."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#RomanTelescope",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 7,
+    "8-12": 10,
+    "13-17": 17
+  },
+  "photo": "data/images/2026-12-07-evening.jpg",
+  "photo_credit": "Photo: NASA, Wikimedia Commons, Public domain",
+  "caption": "It has more dots than any screen. You'd need 300 TVs.\n\nNASA released the first images from the Nancy Grace Roman Space Telescope on Monday. It launched August 30 and sits 1.5 million kilometres away. Each picture holds 100 times more sky than Hubble or Webb see at once. No screen on Earth can show one in full. A shot of the Large Magellanic Cloud took 24 hours. Older telescopes needed years.\n\nSource: BBC News\nPhoto: NASA, Wikimedia Commons, Public domain\n\nSwipe for what to say at age 7, at 10, and at 17.\n\nThe dinner table question: Would you rather see one thing up close, or everything at once? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #RomanTelescope #DinnerTableNews"
+}
