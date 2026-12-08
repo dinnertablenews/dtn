@@ -6263,5 +6263,29 @@
   "publish_run": 47952975618,
   "published": "https://www.instagram.com/p/Dgq5HMdnEgZ/",
   "published_at": "2026-12-08T02:06:31+0000"
+ },
+ {
+  "slug": "2026-12-08-morning",
+  "slot": "morning",
+  "date": "2026-12-08",
+  "category": "Culture",
+  "headline": "The Odyssey leads the Golden Globes. Nine nods.",
+  "cluster_headline": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
+  "outlet": "PBS NewsHour",
+  "photo": true,
+  "photo_subject": "Christopher Nolan",
+  "cover_band": "13-17",
+  "publish_target": "2026-12-08T07:10-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-08-morning-alt",
+   "category": "Government",
+   "headline": "Can parents sue over a trans-youth law? Court seems open.",
+   "photo": true,
+   "photo_subject": "United States Supreme Court Building",
+   "cluster_headline": "Supreme Court weighs whether parents can challenge Washington law intended to help transgender youth",
+   "outlet": "PBS NewsHour"
+  },
+  "note": "Morning 2026-12-08. Run fired at 05:11 CT, an hour before the task's 06:10, for the 07:00 slot; the schedule is still pinned to UTC. Target drawn once at 05:11 CT: 07:10. Headlines were the 10:59Z pull, twelve minutes old, so no fetch dispatch. Rank: #1 Tesla and SpaceX calling off the merger (AP, Axios, BBC, The Hill; 4 outlets), #2 the Roman Space Telescope's first images (BBC, PBS, Science News, plus NASA items; 3), #3 the Golden Globe nominations (AP, BBC, PBS; 3, 6 items), #4 Trump at the relocated Kennedy Center Honors (AP, PBS, The Hill; 3), #5 the Supreme Court on whether parents can challenge Washington's trans-youth shelter law (AP, PBS, The Hill; 3), #6 two Guardians pitchers convicted of gambling (3), #7 the death of Navajo Code Talker Thomas Begay (3), then at 2: the TikTok settlement money for the arch, the NYC subway killing, the White House press reboot, the AfD vote in Germany, the Buffalo gunman's death penalty case, Pearl Harbor at 85, Syria two years after Assad, and Britain's under-16 social media ban. Rule 3: the last Good news entry is last night's telescope, zero since, so not the positive slot. Rule 1: #1 ran at noon yesterday and #2 last night, so both are out. Rule 4: morning takes the top remaining cluster, #3 the Globes; it was last night's unused alternate, which never counts as having run. Primary, Culture, lead subject Nolan's film. Alternate, rule 8: the highest remaining cluster of another category. #4 is a Culture story too, and the Kennedy Center's closure ran on the 4th, so it was skipped on category; #5 the Supreme Court standing case, Government, lead subject the court, no clash with today, is the alternate. The primary is not a hard story, so no preference applied. Sources: Globes from PBS NewsHour's AP text (d5f69d448b97) for the nine nominations, the named actors, the ownership and voting-body changes, six per category, Cruise and Digger, Inarritu, January 10 on CBS; PBS NewsHour's snubs piece (1b6a305c7ab2) for Nolan missing screenplay, the single screenplay category and Eisenberg, the three guesses on Cruise, his returned awards, documentaries' one eligible category and You Can See Everything; the BBC video page (7b8d552c0f7c) for the Los Angeles ceremony and the Oscars in March; the BBC's main item and the AP pieces had no text. Supreme Court from PBS NewsHour's news wrap (ee92ad7e95ef), the only article in the cluster with text: the 2023 law, shelters withholding notification from parents in some circumstances, standing not constitutionality, the court appearing open and possibly sending the case back with guidance; The Hill's RSS summaries added the state's position that objecting parents can't sue and that shelters notify state child welfare officials. Thin, and said so here. Photos: the last two entries were none and a photo, so both posts take one. Primary: Christopher Nolan, the August 2026 Republic of Korea photo, CC BY-SA 4.0, the same file last night's alternate drew. Alternate: the United States Supreme Court Building, Joe Ravi's dusk panorama, CC BY-SA 3.0. Neither is a composite; both landed on the first dispatch, with gh api, at 05:12 CT. Cover band 13-17 after last night's 8-12; both covers lead with the 13-17 question. The alternate's 5-7 card carries the shield: gender-affirming care and runaways are nothing a six-year-old can act on. Render: the primary passed on the fourth pass (summary 345 to 337, 8-12 script 375 to 292, 13-17 script 347 to 299, why lines to one line, Try answers to one line, 8-12 why_long cut under the summary). The alternate passed on the fifth (headline 61 to 57, summary 375 to 335, 8-12 script 410 to 288, 13-17 script 352 to 280, three why_long cut under the summary; the negative-parallel 'not whether X but whether Y' in the summary and the 13-17 script was rewritten on the way). voice.py flags nothing on either. reel.py built the primary's reel in 64 seconds, caption 1,867 characters. No GitHub MCP tool is attached to this session, so commons.yml and publish.yml go out with gh api, as in the last runs."
  }
 ]
