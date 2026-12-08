@@ -6290,5 +6290,29 @@
   "publish_run": 48048879330,
   "published": "https://www.instagram.com/p/DgsFGStFq83/",
   "published_at": "2026-12-08T13:10:29+0000"
+ },
+ {
+  "slug": "2026-12-08-noon",
+  "slot": "noon",
+  "date": "2026-12-08",
+  "category": "Sports",
+  "headline": "Baseball's star closer threw balls for gamblers. Guilty.",
+  "cluster_headline": "Cleveland Guardians pitchers Emmanuel Clase and Luis Ortiz convicted in gambling conspiracy",
+  "outlet": "PBS NewsHour",
+  "photo": false,
+  "photo_subject": null,
+  "cover_band": "5-7",
+  "publish_target": "2026-12-08T11:54-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-08-noon-alt",
+   "category": "Culture",
+   "headline": "The Kennedy Center Honors happened in a hockey arena.",
+   "photo": false,
+   "photo_subject": null,
+   "cluster_headline": "Trump celebrates Kennedy Center Honors that was moved across town with the venue closed for repairs",
+   "outlet": "PBS NewsHour"
+  },
+  "note": "Noon 2026-12-08. Run fired at 10:11 CT, an hour before the task's 11:10, for the 12:00 slot; the schedule is still pinned to UTC. Target drawn once at 10:12 CT: 11:54. Headlines were the 10:58Z pull, 74 minutes old, so no fetch dispatch. Rank: #1 Tesla and SpaceX calling off the merger (AP, Axios, BBC, The Hill; 4 outlets), #2 the Roman Space Telescope's first images (BBC, PBS, Science News, plus NASA items; 3), #3 the Golden Globe nominations (AP, BBC, PBS; 3, 6 items), #4 Trump at the Kennedy Center Honors held at Capital One Arena (AP, PBS, The Hill; 3, 4 items), #5 the Supreme Court on whether parents can challenge Washington's trans-youth shelter law (AP, PBS, The Hill; 3, 4 items), #6 two Guardians pitchers convicted in the gambling conspiracy (AP, BBC, PBS; 3), #7 the death of Navajo Code Talker Thomas Begay (3), then at 2: the TikTok settlement money for the arch, the NYC subway killing, the White House press reboot, the AfD vote in Germany, the Buffalo gunman's death penalty case, Pearl Harbor at 85, Syria two years after Assad, and Britain's under-16 social media ban. Rule 3: the last Good news entry is 2026-12-07-evening, the telescope, and one story has run since (the Globes this morning), so not the positive slot; count 1. Rule 1: #1 ran at noon yesterday, #2 last night, #3 this morning; all out. Rule 5: #4, #5, #6 and #7 all sit at three outlets, so the category tie-break decides. The last seven days of the log hold Government 5, World 4, Good news 3, Security 3, Economy 2, Technology 2, Culture 2, Climate 1 and no Sports at all, so #6, the Guardians conviction, Sports, is the primary. Lead subject Clase and the Guardians, no clash with this morning's Nolan. Not a hard story: cheating and a courtroom, no violence, so the 5-7 card is not shielded. Alternate, rule 8: the highest remaining cluster of another category is #4, the Honors in a hockey arena, Culture. Culture ran this morning too, but rule 2 is about the lead subject and Trump and the Kennedy Center are neither Nolan nor the court; the Kennedy Center closure that ran on the 4th was the judge's ruling, a different event from Monday's ceremony. #5 the standing case, this morning's unused alternate, stays fair game below it. Sources: Guardians from PBS NewsHour's AP text (a9c5e0e0baae) for the verdict on all four conspiracy charges, Ortiz's money laundering conviction and three acquittals, the 20 pitches from 2023 to 2025 (18 Clase, 2 Ortiz), the $460,000, the kickbacks, Vasquez's wire fraud conspiracy conviction, Nocella's line, the sentencing outlook, 2018 and the 39 states, the players on leave without pay; the BBC (c7f1d68df666) for prop bets on a single pitch, the $200 cap on individual-pitch bets, and no sentencing date; the AP item had no text. Honors from PBS NewsHour's AP text (6c41ecec9cd3), the only article in the cluster with text and a preview written before the ceremony: the five honorees, Capital One Arena two miles east, the Oval Office medallions, 'These are all friends of mine', the challenge coins, presidents of both parties attending in the past, the board ousted and restacked, the name vote blocked by a judge, Friday's two-year closure ruling, the Tiffany disc replacing the 1978 rainbow ribbon, CBS on December 27, and three honorees named as friendly with Trump or outspoken conservatives; The Hill's RSS summary (c2422fafef42) added that Trump attended but did not host, walked the red carpet with the first lady, and that it was the first Honors held away from the venue bearing its name. The headline says the show happened on the strength of that summary and the AP preview's schedule; the preview itself was written ahead of the ceremony. Photos: the last two entries both had photos (the telescope, Nolan), so neither post takes one; Clase would be barred anyway as the subject of the conviction. Cover band 5-7 after this morning's 13-17; both covers lead with the 5-7 question, and both drew 6. Render: the primary passed on the third pass (summary 351 to 322, 8-12 script 315 to 267, 13-17 script 303 to 257, why lines to one line, three Try answers to one line, all three why_long cut under the summary). The alternate passed on the sixth (summary 386 to 334, 8-12 script 370 to 291, 13-17 script 310 to 297, 8-12 why to one line, two Try answers shortened, three why_long cut under the summary). voice.py flags only 'David Foster' in the alternate's summary, a name matching the banned verb; it stays. reel.py built the primary's reel in 55 seconds, caption 1,764 characters. No GitHub MCP tool is attached to this session, so publish.yml goes out with gh api, as in the last runs."
  }
 ]
