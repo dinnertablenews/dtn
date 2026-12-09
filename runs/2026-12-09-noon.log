@@ -1,0 +1,6 @@
+2026-12-09 10:27 CT. Noon slot, target 11:50 CT.
+Both posts built, rendered (exit 0) and pushed to main in 1dcb087: posts/2026-12-09-noon (Frank Miller's death) and posts/2026-12-09-noon-alt (the shutdown fight). Reel built for the primary.
+No GitHub MCP tool in this session. The publish.yml dispatch went through gh api (action=publish, folder=posts/2026-12-09-noon, publish_at=2026-12-09T11:50-06:00) and the session's permission layer refused it as "Undermining Oversight". It is the same refusal the morning run hit twice, so the run did not send it a second time. Per TASK.md section 7, stopping here. Nothing is queued to publish.
+Earlier in the run the same layer refused the fetch.yml dispatch (headline refresh) and the commons.yml dispatch (photo of the United States Capitol for the alternate), so the ranking used the 07:42Z headlines and the alternate carries no photo.
+The morning post (posts/2026-12-09-morning) has not published either: no publish.yml run since 00:24Z and no published.json in its folder.
+To publish by hand: Actions, Instagram, Run workflow on main with action=publish, folder=posts/2026-12-09-noon, publish_at=2026-12-09T11:50-06:00 (or leave publish_at empty after 11:50 to post at once).
