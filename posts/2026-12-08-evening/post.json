@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-08",
+  "category": "Technology",
+  "outlet": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges",
+  "source_domain": "pbs.org/newshour",
+  "headline": "Dummies fooled inspectors. The chips were in China.",
+  "summary": "The Justice Department charged Shuwei \"Sam\" Shao on Tuesday with helping smuggle servers of Nvidia AI chips to China. The ring showed inspectors dummy servers after the real ones had shipped, prosecutors say. The haul: $2.5 billion. Shao worked for Megaspeed, the customer Nvidia's chief defended to Congress last week.",
+  "cover_question": {
+    "band": "8-12",
+    "q": "How do you smuggle a chip?"
+  },
+  "cover_answer": "Inside a server. Then show the checkers a dummy.",
+  "table_question": "If you sell something, is it your job to know where it ends up?",
+  "ages": {
+    "5-7": {
+      "chip": "Bring it up if it fits the day",
+      "script": "Some businessmen got in trouble today for sneaking special computer parts out of our country to China, when the rules said they couldn't. They showed the checkers pretend machines, like holding up an empty lunchbox while the real one is already out the door. The grown-ups caught on, and they have it.",
+      "why": "The empty lunchbox is the whole trick, and a kid this age knows a trick when they see one.",
+      "why_long": "A child this age reasons from the one thing in front of them, so the script hands them the pretend machine shown to the checkers and nothing about export law. The empty lunchbox is a trick they already know. Expect \"did they go to jail?\" Not yet. One man is in China, another is waiting for his trial."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "The best AI chips can't go to China. Prosecutors say a ring bought servers of Nvidia chips, said they'd stay home, shipped them to China, and showed inspectors dummies. $2.5 billion worth. Like a bag check: hand in an empty bag, walk the real one out back.",
+      "why": "A bag check with a decoy bag is a chain they can run.",
+      "why_long": "At this age a child is working out cause and effect and whether rules apply to everyone, so the script runs the chain: a rule, a lie to the maker, a shipment, a decoy for the inspection. The bag check is the mechanism. Expect \"why do they want the chips?\" They run AI, and the US won't sell China its best ones."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Should a chipmaker know where its chips end up? Nvidia's chief told Congress, \"We know our customers.\" Now a customer's man is charged with smuggling them to China. Second: the attorney general says Nvidia broke no law. Is \"we didn't know\" enough?",
+      "why": "Two truths: Nvidia broke no law, and its customer's man is charged.",
+      "why_long": "A teenager can hold two true things at once: the attorney general says Nvidia broke no law, and prosecutors say its customer's man smuggled its chips. The script asks whether \"we know our customers\" survives that. Expect \"will Huang be charged?\" Blanche says no evidence. He testifies again Thursday, in private."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Why can't China have the chips?",
+        "a": "Our country has a rule. The chips are so powerful the grown-ups in charge want to pick who gets them."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "How do you smuggle a chip?",
+        "a": "Inside a server. Say it stays in the US, ship it to China, show the checkers a dummy."
+      },
+      {
+        "q": "Did Nvidia do something wrong?",
+        "a": "The attorney general says there's no evidence of that. Congress keeps asking."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Why does the US care who gets the chips?",
+        "a": "They train AI. The rule keeps the best from China. Shao's firm makes radar and missile parts, prosecutors say."
+      },
+      {
+        "q": "Why is Nvidia's boss in trouble?",
+        "a": "An affair with Megaspeed's former boss. He quit last month and was back in two weeks."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#Nvidia",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 7,
+    "8-12": 8,
+    "13-17": 17
+  },
+  "caption": "Inside a server. Then show the checkers a dummy.\n\nThe Justice Department charged Shuwei \"Sam\" Shao on Tuesday with helping smuggle servers of Nvidia AI chips to China. The ring showed inspectors dummy servers after the real ones had shipped, prosecutors say. The haul: $2.5 billion. Shao worked for Megaspeed, the customer Nvidia's chief defended to Congress last week.\n\nSource: PBS NewsHour\n\nSwipe for what to say at age 7, at 8, and at 17.\n\nThe dinner table question: If you sell something, is it your job to know where it ends up? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #Nvidia #DinnerTableNews"
+}
