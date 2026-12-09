@@ -1,0 +1,5 @@
+2026-12-09 05:26 CT. Morning slot, target 07:01 CT.
+Both posts built, rendered (exit 0) and pushed to main in e5fb79f: posts/2026-12-09-morning (Ocasio-Cortez picks the Senate) and posts/2026-12-09-morning-alt (Frank Miller). Reel built for the primary.
+No GitHub MCP tool in this session. The publish.yml dispatch went through gh api (action=publish, folder=posts/2026-12-09-morning, publish_at=2026-12-09T07:01-06:00) and the session's permission layer refused it twice, both times as "Undermining Oversight". Per TASK.md section 7, stopping here. Nothing is queued to publish.
+Earlier in the run the same layer refused the fetch.yml dispatch (headline refresh) and the commons.yml dispatch (photo of Alexandria Ocasio-Cortez) twice each, so the primary carries no photo.
+To publish by hand: Actions, Instagram, Run workflow on main with action=publish, folder=posts/2026-12-09-morning, publish_at=2026-12-09T07:01-06:00 (or leave publish_at empty after 07:01 to post at once).
