@@ -1,0 +1,4 @@
+2026-12-10 noon. Build finished and pushed to main at 16:24Z (10:24 CT): posts/2026-12-10-noon (primary, Patel's Moscow trip, with reel) and posts/2026-12-10-noon-alt (the House stopgap).
+Target drawn once: 2026-12-10T12:06-06:00.
+Publish dispatch not sent. There is no GitHub MCP tool in this session, and the permission layer refused the gh api call to publish.yml (workflow_dispatch, action=publish, folder=posts/2026-12-10-noon, publish_at=2026-12-10T12:06-06:00). The same layer refused the commons.yml dispatch earlier in the run. A denied call is not retried verbatim, so this counts as the failure and the run stops here.
+Nothing is queued. To publish by hand: Actions, Instagram, Run workflow on main with action=publish, folder=posts/2026-12-10-noon, publish_at=2026-12-10T12:06-06:00 (omit publish_at once 12:06 CT has passed). For the alternate use folder=posts/2026-12-10-noon-alt.
