@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-10",
+  "category": "World",
+  "outlet": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
+  "source_domain": "bbc.com",
+  "headline": "Gunmen killed a teacher and took 25 students in Nigeria.",
+  "summary": "Gunmen attacked Agunbelewo Secondary School in Kogi State, Nigeria, on Tuesday, killed a teacher and took 25 students, 14 girls and 11 boys, police say. The school had 85 pupils. Nobody has claimed the attack. Police have sent more officers and a search is under way. More than 40 children taken in Borno State in May are still being held.",
+  "cover_question": {
+    "band": "8-12",
+    "q": "Why would anyone kidnap students?"
+  },
+  "cover_answer": "Usually for ransom money. Police are searching for them.",
+  "table_question": "Whose job is it to keep a school safe?",
+  "ages": {
+    "5-7": {
+      "chip": "Bring it up if it fits the day",
+      "shield": true,
+      "script": "Far away in Nigeria, some bad men came to a school and took some of the big kids away. The police are looking for them, the way the whole class looks for a lost lunchbox. Our school is a whole day's plane ride from there. The grown-ups have it.",
+      "why": "Only if it reaches them. The lost lunchbox gives the search a shape they know, and the distance is the comfort.",
+      "why_long": "A six-year-old takes one vivid feature for the whole event, and here it would be the taking, so the script moves it onto the search and the distance, which is what Cantor found calms this age: the threat is far and someone is already looking. Read your own face first. Expect \"could it happen at my school?\" Not like this. It was far away."
+    },
+    "8-12": {
+      "chip": "Bring it up if it fits the day",
+      "script": "On Tuesday, gunmen came to a secondary school in Kogi State, Nigeria, killed a teacher and took 25 students. Armed gangs there often kidnap people and demand money to let them go, like a lock they put on someone else's door and charge you to open. Police have sent more officers and are searching.",
+      "why": "Cause and effect: the gangs want money, so they take who they can.",
+      "why_long": "An eight-to-twelve-year-old wants to know why anyone would do this, and the honest chain is money: gangs take people because families and governments pay. The script gives them the lock on someone else's door, and the search as the adults applying the rule. Expect \"did they get them back?\" Not yet. Others taken nearby in August got out."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "What does a government owe a kid who walks into school? In Kogi State, Nigeria, gunmen killed a teacher and took 25 students Tuesday. Police don't know yet if it was a gang after ransom or militants. Does paying a ransom save kids, or pay for the next raid?",
+      "why": "Two true things: a ransom frees a child and pays for the next raid.",
+      "why_long": "A teenager can hold two true things at once, and this pair does not resolve: a ransom brings this child home and pays for the next raid. The script also tells them what nobody knows yet, who did it, so they practise reasoning with a gap in the evidence. Expect \"why doesn't the army just stop them?\" Nigeria is fighting several wars."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Could it happen at my school?",
+        "a": "Not like that. It was very far away, and lots of grown-ups work to keep your school safe."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why would anyone kidnap students?",
+        "a": "For ransom, usually. Gangs there demand money to free people."
+      },
+      {
+        "q": "Did they get them back?",
+        "a": "Not yet. Police are searching, with more officers sent in."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Who did it?",
+        "a": "Nobody knows yet. No group has claimed it, gang or militants."
+      },
+      {
+        "q": "Why does this keep happening there?",
+        "a": "Bandit gangs, an Islamist insurgency, land fights and separatists."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#KogiState",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 7,
+    "8-12": 9,
+    "13-17": 15
+  },
+  "caption": "Usually for ransom money. Police are searching for them.\n\nGunmen attacked Agunbelewo Secondary School in Kogi State, Nigeria, on Tuesday, killed a teacher and took 25 students, 14 girls and 11 boys, police say. The school had 85 pupils. Nobody has claimed the attack. Police have sent more officers and a search is under way. More than 40 children taken in Borno State in May are still being held.\n\nSource: BBC News\n\nSwipe for what to say at age 7, at 9, and at 15.\n\nThe dinner table question: Whose job is it to keep a school safe? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #KogiState #DinnerTableNews"
+}
