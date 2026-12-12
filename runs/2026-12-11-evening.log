@@ -1,0 +1,5 @@
+2026-12-11 evening. Build finished and pushed to main at 00:23Z (18:23 CT) in 2a430ad: posts/2026-12-11-evening (primary, the Tower of London skeletons, Good news, with reel, no photo) and posts/2026-12-11-evening-alt (the House killing the college sports bill, Sports, no photo).
+Target drawn once: 2026-12-11T19:59-06:00.
+Publish dispatch not sent. There is no GitHub MCP tool in this session, and the task says gh api and gh workflow run return 403 in scheduled runs, so the run did not try them. This counts as the failure and the run stops here, as the last five runs did.
+Photo: commons.py run locally for "Tower of London" was refused by the proxy (en.wikipedia.org, 403), and no Tower file exists in data/images.
+Nothing is queued. To publish by hand: Actions, Instagram, Run workflow on main with action=publish, folder=posts/2026-12-11-evening, publish_at=2026-12-11T19:59-06:00 (omit publish_at once 19:59 CT has passed). For the alternate use folder=posts/2026-12-11-evening-alt.
