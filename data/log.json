@@ -6663,5 +6663,26 @@
   "note": "Target drawn once: 2026-12-13T06:50-06:00. Rule 1: #1 (Trump signs the funding bill, 4 outlets) is the shutdown story that ran 12-10 evening as the House vote, same event with the headline moved on, skipped; #2 and #8 (Milwaukee mosque) ran 12-12 morning, skipped. Rule 3: last Good news 12-11 evening, 3 stories since, not the positive slot; count 3 carries. Rule 4: morning takes the highest cluster left, #3, the Gaza baby delivered after a strike killed his parents (PBS, BBC, AP; 3 outlets), World. Hard story; 5-7 shielded. Lean on PBS (AP text), BBC second; AP had no text. Alternate: #4 Mangione is hard and the primary is hard, #5 Serbia is World like the primary, #6 Vance's globalism speech and #7 Canada-India tie at 2 outlets; took #7 (Economy) over #6 (Government) on the category tie-break, Government ran four primaries in the last 7 days and Economy one, and #6's Hill articles had no text. No photo on the primary: the subject is a dead couple and a newborn, private people. photo_subject Mark Carney on the alternate: the commons.yml dispatch through gh api was refused by the permission layer (no GitHub MCP tool in the session), so no photo. Cover band 13-17 after evening's 8-12; primary drew 16, alternate 14. Render: primary passed on the fifth pass (8-12 script 362 to 291, 13-17 script 423 to 313, Try answers to one line, all three why_long cut under the 337-character summary); alternate on the seventh (summary 358 to 343, 13-17 script 377 to 298, 8-12 script 356 to 288). voice.py flagged one rule-of-three in the alternate's 13-17 Try answer, cut; clean after. All ten slides looked at: both headlines two lines, both cover questions two lines. Reel built for the primary, 13.4s, no REEL line. Publish: no GitHub MCP tool in the session; the gh api dispatch of publish.yml (action=publish, folder=posts/2026-12-13-morning, publish_at=2026-12-13T06:50-06:00) went through on the first try, run 49103300917, in progress and sleeping until the target.",
   "published": "https://www.instagram.com/p/Dg46x89lg4A/",
   "published_at": "2026-12-13T12:50:28+0000"
+ },
+ {
+  "slug": "2026-12-13-noon",
+  "slot": "noon",
+  "date": "2026-12-13",
+  "category": "Good news",
+  "headline": "Fewest NYC murders since 1944. One death mutes it.",
+  "cluster_headline": "NYC is on pace for its fewest murders since 1944. Liang Jiecai's killing has muted the celebration",
+  "outlet": "PBS NewsHour",
+  "photo": false,
+  "photo_subject": null,
+  "cover_band": "5-7",
+  "publish_target": "2026-12-13T12:08-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-13-noon-alt",
+   "category": "World",
+   "headline": "Blasts flattened a Serbian explosives factory. 11 dead.",
+   "photo": false
+  },
+  "note": "Target drawn once: 2026-12-13T12:08-06:00. Rule 1: #1 (Trump signs the funding bill, 4 outlets) is the shutdown story from 12-10 evening with the headline moved on, skipped; #2 and #7 (Milwaukee mosque) ran 12-12 morning, skipped; #3 (Gaza baby) ran this morning, skipped. Rule 3: last Good news 12-11 evening, four stories since (12-12 morning, noon, evening, 12-13 morning), so this is the positive slot. Most uplifting cluster in the top 15 is #11, New York on pace for its fewest murders since 1944 (PBS, AP; 2 outlets), a record, labelled Good news; the Liang Jiecai killing is in the same cluster and the post carries it. Nothing else in the top 15 qualified: #13 is a death, #6 a trade deal. Lean on PBS (AP text); AP had no text. Alternate: highest remaining cluster of another category is #4, the Serbia explosives factory blasts (AP, PBS; 2 outlets), World; lean on PBS (AP text), BBC's survivor piece second; AP had no text. Hard story, 5-7 shielded. No photo on either: the primary's subject is a city whose Commons infobox is a montage and the story carries a death; the alternate is 11 dead at a factory. No GitHub MCP tool in the session, so commons.yml would have gone through gh api anyway. Cover band 5-7 after the morning's 13-17; primary drew 7, alternate 6. Render: primary passed on the sixth pass (8-12 script 416 to 304, 13-17 script 360 to 311, why lines and Try answers to one line, all three why_long cut under the 322-character summary, headline 57 to 50 after the cover wrapped it to three lines); alternate on the fifth (summary 363 to 335, 8-12 script 425 to 293, 13-17 script 387 to 305). voice.py flagged 'two youths, 17 and 12' as a rule of three in the primary; two ages, judged fine. All ten slides looked at: both headlines two lines, both cover questions two lines. Reel built for the primary, 13.1s, no REEL line."
  }
 ]
