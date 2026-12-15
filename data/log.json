@@ -6820,5 +6820,26 @@
   "publish_run": 49528217501,
   "published": "https://www.instagram.com/p/Dg-EfVKoEa3/",
   "published_at": "2026-12-15T12:51:36+0000"
+ },
+ {
+  "slug": "2026-12-15-noon",
+  "slot": "noon",
+  "date": "2026-12-15",
+  "category": "World",
+  "headline": "Putin dialed into the G20. Europe told him to end it.",
+  "cluster_headline": "Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard",
+  "outlet": "PBS NewsHour",
+  "photo": false,
+  "photo_subject": null,
+  "cover_band": "5-7",
+  "publish_target": "2026-12-15T11:51-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-15-noon-alt",
+   "category": "Government",
+   "headline": "A judge tossed the Comey case. The clock had run out.",
+   "photo": false
+  },
+  "note": "Noon 2026-12-15. Run fired at 10:10 CT, an hour before the task's 11:10, for the 12:00 slot; the schedule is still pinned to UTC. Target drawn once at 10:12 CT: 2026-12-15T11:51-06:00. Headlines were the 08:44Z pull, seven and a half hours old: the hourly fetch cron has not committed since, and the fetch.yml dispatch through gh api was refused by the permission layer (no GitHub MCP tool in the session), so the run ranked what it had, the same board this morning saw. Rank: #1 the Comey dismissal (AP, Axios, BBC, PBS, The Hill; 5 outlets), #2 the Supreme Court leaving the Ten Commandments laws in place (5), #3 Putin addressing the G20 by video and Europe hitting back (AP, PBS, Semafor, The Hill; 4 outlets, 8 items), #4 the US-India and US-Vietnam trade deals (4), #5 the G20 opening at Doral (4), #6 Russia's holiday ceasefires (4), #7 Israel's Oct. 7 inquiry (3), #8 Trump's 'two to tango' (3), #9 Trump on G20 leaders (3), #10 Ohio's measles death (3), #11 the Fed's Cook hearing (3), then at 2: Buffett's will (ran this morning), the Gansu earthquake, the FEMA grants ruling, Colombia's extradition request. Rule 1: Buffett ran this morning, skipped; nothing else in the top 15 ran in the last seven days. Rule 2: today's log has Buffett only, no clash. Rule 3: last Good news is this morning, zero since, not the positive slot. Rule 5: #1, #2 and #3 sit within one outlet of each other, so the tie-break goes to the category seen least in the last 7 days: Government 4 (Comey and the Ten Commandments both file there), World 3. World wins, so the primary is Putin at the G20, World. Rule 8: the alternate is the highest remaining cluster of another category, #1, the Comey dismissal, Government; this morning's alternate, never ran, so fair game. Neither is a hard story: no shield on either. Sources: the primary from PBS NewsHour's AP story (f91e7ab6b1e5): the Valdai video address, 'not a matter of an invasion', self-determination under international law, Burnham's 'one person who could end the killing now', Meloni, von der Leyen's 'why not today?', the three holiday ceasefires and the 1,702-each prisoner exchange, Kyiv's 'legitimacy'. BBC (9cfe54e076a7) second: 'it takes two to tango', 'you have to get President Zelensky also', Zelensky not invited and 'pressure from the world, and first and foremost from America', Trump's 'ridiculous', Trump's call to be 'respectful', Merz to Lavrov. Semafor (b5bb3c6887d0, efcac361d50f) third: the pile-on framing. The AP and Hill items had no text. The alternate's copy is this morning's alternate unchanged except the cover question moved to the 5-7 band ('Did he do something bad?') and a new cover answer. Photos: the last two entries had no photo, so a photo was allowed; the primary's subject is Vladimir Putin, and the commons.yml dispatch through gh api was refused by the permission layer, so no photo. No photo on the alternate: Comey is the subject of a prosecution, which reads as the scandal rule. Cover band 5-7 after this morning's 13-17; the primary drew 7 (and 9 and 16), the alternate 7 (and 11 and 16). Render: the primary passed on the fifth pass (summary 345 to 330, the 8-12 script 403 to 272, the 8-12 and 13-17 why lines to one sentence, four Try answers to one line, all three why_long cut under the 330-character summary, the last one 338 to 330), the last cut a Try answer that broke 'push.' onto its own line. The alternate passed on the first pass. voice.py flagged 'Britain, Germany, Italy and the EU' in the first draft of the 8-12 script, four real names rather than a triad; it went anyway in the length cut, and both files are clean after. All ten slides looked at: both headlines two lines, both cover questions two lines. Reel built for the primary, 14.8s, no REEL line. Publish: no GitHub MCP tool in the session; the gh api dispatch of publish.yml is recorded below."
  }
 ]
