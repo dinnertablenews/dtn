@@ -6925,5 +6925,29 @@
   "publish_run": 49844647117,
   "published": "https://www.instagram.com/p/DhBMhxuFtbl/",
   "published_at": "2026-12-16T17:59:28+0000"
+ },
+ {
+  "slug": "2026-12-16-evening",
+  "slot": "evening",
+  "date": "2026-12-16",
+  "category": "Good news",
+  "headline": "Biggest prisoner swap of the war. 2,004 went home.",
+  "cluster_headline": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+  "outlet": "PBS NewsHour",
+  "photo": false,
+  "photo_subject": null,
+  "cover_band": "8-12",
+  "publish_target": "2026-12-16T19:52-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-16-evening-alt",
+   "category": "Government",
+   "headline": "The Supreme Court takes Trump's $83M appeal.",
+   "photo": true,
+   "photo_subject": "United States Supreme Court Building",
+   "cluster_headline": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
+   "outlet": "Axios"
+  },
+  "note": "Evening 2026-12-16. Run fired at 18:10 CT, an hour before the task's 19:10, for the 20:00 slot; the schedule is still pinned to UTC. Target drawn once at 18:11 CT: 2026-12-16T19:52-06:00. Headlines were the 19:44Z pull. Rank: #1 the Pretti charge, the officer not yet in custody (AP, Axios, BBC, PBS; 4 outlets, 7 items), #2 the Supreme Court taking Trump's E. Jean Carroll appeal (AP, BBC, PBS, The Hill; 4), #3 Macron rebuking Trump over Ukraine (4), #4 G20 takeaways and Trump on Putin and Zelensky (3), #5 the biggest prisoner swap of the war (AP, PBS, Semafor; 3), #6 $200M of stolen Nvidia chips found in a California chase (3), #7 two LaGuardia controllers fired (3), #8 anthrax hippo meat in Kenya (3), #9 the Lincoln Memorial promenade panel (3), #10 New York's attorney general investigating Nvidia (3), #11 Google letting schools opt out of AI (3), #12 states suing the AI labs (3), #13 Xi on chip exports (3), #14 the Gallup healthcare poll (3), #15 the Galleri approval (3). Rule 1: #1 ran this morning. #3 and #4 are the G20 Ukraine thread that ran 12-15 noon, skipped. #15 ran at noon. Rule 2: today's log has the Pretti charge and the FDA; no clash with either pick. Rule 3: last Good news 12-15 morning, four stories since (12-15 noon, 12-15 evening, 12-16 morning, 12-16 noon), count 4, so this is the positive slot. The most uplifting cluster in the top 15 is #5, the prisoner swap: 2,004 soldiers home in two days, a man phoning his father after 45 months. Primary: Good news. Rule 8: the positive slot's alternate is the highest remaining cluster of another category passing 1, 2 and 6: #2, the Supreme Court taking Trump's appeal of the $83.3 million Carroll verdict, Government; three times ranked and never run. A hard story (the jury's sexual abuse finding), so the 5-7 card is shielded. Sources: the primary from PBS NewsHour's AP wire (fefbc207ad53): 502 each Wednesday in Belarus, just over 2,000 in two days, biggest of the nearly 5-year war, 700 more by year's end per Gryzlov, Witkoff and Kushner at a snowy border crossing, deal from the Abu Dhabi talks, 3,404 total, some held since 2022, three aircraft, 11 buses and 16 ambulances, flags and phone calls, Torishnii and Tkachenko (45 months without a phone, called his father), 14 killed by Russian drones and missiles late Tuesday to Wednesday, main issues unresolved. BBC (b8e1746a99ed) second: 2,004 over two days, Kushner's 'great breakthrough', accusations the envoys lean to Russia and Kushner brushing off the question, Zelensky's winter warning. Semafor's short item confirmed the swap. The alternate leans on Axios (6a6fa29bb989): $83.3 million, the order list Wednesday, DOJ asking to replace Trump under the Westfall Act of 1988, federal defamation suits barred so the suit would effectively be wiped away, the 2019 comments to the press, the DOJ quote, no argument date, the $5 million verdict's appeal declined twice and now final. BBC (50ec4f4d024f) for the 2024 defamation case following a separate trial finding him liable for sexual abuse, her account of the mid-1990s attack, and his denial that he ever met her. AP, PBS and The Hill items had no text. Photos: last two entries one photo (noon), so allowed. None on the primary: no single public subject, and a flag would take a side. The alternate took United States Supreme Court Building, an institution not among the last three entries' subjects (FDA, none, Trump) and not the subject of the scandal; commons.yml dispatched through gh api at 00:12Z and landed Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg (Joe Ravi, CC BY-SA 3.0), a single image, framed well at zoom 1.0. Cover band 8-12 after noon's 5-7; the primary drew 11 (and 6 and 14), the alternate 10 (and 6 and 17). Render: the primary passed on the fifth pass (the 8-12 script 371 to 286, the 13-17 script 480 to 267, why lines to one sentence, five Try answers to one line, 8-12 and 13-17 why_long cut under the 335-character summary), then once more after the cover showed a three-line question: 'Why would enemies swap soldiers?' to 'Why swap soldiers in a war?', and a second why sentence added back on 8-12 and 13-17 where the cards showed room. The alternate passed on the fifth (summary 352 to 338, the 8-12 script 399 to 301, the 13-17 script 436 to 285, all three why_long cut under the summary), then once more after the cover showed a three-line headline: 59 characters to 44. voice.py flagged nothing on either. All ten slides looked at: both headlines two lines, both cover questions two lines. Reel built for the primary, 14.2s, no REEL line. Publish: no GitHub MCP tool in the session; publish.yml dispatched through gh api."
  }
 ]
