@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-17",
+  "category": "Health",
+  "outlet": "Semafor",
+  "source_url": "https://www.semafor.com/article/12/15/2026/americans-increasingly-favor-government-run-healthcare-poll-finds",
+  "source_domain": "semafor.com",
+  "headline": "A record 53% want government health care.",
+  "summary": "Gallup and West Health asked Americans which they would rather have: a health system run by the government, or one run by private insurers. A record 53% picked the government. 42% picked private insurance. Three in four call the system a crisis or badly broken, yet seven in ten rate their own care well. 80% are unhappy with the cost.",
+  "cover_question": {
+    "band": "5-7",
+    "q": "Who pays when we see the doctor?"
+  },
+  "cover_answer": "Mostly insurance, for now. 53 in 100 want that changed.",
+  "table_question": "If most of your friends wanted a new rule, should it just happen?",
+  "ages": {
+    "5-7": {
+      "chip": "Bring it up if it fits the day",
+      "script": "A big survey asked grown-ups who should pay the doctor when people get sick. Picture 100 grown-ups in a room: 53 stood on the government's side, 42 on the companies' side. The most ever picked the government. Nothing changes at your doctor's office. The grown-ups are working it out.",
+      "why": "A hundred people in a room turns a percentage into something they can see. Their own doctor's office stays the same. At this age a number is only real once it is a crowd they can count.",
+      "why_long": "A five-year-old reasons from what is in front of them, so 53% becomes 100 grown-ups in a room with a line down the middle. That is the picture they keep. The script says nothing changes at their own doctor's office, the one part they can check. Expect \"who pays our doctor?\" Honest answer: we do, and insurance helps."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "Gallup asked Americans to pick: a health system run by the government, or by private insurers. 53 in 100 picked the government, the most ever. Prices rose, 80% got angry at the cost, more called the system broken. Like a class voting out the referee after a season of bad calls.",
+      "why": "Price to anger to a new referee is a chain they can follow. At this age they test whether bad rules ever change. The referee is that test.",
+      "why_long": "A child this age is working out cause and effect and whether rules are fair, so the script hands them a chain: prices rose, people got angry, more called the system broken, more wanted a new boss. Voting out the referee is a fix they have tried at recess. Expect \"so will it change?\" Honest answer: not from a poll. Congress does."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "If 53% want government-run health care, why do three in four also call the system a crisis while seven in ten like their own care? Gallup's poll holds both. Democrats and independents drove the shift. Congress fights over Medicaid cuts next year. What would you give up for it?",
+      "why": "Liking your own care and hating the system are both true. Holding both at once is new at this age. The last question asks them to price it.",
+      "why_long": "A teenager can hold two true things at once, and this poll is built from two: seven in ten like their own care, three in four call the system a crisis. The script hands them both and asks what the trade would cost, the real work of arguing. Expect \"which side are you on?\" Honest answer: tell them, then ask what the poll left out."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Who pays when we see the doctor?",
+        "a": "Mostly insurance companies, often through a parent's job. 53 of 100 grown-ups said the government should."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why did more people change their minds?",
+        "a": "Costs spiked. 80% are unhappy with the cost, and 43% call coverage poor."
+      },
+      {
+        "q": "Does a poll change the law?",
+        "a": "No. It tells lawmakers what people want. Congress decides."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "If most want it, why not do it?",
+        "a": "A poll is not a vote, and next year's fight in Congress is over Medicaid cuts."
+      },
+      {
+        "q": "Why like your own care but hate the system?",
+        "a": "The poll found that split. Cost is the gap: 80% are unhappy with it."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#GallupPoll",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 7,
+    "8-12": 9,
+    "13-17": 15
+  },
+  "caption": "Mostly insurance, for now. 53 in 100 want that changed.\n\nGallup and West Health asked Americans which they would rather have: a health system run by the government, or one run by private insurers. A record 53% picked the government. 42% picked private insurance. Three in four call the system a crisis or badly broken, yet seven in ten rate their own care well. 80% are unhappy with the cost.\n\nSource: Semafor\n\nSwipe for what to say at age 7, at 9, and at 15.\n\nThe dinner table question: If most of your friends wanted a new rule, should it just happen? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #GallupPoll #DinnerTableNews"
+}
