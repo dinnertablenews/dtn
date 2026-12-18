@@ -7043,5 +7043,39 @@
   "publish_run": 50191384869,
   "published": "https://www.instagram.com/p/DhEphdZDhja/",
   "published_at": "2026-12-18T02:10:39+0000"
+ },
+ {
+  "slug": "2026-12-18-morning",
+  "slot": "morning",
+  "date": "2026-12-18",
+  "category": "Security",
+  "headline": "Who let Nvidia chips reach China? Lutnick says not him.",
+  "cluster_headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+  "outlet": "PBS NewsHour",
+  "photo": false,
+  "photo_subject": null,
+  "cover_band": "13-17",
+  "ages_named": {
+   "5-7": 6,
+   "8-12": 10,
+   "13-17": 16
+  },
+  "publish_target": "2026-12-18T06:55-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-18-morning-alt",
+   "category": "Government",
+   "headline": "Ogles reported a $320,000 loan. He put in $20,000.",
+   "photo": false,
+   "photo_subject": null,
+   "cluster_headline": "Rep. Andy Ogles referred for possible prosecution by House ethics panel",
+   "outlet": "PBS NewsHour",
+   "ages_named": {
+    "5-7": 6,
+    "8-12": 8,
+    "13-17": 17
+   }
+  },
+  "note": "Morning 2026-12-18. Run fired at 05:10 CT, an hour before the task's 06:10, for the 07:00 slot; the schedule is still pinned to UTC. Target drawn once at 05:11 CT: 2026-12-18T06:55-06:00. Headlines were the 06:41Z pull; no fetch.yml dispatch. Rank: #1 the Epstein veto override moving on (Trump's 'nothing to hide', Gabbard breaking with him, survivors suing the DOJ; AP, Axios, BBC, PBS, Semafor, The Hill; 6 outlets, 36 items), #2 Lutnick's Senate Banking hearing on Nvidia chips reaching China (AP, Axios, BBC, Semafor, The Hill; 5 outlets, 10 items), #3 the House Ethics referral of Andy Ogles (AP, PBS, The Hill; 3), #4 the judge releasing the 15-year-old in the NYC subway killing (3), #5 Arkansas suspending its chief justice over the bar exam scandal (3), #6 Trump firing Tammy Bruce (3), #7 PBS's Lutnick coverage (2), #8 Burnham's plan to abolish the House of Lords (2), #9 the Bondi inquiry (2), #10 AmericaFest (2), #11 Glossip sentenced to time served (2), #12 five charged over selling security clearances (2), #13 slowest US population growth on record (2), #14 mortgage rates at 7.15% (2), #15 the Vox raid (2). Rule 3: the last Good news entry is 2026-12-16-evening (the prisoner swap) and three stories have run since, so this is not the positive slot; the count stands at 4 after this slot, so noon is the positive one. Rule 1: #1 is yesterday evening's override with the headline moved on, so it is out. Rule 4: morning takes #2, the Lutnick hearing. Category Security by the 2026-11-08-evening precedent (chip export rules); Security last ran 2026-12-12. Rule 2: first slot of the day, no clash; the lead subject is Howard Lutnick. Not a hard story, no shield. Rule 8: the alternate is the highest remaining cluster of another category passing 1, 2 and 6. #3 the Ogles referral is Government, a new event, and its lead subject is Ogles; it is the alternate. #4 was not reached, and would have been skipped anyway: its subject is a 15-year-old suspect. Sources: the primary from PBS NewsHour's takeaways (9bf06be3aa89): three hours before Senate Banking, Megaspeed added to the entity list in late November once the affair was public, Lutnick putting the onus on Bessent and Greer as the China trade team and calling himself an implementer, Bessent's 'Commerce has the pen', 'in some respects I have responsibility', Warren's kiddie table line, Trump saying he defended himself very well, Scott asking Bessent and Greer to testify. BBC (e223a2c59c34) for the calls to quit, Kennedy's 'hurting your country', Kim calling for him to resign, McCormick on Cantor Fitzgerald, the chips barred since late 2022; Axios (0990c11b460b) for the White House's complete confidence statement; Semafor (6a3a0908130d) for no Senate Republican newly calling for his ouster and Democrats taking over Congress next month with the inquiry just beginning. AP and The Hill had no text. The alternate from PBS NewsHour's AP text (a6d272b712e3), the only article with text: the $320,000 loan reported against $20,000 transferred, two years of concealment, donors sent to an unregistered committee and $15,000 moved to his personal account, the Fifth, his lost primary, his vote against the Epstein override. Photos: the last two entries were none and the Capitol, so allowed. Lutnick is excluded (the hearing is a scandal about him and he faces calls to quit). The primary tried Herbert C. Hoover Building, the Commerce headquarters: commons.yml at 11:14Z found a 720x582 infobox image, too small. Then United States Department of Commerce at 11:17Z: the seal, an SVG at 720x720, too small. No third try; the primary runs without a photo. The alternate takes none: Ogles is referred for prosecution and the Capitol was the last entry's subject. Cover band 13-17 after last evening's 8-12; the primary drew 16 (and 6 and 10), the alternate 17 (and 6 and 8). Render: the primary failed three times (8-12 and 13-17 bottom blocks 178px and 120px past the slide, then 49px on 8-12 twice): the 8-12 script 413 to 296, its why line to one line, the 13-17 script 361 to 289, every Try answer to one line, all three why_long cut under the 339-character summary. The cover question 'If it happens on your watch, is it your fault?' passed the check but ran three lines under a two-line headline, so it became 'On your watch, your fault?' and passed on the fifth pass. The alternate failed twice (5-7 37px, 8-12 178px, 13-17 178px over, then why_long over the summary): the 5-7 script 337 to 322, the 8-12 script 349 to 282, the 13-17 script 360 to 284, Try answers to one line, the summary 389 to 338 and all three why_long cut under it; passed on the third pass. voice.py clean on both. All ten slides looked at: both headlines two lines, both cover questions two lines. Reel built for the primary, 13.6s, no REEL line. Publish: no GitHub MCP tool in the session; publish.yml dispatched through gh api."
  }
 ]
