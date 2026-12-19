@@ -1,9 +1,172 @@
 {
- "fetched_at": "2026-12-19T02:15:25.259127+00:00",
+ "fetched_at": "2026-12-19T08:02:06.491580+00:00",
  "window_hours": 48,
- "count": 407,
- "errors": [],
+ "count": 365,
+ "errors": [
+  {
+   "source": "ap",
+   "url": "https://news.google.com/rss/search?q=site:apnews.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:apnews.com+when:1d&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+   "source": "insideclimate",
+   "url": "https://insideclimatenews.org/feed/",
+   "error": "403 Client Error: Forbidden for url: https://insideclimatenews.org/feed/"
+  }
+ ],
  "items": [
+  {
+   "title": "The growing appeal of a handmade Christmas",
+   "link": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
+   "summary": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
+   "published": "2026-12-19T07:15:33+00:00",
+   "source": "bbc",
+   "outlet": "BBC News",
+   "counted": true,
+   "section": "climate",
+   "id": "cd44af2e24e0",
+   "article_url": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
+   "has_text": true
+  },
+  {
+   "title": "Second Google engineer resigns publicly amid AI concerns",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+   "summary": "Second Google engineer resigns publicly amid AI concerns AP News",
+   "published": "2026-12-19T07:02:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "c5f566d57d67",
+   "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+   "has_text": false
+  },
+  {
+   "title": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0ZKYThWaVl4WEQyQWJWRDNjZmh5eEc1dkhmTWFiLUpTNXJmOWdOc2k5RW84cEFJTUgxaHJMLWRpZi1RY21BSWV1TlFsMUdjbVVYZ0lBSTF2NHVMQ0R6UUVUa3ZqbUVnTWJpZV9oMi1kZ01EMlV2QTlZX2k1WXBJUUlaZHB1TU9mLS01Y2kyMA?oc=5",
+   "summary": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup AP News",
+   "published": "2026-12-19T05:29:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "733d3dfbb74d",
+   "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0ZKYThWaVl4WEQyQWJWRDNjZmh5eEc1dkhmTWFiLUpTNXJmOWdOc2k5RW84cEFJTUgxaHJMLWRpZi1RY21BSWV1TlFsMUdjbVVYZ0lBSTF2NHVMQ0R6UUVUa3ZqbUVnTWJpZV9oMi1kZ01EMlV2QTlZX2k1WXBJUUlaZHB1TU9mLS01Y2kyMA?oc=5",
+   "has_text": false
+  },
+  {
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "published": "2026-12-19T05:13:33+00:00",
+   "source": "bbc",
+   "outlet": "BBC News",
+   "counted": true,
+   "section": "top",
+   "id": "8aa683f14604",
+   "article_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "has_text": true
+  },
+  {
+   "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
+   "published": "2026-12-19T05:05:00+00:00",
+   "source": "nasa",
+   "outlet": "NASA",
+   "counted": false,
+   "section": "top",
+   "id": "bcd359a758eb"
+  },
+  {
+   "title": "Why NeeDoh squishies have made ‘every month like Christmas’ for small toy stores",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa29uNzFseEY4dVlLdms3VElERXBlZjVxQm11LVQ5Njc0U1FnRW5CRkRZYnFETjVUX3ZhSmpIZlFjNXJwcWJfVXhUbzJvZzFwYm9nNzg0VFRpZURZZFVZMmpUUDY5ZndYWjhPT2k4aE5DMkZHZzlCR0phQVRnM2dJODUwaGVjYmc2Sm90bWlUTURBcVNzVU5UWlpYTmhkTGRrejQw?oc=5",
+   "summary": "Why NeeDoh squishies have made ‘every month like Christmas’ for small toy stores AP News",
+   "published": "2026-12-19T05:01:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "b7772612de1e",
+   "article_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa29uNzFseEY4dVlLdms3VElERXBlZjVxQm11LVQ5Njc0U1FnRW5CRkRZYnFETjVUX3ZhSmpIZlFjNXJwcWJfVXhUbzJvZzFwYm9nNzg0VFRpZURZZFVZMmpUUDY5ZndYWjhPT2k4aE5DMkZHZzlCR0phQVRnM2dJODUwaGVjYmc2Sm90bWlUTURBcVNzVU5UWlpYTmhkTGRrejQw?oc=5",
+   "has_text": false
+  },
+  {
+   "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+   "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+   "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+   "published": "2026-12-19T04:47:47+00:00",
+   "source": "bbc",
+   "outlet": "BBC News",
+   "counted": true,
+   "section": "top",
+   "id": "7b9ddd3405b7",
+   "article_url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+   "has_text": true
+  },
+  {
+   "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+   "summary": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson AP News",
+   "published": "2026-12-19T03:46:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "c9157a98993f",
+   "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+   "has_text": false
+  },
+  {
+   "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+   "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+   "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+   "published": "2026-12-19T03:33:24+00:00",
+   "source": "bbc",
+   "outlet": "BBC News",
+   "counted": true,
+   "section": "top",
+   "id": "6a5212e6db5a",
+   "article_url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+   "has_text": true
+  },
+  {
+   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+   "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+   "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
+   "published": "2026-12-19T03:21:02+00:00",
+   "source": "nasa",
+   "outlet": "NASA",
+   "counted": false,
+   "section": "top",
+   "id": "eb6d89669ef7"
+  },
+  {
+   "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+   "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+   "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+   "published": "2026-12-19T03:10:23+00:00",
+   "source": "bbc",
+   "outlet": "BBC News",
+   "counted": true,
+   "section": "top",
+   "id": "90823de47ca9",
+   "article_url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+   "has_text": true
+  },
+  {
+   "title": "Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5",
+   "summary": "Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido AP News",
+   "published": "2026-12-19T02:59:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "6bc711ea406b",
+   "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5",
+   "has_text": false
+  },
   {
    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
    "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
@@ -12,7 +175,7 @@
    "source": "bbc",
    "outlet": "BBC News",
    "counted": true,
-   "section": "climate",
+   "section": "top",
    "id": "79a83412aa96",
    "article_url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
    "has_text": true
@@ -31,6 +194,19 @@
    "has_text": true
   },
   {
+   "title": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSll0X3ZxdHdhR0p4THpPUHFabEV4YmxROERYLWp1U2h0c21OSjEzY1V6REdOZ3JkWEZ1Z1JxMUtYbDg3UzFtNFdaODlnc1ZOTFJCa09URTdrak55ZlktTlZORm1FeUxSb29sZWtGVjBVOXVHcFlPUW4tUUNXZHBkY2NDenJ2TE9GWDNQOU5iZzhsdk1nWHoyRE51SkNQUmtXc2xZMU1Bdw?oc=5",
+   "summary": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times AP News",
+   "published": "2026-12-19T01:44:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "7b6ad0d8e813",
+   "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSll0X3ZxdHdhR0p4THpPUHFabEV4YmxROERYLWp1U2h0c21OSjEzY1V6REdOZ3JkWEZ1Z1JxMUtYbDg3UzFtNFdaODlnc1ZOTFJCa09URTdrak55ZlktTlZORm1FeUxSb29sZWtGVjBVOXVHcFlPUW4tUUNXZHBkY2NDenJ2TE9GWDNQOU5iZzhsdk1nWHoyRE51SkNQUmtXc2xZMU1Bdw?oc=5",
+   "has_text": false
+  },
+  {
    "title": "US soldier who bet $400K on Maduro’s capture found guilty of wire fraud",
    "link": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/",
    "summary": "The U.S. soldier who allegedly made $400,000 off a Polymarket trade regarding the capture of Venezuelan President Nicolás Maduro was found guilty of wire fraud on Friday. A federal jury in Manhattan delivered the guilty verdict against U.S. Special Forces soldier Gannon Ken Van Dyke but acquitted him of four other charges, the Associated Press…",
@@ -44,16 +220,16 @@
    "has_text": false
   },
   {
-   "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
-   "summary": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson AP News",
-   "published": "2026-12-19T01:11:00+00:00",
+   "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump’s DC projects",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMHpBeUNvaHBVemljSnhuSnU4RVNQckpoYk9SekVHbzN3cXVEcGNmX1QzX0VXREVmSlhOUnFwQkFOdkQ5QzFHb0NaalU5em5COHpjOEtwNmNIREh5TUFKWmx3WC1ZbWJVbjdXV0s1UVE3RnBtUFAzZVNaWmdXQS1ZS0ptRDE0V3Yxdkd3cXNTUmE4UUlmSXNYcUE5MnEzWHAxU0E?oc=5",
+   "summary": "Judge dubious of timing of Dec. 31 commission hearing on Trump’s DC projects AP News",
+   "published": "2026-12-19T01:30:00+00:00",
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
-   "id": "c9157a98993f",
-   "article_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+   "section": "climate",
+   "id": "99d7705a61b8",
+   "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMHpBeUNvaHBVemljSnhuSnU4RVNQckpoYk9SekVHbzN3cXVEcGNmX1QzX0VXREVmSlhOUnFwQkFOdkQ5QzFHb0NaalU5em5COHpjOEtwNmNIREh5TUFKWmx3WC1ZbWJVbjdXV0s1UVE3RnBtUFAzZVNaWmdXQS1ZS0ptRDE0V3Yxdkd3cXNTUmE4UUlmSXNYcUE5MnEzWHAxU0E?oc=5",
    "has_text": false
   },
   {
@@ -67,6 +243,32 @@
    "section": "top",
    "id": "8d442a1af84f",
    "article_url": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/",
+   "has_text": false
+  },
+  {
+   "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUoyeTBySkJEY2ZDeHR3bENwUUhfOFdKU1EtVkJ2YlBZcWZ5UmVyekFaQTdzTFQ0RzRISFVRQ2VnTXV3VWhsQTZTcnBpTExsWXZKXzVFWGZvWklrQzNvUGx6S0ZvUXBYMzBBaExteEN6UmlJcWVoaC1TUjJrQXF5NFFaSExFd2twQm9RTWgwZllwRGxnd3UtUk0wQzc5SnhnMHRQVjhkbw?oc=5",
+   "summary": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal AP News",
+   "published": "2026-12-19T01:05:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "4ad8eb3c78bc",
+   "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUoyeTBySkJEY2ZDeHR3bENwUUhfOFdKU1EtVkJ2YlBZcWZ5UmVyekFaQTdzTFQ0RzRISFVRQ2VnTXV3VWhsQTZTcnBpTExsWXZKXzVFWGZvWklrQzNvUGx6S0ZvUXBYMzBBaExteEN6UmlJcWVoaC1TUjJrQXF5NFFaSExFd2twQm9RTWgwZllwRGxnd3UtUk0wQzc5SnhnMHRQVjhkbw?oc=5",
+   "has_text": false
+  },
+  {
+   "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEh6N2FFY0V4UFl6QloyVEFEZGRreWgxYzRwaWxKd3JqS1VlS1dZV2dvV29uSEkycjZZYWkxWlNhTWE2ZnNBbVJJRm1Eb1Y5aDZ5dHdOc0d4ZkVWYmttcDNPMnF3bDNsbHY0emEzR1huSlQ5WUtBZDV0a1dGay1jRk51dmJWcGJQX0otZUFLRlRtTGlaaVV1U3E4TzZOTWs?oc=5",
+   "summary": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela AP News",
+   "published": "2026-12-19T00:56:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "f36f3f385492",
+   "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEh6N2FFY0V4UFl6QloyVEFEZGRreWgxYzRwaWxKd3JqS1VlS1dZV2dvV29uSEkycjZZYWkxWlNhTWE2ZnNBbVJJRm1Eb1Y5aDZ5dHdOc0d4ZkVWYmttcDNPMnF3bDNsbHY0emEzR1huSlQ5WUtBZDV0a1dGay1jRk51dmJWcGJQX0otZUFLRlRtTGlaaVV1U3E4TzZOTWs?oc=5",
    "has_text": false
   },
   {
@@ -161,19 +363,6 @@
    "has_text": true
   },
   {
-   "title": "Rubio determines Somali refugees without permanent residence can be deported",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNXZXb2FJY0RlM0FRUTQ4Ql9YN050Z21KeEI0ZDFQY215OXdvVnZPRkdMT3NUeUgyekQzRmdGN1RzTHdxaTI5aWdldmhwOTdjMkZGLVR4c0VSSHVkNEoxWmNUeEF0SXh1LVFwWjJjQlZTVlh6QjA2bjM5eWRSYU1wSzJDbmV5MUJQbF9NcEtCZ0hwelphakdGRlIwZlhaWDVMVVBWR09aNA?oc=5",
-   "summary": "Rubio determines Somali refugees without permanent residence can be deported AP News",
-   "published": "2026-12-19T00:12:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "0d6db566a7ed",
-   "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNXZXb2FJY0RlM0FRUTQ4Ql9YN050Z21KeEI0ZDFQY215OXdvVnZPRkdMT3NUeUgyekQzRmdGN1RzTHdxaTI5aWdldmhwOTdjMkZGLVR4c0VSSHVkNEoxWmNUeEF0SXh1LVFwWjJjQlZTVlh6QjA2bjM5eWRSYU1wSzJDbmV5MUJQbF9NcEtCZ0hwelphakdGRlIwZlhaWDVMVVBWR09aNA?oc=5",
-   "has_text": false
-  },
-  {
    "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
    "link": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
    "summary": "Some AI-powered talking toys have landed on the naughty lists of major U.S. retailers this holiday season for veering into sexually explicit topics, offering dangerous suggestions and potentially harming children's development during conversations.",
@@ -185,19 +374,6 @@
    "id": "f54ae6b6f6d8",
    "article_url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
    "has_text": true
-  },
-  {
-   "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
-   "summary": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea AP News",
-   "published": "2026-12-19T00:05:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "1af64591585a",
-   "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
-   "has_text": false
   },
   {
    "title": "A little boy's thank you letter takes this Indian film to Oscars",
@@ -239,19 +415,6 @@
    "has_text": true
   },
   {
-   "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump’s DC projects",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMHpBeUNvaHBVemljSnhuSnU4RVNQckpoYk9SekVHbzN3cXVEcGNmX1QzX0VXREVmSlhOUnFwQkFOdkQ5QzFHb0NaalU5em5COHpjOEtwNmNIREh5TUFKWmx3WC1ZbWJVbjdXV0s1UVE3RnBtUFAzZVNaWmdXQS1ZS0ptRDE0V3Yxdkd3cXNTUmE4UUlmSXNYcUE5MnEzWHAxU0E?oc=5",
-   "summary": "Judge dubious of timing of Dec. 31 commission hearing on Trump’s DC projects AP News",
-   "published": "2026-12-18T23:54:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "climate",
-   "id": "99d7705a61b8",
-   "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMHpBeUNvaHBVemljSnhuSnU4RVNQckpoYk9SekVHbzN3cXVEcGNmX1QzX0VXREVmSlhOUnFwQkFOdkQ5QzFHb0NaalU5em5COHpjOEtwNmNIREh5TUFKWmx3WC1ZbWJVbjdXV0s1UVE3RnBtUFAzZVNaWmdXQS1ZS0ptRDE0V3Yxdkd3cXNTUmE4UUlmSXNYcUE5MnEzWHAxU0E?oc=5",
-   "has_text": false
-  },
-  {
    "title": "Congo races to contain Ebola as outbreak nears city of 17 million",
    "link": "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million",
    "summary": "The Democratic Republic of the Congo is in the grip of the second-largest Ebola outbreak on record, with more than 13,000 confirmed cases, over 6,500 deaths and no approved vaccine for the rare strain driving it. Geoff Bennett discussed the growing crisis with Anne Rimoin, a professor of epidemiology at the UCLA Fielding School of Public Health who has spent more than two decades working in Congo.",
@@ -263,19 +426,6 @@
    "id": "578123297ab8",
    "article_url": "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million",
    "has_text": true
-  },
-  {
-   "title": "Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXh0eVpEdE5MbzVNLWJjYXlvZ0ZZSFNfWXhfVVZFVmItWVRtRmc3Z1lubXpEOVdRSzY5VHpIYWxoYmdPeTR5akFtZXh5cERTR3poMWtnZTV0RExYZDdOM3RrVGVuT05qRFRuM3dvM1hoLW1ONFp3c0ZlUkFXUkNkMVFwYmVvbDRYQUpMMk96UUxSbFNPbkItTkJMQU1hTDZt?oc=5",
-   "summary": "Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay AP News",
-   "published": "2026-12-18T23:50:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "7b7d4662242e",
-   "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXh0eVpEdE5MbzVNLWJjYXlvZ0ZZSFNfWXhfVVZFVmItWVRtRmc3Z1lubXpEOVdRSzY5VHpIYWxoYmdPeTR5akFtZXh5cERTR3poMWtnZTV0RExYZDdOM3RrVGVuT05qRFRuM3dvM1hoLW1ONFp3c0ZlUkFXUkNkMVFwYmVvbDRYQUpMMk96UUxSbFNPbkItTkJMQU1hTDZt?oc=5",
-   "has_text": false
   },
   {
    "title": "What's in the Protect College Sports Act and how it could transform the NCAA",
@@ -324,22 +474,9 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "e5c43b218d68",
    "article_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1SSDh3dGE3Nm1uTldwejA5eTYteGJUR01rdjJYX19kTTlQbTV5VXNCd3JVbmUwbUthTDZyX3NWYUtZT215RkRlWHFqU0h1RXpjVmdfSWdNdVR2bFZ1V2sxT29mdmp6ako4MnA5VjVQMk9aVFVjakJsNlNwMnFMTnc4cDc4UHpubmNOWlJLakk3UWlWMkltTi0xeklWLWREYkd0WFUwVkNCQ18zemllOG1lOUF2b1Z6OU92Tw?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSll0X3ZxdHdhR0p4THpPUHFabEV4YmxROERYLWp1U2h0c21OSjEzY1V6REdOZ3JkWEZ1Z1JxMUtYbDg3UzFtNFdaODlnc1ZOTFJCa09URTdrak55ZlktTlZORm1FeUxSb29sZWtGVjBVOXVHcFlPUW4tUUNXZHBkY2NDenJ2TE9GWDNQOU5iZzhsdk1nWHoyRE51SkNQUmtXc2xZMU1Bdw?oc=5",
-   "summary": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times AP News",
-   "published": "2026-12-18T23:41:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "7b6ad0d8e813",
-   "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSll0X3ZxdHdhR0p4THpPUHFabEV4YmxROERYLWp1U2h0c21OSjEzY1V6REdOZ3JkWEZ1Z1JxMUtYbDg3UzFtNFdaODlnc1ZOTFJCa09URTdrak55ZlktTlZORm1FeUxSb29sZWtGVjBVOXVHcFlPUW4tUUNXZHBkY2NDenJ2TE9GWDNQOU5iZzhsdk1nWHoyRE51SkNQUmtXc2xZMU1Bdw?oc=5",
    "has_text": false
   },
   {
@@ -369,19 +506,6 @@
    "has_text": true
   },
   {
-   "title": "2 Michigan deputies shot, critically wounded while making welfare check at home",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1FVWU1tb21ZYUdKdkNyZEJ6UmFlRmgtSld4UEd5YmV3ZUNIMzhJWERpRjF4SnQtZUFxRko4N0xGa01EWTdueFVtVkpQSW5CYVhyZTBHaUhvaE54VjRsbUxsd0NLTllxUVBPRDg0MTdoamo0a2tHb19laFQ5YnVFSkdvcHdSUFlVNVlFbDdMelNBdWdGODFMVQ?oc=5",
-   "summary": "2 Michigan deputies shot, critically wounded while making welfare check at home AP News",
-   "published": "2026-12-18T23:32:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "ba8a9c0dfe4a",
-   "article_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1FVWU1tb21ZYUdKdkNyZEJ6UmFlRmgtSld4UEd5YmV3ZUNIMzhJWERpRjF4SnQtZUFxRko4N0xGa01EWTdueFVtVkpQSW5CYVhyZTBHaUhvaE54VjRsbUxsd0NLTllxUVBPRDg0MTdoamo0a2tHb19laFQ5YnVFSkdvcHdSUFlVNVlFbDdMelNBdWdGODFMVQ?oc=5",
-   "has_text": false
-  },
-  {
    "title": "The standout movies of 2026, selected by two leading film critics",
    "link": "https://www.pbs.org/newshour/show/the-standout-movies-of-2026-selected-by-two-leading-film-critics",
    "summary": "The holidays are a great time to catch up on the year's best films, whether streaming at home or heading to the theater. To highlight some of the best movies of the year, Jeffrey Brown sat down with two film critics who shared their top picks: Justin Chang of The New Yorker and Bob Mondello of NPR. It's part of our arts and culture series, CANVAS.",
@@ -402,7 +526,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "05393fb7bf67",
    "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHVEcEFuYXN6dFZqSHNFQWR6eS1WUVp1UHF3UndVcWJEMzNTeGNPRXRpQzU0QVljV0JSTGhTRnJHNGw3SkNjc0dnbnRMLWp1ODlJZS1hbW5Fd0FGaktUN2h4QWNvU0s3Unl0M1NoLUFZN0VUX0ZHcXAwekhBSDZnY29DQnNkbE56REV3VUhaSkpueGt6UWFBT2p0eXg?oc=5",
    "has_text": false
@@ -434,19 +558,6 @@
    "has_text": false
   },
   {
-   "title": "Driver who killed woman in road rage encounter called 911 after firing gun, San Francisco police say",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUVrQkstZThjUFNzdDZ2Z25aVXJvQ0U2N0FWOUktVnRNQ0RUdWpZYnAtS2s1UHI3QlN0NlcwSzgxUG9zLTlTNnA3QWdqUTVSMjREQkN1YUtvSEhGSklNY190MTNfaFBkY3VrSndMZFc2cV9WeTZxMUo4ZTJ4TC0zLXdIZEtWZHJRM042NTZmTDh5Skxvd1k2bEJLUGpORlZhZDhGb3hkOFZ3LXRpc0NWYg?oc=5",
-   "summary": "Driver who killed woman in road rage encounter called 911 after firing gun, San Francisco police say AP News",
-   "published": "2026-12-18T23:23:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "32c77329bf84",
-   "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUVrQkstZThjUFNzdDZ2Z25aVXJvQ0U2N0FWOUktVnRNQ0RUdWpZYnAtS2s1UHI3QlN0NlcwSzgxUG9zLTlTNnA3QWdqUTVSMjREQkN1YUtvSEhGSklNY190MTNfaFBkY3VrSndMZFc2cV9WeTZxMUo4ZTJ4TC0zLXdIZEtWZHJRM042NTZmTDh5Skxvd1k2bEJLUGpORlZhZDhGb3hkOFZ3LXRpc0NWYg?oc=5",
-   "has_text": false
-  },
-  {
    "title": "Army’s divers are putting underwater robots to work",
    "link": "https://www.defenseone.com/technology/2026/12/armys-divers-are-putting-underwater-robots-work/417910/",
    "summary": "Didn’t know the service had divers? They help its hundreds of ocean-going ships.",
@@ -471,6 +582,19 @@
    "id": "94af94b17315"
   },
   {
+   "title": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGVGeEl6LW5pZEpwclZEc3ZTTFhLTll2R2tzYlFldFZrOFM1cEtaa3VOUW5GMmRad05sQ1lSQjZxT0F1RE1nSkhTbHctY1ZuZ3dVRVdzT09UUmZDb3ZSeE5oMFFoOUQwRXF1N3d6ck1mRHl6dGhFN254OEZsSUlSMmg1Y0JYRGpVaHBaT3dyQzNNSEU2am5GMmhzUmRXWTdT?oc=5",
+   "summary": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader AP News",
+   "published": "2026-12-18T23:16:09+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "86e704ce2b4f",
+   "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGVGeEl6LW5pZEpwclZEc3ZTTFhLTll2R2tzYlFldFZrOFM1cEtaa3VOUW5GMmRad05sQ1lSQjZxT0F1RE1nSkhTbHctY1ZuZ3dVRVdzT09UUmZDb3ZSeE5oMFFoOUQwRXF1N3d6ck1mRHl6dGhFN254OEZsSUlSMmg1Y0JYRGpVaHBaT3dyQzNNSEU2am5GMmhzUmRXWTdT?oc=5",
+   "has_text": false
+  },
+  {
    "title": "Peak darkness arrives with the winter solstice on Monday, but it gets brighter from there",
    "link": "https://www.pbs.org/newshour/science/peak-darkness-arrives-with-the-winter-solstice-on-monday-but-it-gets-brighter-from-there",
    "summary": "There's still plenty of cold in store for the coming winter, but at least it will start getting brighter soon.",
@@ -484,16 +608,16 @@
    "has_text": true
   },
   {
-   "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEh6N2FFY0V4UFl6QloyVEFEZGRreWgxYzRwaWxKd3JqS1VlS1dZV2dvV29uSEkycjZZYWkxWlNhTWE2ZnNBbVJJRm1Eb1Y5aDZ5dHdOc0d4ZkVWYmttcDNPMnF3bDNsbHY0emEzR1huSlQ5WUtBZDV0a1dGay1jRk51dmJWcGJQX0otZUFLRlRtTGlaaVV1U3E4TzZOTWs?oc=5",
-   "summary": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela AP News",
-   "published": "2026-12-18T23:05:47+00:00",
+   "title": "Trump won’t get rid of buffer that blocks new oil and gas drilling around historic Chaco park",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeFlXc3BSQklOT2I2SGd3eTFadDFjcmNYMkI1VlRJSHlac3hFRWVyQ0gxdWhScEo3Nzdsa3pNc2VXWjFVbXdlZ3REa1dGRE1HYUw3eGZMQ3g2MmR4SEVaN3RFaUJaVXJfOEVLR2VVd1ZCYkJ6YlpWTTRMU3dFYzB6LVVKV0hUWlN1djV3XzFHUWE0Rmh6MEVRMWNURTdud0hs?oc=5",
+   "summary": "Trump won’t get rid of buffer that blocks new oil and gas drilling around historic Chaco park AP News",
+   "published": "2026-12-18T23:03:00+00:00",
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
-   "id": "f36f3f385492",
-   "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEh6N2FFY0V4UFl6QloyVEFEZGRreWgxYzRwaWxKd3JqS1VlS1dZV2dvV29uSEkycjZZYWkxWlNhTWE2ZnNBbVJJRm1Eb1Y5aDZ5dHdOc0d4ZkVWYmttcDNPMnF3bDNsbHY0emEzR1huSlQ5WUtBZDV0a1dGay1jRk51dmJWcGJQX0otZUFLRlRtTGlaaVV1U3E4TzZOTWs?oc=5",
+   "section": "climate",
+   "id": "d1d35cd9ea4a",
+   "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeFlXc3BSQklOT2I2SGd3eTFadDFjcmNYMkI1VlRJSHlac3hFRWVyQ0gxdWhScEo3Nzdsa3pNc2VXWjFVbXdlZ3REa1dGRE1HYUw3eGZMQ3g2MmR4SEVaN3RFaUJaVXJfOEVLR2VVd1ZCYkJ6YlpWTTRMU3dFYzB6LVVKV0hUWlN1djV3XzFHUWE0Rmh6MEVRMWNURTdud0hs?oc=5",
    "has_text": false
   },
   {
@@ -533,19 +657,6 @@
    "section": "top",
    "id": "9de67d846898",
    "article_url": "https://thehill.com/policy/healthcare/6292114-rand-paul-blocks-insulin-act/",
-   "has_text": false
-  },
-  {
-   "title": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5",
-   "summary": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream AP News",
-   "published": "2026-12-18T22:56:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "cb9fc7210aaa",
-   "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXNYbFBwRVpmaUtlcVRoaWNwNzhnaFdTMzdBdFpWRkc5eFNjR25ZTXVMdjNVNE1HY2hKNFZZRWRKZTBtZWVZcVVIbEZTbU9FM0psUVNMNkxYbnNEb0dBNEJlbjBWOU1IX1BsUUFMR2RaTndXNFRHTVVETFJSVzFndmJmQk9jRkZNUnlHWjlwMDZINHpWSFptaE8yVkpNZw?oc=5",
    "has_text": false
   },
   {
@@ -595,7 +706,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "4392d28d5dfb",
    "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajhndGlwMUd5bmpfOVk2S1JEWTJhZ0std2RjTDV1U1g1VDdmREdmZ0hzR3R1MUxCUnd1RTdpOFF2VFZPUUJ4Zzh6bG5OdmhyS3VEZU9GamxGOVZwN2NjLUQyWGVDRTJtdnd3RUdzZ2NlODhFUldQdXZWTUNiMm5CYnltWE9iNXhKajM3OER3?oc=5",
    "has_text": false
@@ -621,7 +732,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "ffa2559d6218",
    "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXRJWUxsOFVVMktkUF9NdWQ4cGJBVjg4aVhLc2JELUpZRUlEVXFJSEplY3pjY0pTcTNycTZWdVRaVTd3YkJTTnNFb0tNaVZmbzB5dy1kRTgtXzJHZ3VscWJxdVpYYmxDclMxXzZxb05tSk43d1hMX0xmVmxlT19UWnVXcjE4d1hsS2k2SWZEQ3lyRkw2dlE?oc=5",
    "has_text": false
@@ -692,19 +803,6 @@
    "has_text": false
   },
   {
-   "title": "Divided Arizona Utility Regulators Pass Major Rate Increase Requested by Arizona Public Service",
-   "link": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/",
-   "summary": "PHOENIX—The Arizona Corporation Commission voted Thursday to allow Arizona Public Service to raise the rates it charges its roughly 1.4 million customers and granted the utility the ability to annually raise rates without as much input from the public. Starting in the new year, APS will be able to raise its rates for residential users […]",
-   "published": "2026-12-18T22:11:38+00:00",
-   "source": "insideclimate",
-   "outlet": "Inside Climate News",
-   "counted": true,
-   "section": "top",
-   "id": "13e30c2f5049",
-   "article_url": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/",
-   "has_text": true
-  },
-  {
    "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRVRTM2plVk92bjlWNmtMckcyR1FfVVlxZkVTSGJURGdaczd2eFhuUmxyVTc5dmpSQkRIX2g3di1FYk9xRUxYcDE1WkktRnhpanV0QXg5dTRyUXhVOTBjRjFGMzhKQklzUTJ6aHdpWDRYZVVJam40QXlEclZhS0U1aDlfT3hmcGNiNTdTTEFn?oc=5",
    "summary": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO AP News",
@@ -712,7 +810,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "9264f4de7d93",
    "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRVRTM2plVk92bjlWNmtMckcyR1FfVVlxZkVTSGJURGdaczd2eFhuUmxyVTc5dmpSQkRIX2g3di1FYk9xRUxYcDE1WkktRnhpanV0QXg5dTRyUXhVOTBjRjFGMzhKQklzUTJ6aHdpWDRYZVVJam40QXlEclZhS0U1aDlfT3hmcGNiNTdTTEFn?oc=5",
    "has_text": false
@@ -751,7 +849,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "a0d5db5f58de",
    "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZl9YOGNwZFFUN2k2YkRVbHgxR2J2dTZPdEhZMTllc0xURUpXT1Q3eFFXRWpUdEdwLW5VZXRNb3RVeXFrQ2lvaGZKeFBEQ25hekc5bXZrV1BFNkFlbV9LQUxONG1DNzgyR2Etek9WOV8yNGJnZXJQdGlkSVRxVER4UTRyYjFSOEFhLUVoLTBSSHhmVVU?oc=5",
    "has_text": false
@@ -764,7 +862,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "6f50a27f7527",
    "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOei1UVnptNjdaa1V4ZVFDNnVqd2hZRHpqczZybkNJZjJsZFAxVkdzVDFEdDE5aFotTjRSeXdjNjhhVi1lUUNfaHBkbndoLThNQ3EyYTNja2l5XzN3VWY0OTg5Z0ctdTljMEVWZnNWRnFkdUNGdmg5MGZ3R1lXbjNZb3h5Y0YyX1d2UHpDNU4yMkVaNzduRkE?oc=5",
    "has_text": false
@@ -777,36 +875,23 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "6ca3cd4547e1",
    "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORFhNdEV2dXlTS25uNzMwcmo0WV8wZXpBRk12TXhkc0VibG43c1RDT2t5TVJZRXRJTUk4R1B0UGV6MFlkQ3BkanRhRVF4cy1BeEYtZm1oUWV3Rzlud0hOcTRjb3VRODI5bzVWR09RMVNsRkdRQzZGR3ljbWdHQXBaTjdoTEdDZ0RYVkJ5REhoUFcxOTBFN0x1cUlZekNHc2s?oc=5",
    "has_text": false
   },
   {
-   "title": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0NmWnF5b0RxM1prVkNFbWxxT01mN0xuemFQOFU1c0lXZnhLbndMSUUyQTJFOGl3czMybkg1bVBiRDhWWTZRUkFBMTVJTGo0bnJqbWtxNE5yTldsOEcxdy1mVDV4bHBHQnAwSDI0WXlsUkZ2VXZPWFBNeXdpXzhQc01DM2pBcDJEZnRRU3lVNE5hTUpjc1dkV0hXRmtvT1k?oc=5",
-   "summary": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo AP News",
-   "published": "2026-12-18T21:47:00+00:00",
+   "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
+   "summary": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea AP News",
+   "published": "2026-12-18T21:48:05+00:00",
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
-   "id": "cf6e6ad4bb87",
-   "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0NmWnF5b0RxM1prVkNFbWxxT01mN0xuemFQOFU1c0lXZnhLbndMSUUyQTJFOGl3czMybkg1bVBiRDhWWTZRUkFBMTVJTGo0bnJqbWtxNE5yTldsOEcxdy1mVDV4bHBHQnAwSDI0WXlsUkZ2VXZPWFBNeXdpXzhQc01DM2pBcDJEZnRRU3lVNE5hTUpjc1dkV0hXRmtvT1k?oc=5",
+   "section": "climate",
+   "id": "1af64591585a",
+   "article_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
    "has_text": false
-  },
-  {
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "published": "2026-12-18T21:45:15+00:00",
-   "source": "bbc",
-   "outlet": "BBC News",
-   "counted": true,
-   "section": "top",
-   "id": "8aa683f14604",
-   "article_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "has_text": true
   },
   {
    "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
@@ -848,6 +933,19 @@
    "has_text": true
   },
   {
+   "title": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0NmWnF5b0RxM1prVkNFbWxxT01mN0xuemFQOFU1c0lXZnhLbndMSUUyQTJFOGl3czMybkg1bVBiRDhWWTZRUkFBMTVJTGo0bnJqbWtxNE5yTldsOEcxdy1mVDV4bHBHQnAwSDI0WXlsUkZ2VXZPWFBNeXdpXzhQc01DM2pBcDJEZnRRU3lVNE5hTUpjc1dkV0hXRmtvT1k?oc=5",
+   "summary": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo AP News",
+   "published": "2026-12-18T21:31:37+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "cf6e6ad4bb87",
+   "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0NmWnF5b0RxM1prVkNFbWxxT01mN0xuemFQOFU1c0lXZnhLbndMSUUyQTJFOGl3czMybkg1bVBiRDhWWTZRUkFBMTVJTGo0bnJqbWtxNE5yTldsOEcxdy1mVDV4bHBHQnAwSDI0WXlsUkZ2VXZPWFBNeXdpXzhQc01DM2pBcDJEZnRRU3lVNE5hTUpjc1dkV0hXRmtvT1k?oc=5",
+   "has_text": false
+  },
+  {
    "title": "Military pay on the line with NDAA fight. How much could troops lose?",
    "link": "https://thehill.com/policy/defense/6291657-congress-ndaa-military-pay-raise-consequences/",
    "summary": "The House on Wednesday rejected the $1.15 trillion National Defense Authorization Act (NDAA), which included a 5 to 6 percent increase in base pay for troops. And the stall could impact service members’ annual raises for 2027. The lower chamber’s version of the annual defense funding bill proposed a two-tiered raise system for troops based…",
@@ -868,7 +966,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "84dd59450f08",
    "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2hmT3dlNW5yUkhvd1dIY1NCUWh5S1d6dVJ3TlNDRVQwTGhTV1Qxdi1OYU5uQ1ZaOGI1WEJMOVh4V2FoSlN5ckFBeDJrQ1d3Wkkzc1plSlBCdk5LTkpjUWpBSjdoNzhuZTBwWlZ1SDRtMTdNUkdfOVVaa3dEc20tLVpxdGw3NjZkdy1FbGpzaWM3aHFtLWowZVk0ZHVOa1E1VWxTeUZqMkNUTW5i?oc=5",
    "has_text": false
@@ -881,7 +979,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "4d8d8828c275",
    "article_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1JWV1lVcHdRcjI4MWZWbXpJR2hmQkh6LXU3d3FOUVY5Z0h1eEc4V3ZmajVDNUJYS0o5ekROS3VhQV8xOUxpZWo3ZWQwM2JIQUdPUVZkVjg0UU1YWUtUbXd6clVVdTZNRGdrQmQwMXE0bjRteEo5SGV2U05SVlRKaXJ1cHR6UDVrNTFxQkxGMUFHZi1CSWZlNERTMS1YTGNYa2FFcy1yNUpZOFBpWmtqTVl2b1JYMnRu?oc=5",
    "has_text": false
@@ -926,19 +1024,6 @@
    "has_text": true
   },
   {
-   "title": "US stocks rally to the finish of their best 3-day stretch since two Aprils ago",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVE51d2NHeHg3Q0lKM0pkdGd0eHBnXzZ0SDlxQi1LMk9nLUVrMVZKUll0OURHNTlRRl96dElNck01WHhYRGY2eHMyV0F5LTVhY0pqem9DTUFwRzRLckZhamgzSldrNEU2TTNTQ3ItNXpfRGpOR21mcVFNMk9uRmJIUjRHWjNiYUp5dDkxZUx1ajJfQlBoVUE?oc=5",
-   "summary": "US stocks rally to the finish of their best 3-day stretch since two Aprils ago AP News",
-   "published": "2026-12-18T21:17:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "a6106a42219b",
-   "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVE51d2NHeHg3Q0lKM0pkdGd0eHBnXzZ0SDlxQi1LMk9nLUVrMVZKUll0OURHNTlRRl96dElNck01WHhYRGY2eHMyV0F5LTVhY0pqem9DTUFwRzRLckZhamgzSldrNEU2TTNTQ3ItNXpfRGpOR21mcVFNMk9uRmJIUjRHWjNiYUp5dDkxZUx1ajJfQlBoVUE?oc=5",
-   "has_text": false
-  },
-  {
    "title": "Geneviève Bujold, Oscar-nominated star of ‘Anne of the Thousand Days,’ dies at 84",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenNkQU4xWE91TV9oTWFFaFp5TUZqZGJubDNVd1Y4STVBNWF1QnBJMHJQMWhlUUNrQmh0LUs2NEx1YWpTaDRzMEh3aUlaemFxTzJPdE1RTGdmaERLV2dERXA4RmhYWlJlTXVhWS03OHlLdmVQbVVfd180WUNDMnNPTkJZSVJEYmZM?oc=5",
    "summary": "Geneviève Bujold, Oscar-nominated star of ‘Anne of the Thousand Days,’ dies at 84 AP News",
@@ -946,22 +1031,9 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "d2fb55099115",
    "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenNkQU4xWE91TV9oTWFFaFp5TUZqZGJubDNVd1Y4STVBNWF1QnBJMHJQMWhlUUNrQmh0LUs2NEx1YWpTaDRzMEh3aUlaemFxTzJPdE1RTGdmaERLV2dERXA4RmhYWlJlTXVhWS03OHlLdmVQbVVfd180WUNDMnNPTkJZSVJEYmZM?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Customer data in 2 state health exchanges was ‘exposed’ after cyberattack hit tech vendor",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjBDQXNSaFJ3UXp2M0hibFNWaUJpenJ3aTR4dVdIcEtfMDl0QzJzb3ZHUFVveFFFVzhIbUlpWTU5ZWhsMHBPZ1FKVlpBdWZXeUQ4QlpiUmNXUUtBVXd4RFB4U0F5QUN6MGNaX3FrQTllSUlPUDBuNHpEYXhDQVozU01ndDVRRGZNUFdLVnJ4OWlRdjN5NjJQZ2d2QmoxUEhpM1k0RW9DaDhRSWtYTWptSmlnNXJMZw?oc=5",
-   "summary": "Customer data in 2 state health exchanges was ‘exposed’ after cyberattack hit tech vendor AP News",
-   "published": "2026-12-18T21:08:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "8454952c796f",
-   "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjBDQXNSaFJ3UXp2M0hibFNWaUJpenJ3aTR4dVdIcEtfMDl0QzJzb3ZHUFVveFFFVzhIbUlpWTU5ZWhsMHBPZ1FKVlpBdWZXeUQ4QlpiUmNXUUtBVXd4RFB4U0F5QUN6MGNaX3FrQTllSUlPUDBuNHpEYXhDQVozU01ndDVRRGZNUFdLVnJ4OWlRdjN5NjJQZ2d2QmoxUEhpM1k0RW9DaDhRSWtYTWptSmlnNXJMZw?oc=5",
    "has_text": false
   },
   {
@@ -976,19 +1048,6 @@
    "id": "ad8b94bbc788",
    "article_url": "https://www.pbs.org/newshour/arts/11-favorite-movies-to-watch-from-2026-according-to-our-experts",
    "has_text": true
-  },
-  {
-   "title": "‘Bibles, babies, borders and bullets': Hegseth’s campaign-style speech at AmericaFest",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUzZJZUZOSVlrM3dSelJxNTVsaW8xaHhMblNEMWRFRHZSVF9ISXNwcWZZNS1DMU96UzhxSkw3WkhSNWZXc1pOaGRQbXMycUJKelZWMElHSTZJczJoc2htVURsaGpqWEdqRHRWbUtYR3JWVVh3SFYwdjhxOF9PeDdEdmc4OHhZdUJhX242TE9GTG5OQnpQYzdsWl83Rm1EUXNhdmc?oc=5",
-   "summary": "‘Bibles, babies, borders and bullets': Hegseth’s campaign-style speech at AmericaFest AP News",
-   "published": "2026-12-18T21:05:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "42cf66708779",
-   "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUzZJZUZOSVlrM3dSelJxNTVsaW8xaHhMblNEMWRFRHZSVF9ISXNwcWZZNS1DMU96UzhxSkw3WkhSNWZXc1pOaGRQbXMycUJKelZWMElHSTZJczJoc2htVURsaGpqWEdqRHRWbUtYR3JWVVh3SFYwdjhxOF9PeDdEdmc4OHhZdUJhX242TE9GTG5OQnpQYzdsWl83Rm1EUXNhdmc?oc=5",
-   "has_text": false
   },
   {
    "title": "Live updates: Senate aims to move flurry of legislation, nominations",
@@ -1027,19 +1086,6 @@
    "section": "top",
    "id": "038b670e17dd",
    "article_url": "https://thehill.com/policy/healthcare/6291695-cdc-us-life-expectancy-record/",
-   "has_text": false
-  },
-  {
-   "title": "The UK wants to abolish the House of Lords after 700 years. Here’s what that means",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdzBDQ1pLZTZLSHJhZTdTME95TUhSSDljRG9lLVpubVdlUUI4SDhfMmxERGZvbTktcDYzYWN1NWN2UmxNMmNEeklvdFdON20zMlZPdk1sV2Fwem1oUDJrTkZHNDJzNXZxQUJXZkJWcVNJR0lDaUhRdGJPano0c2RFVUNkX3BubldTOEVya3lwV0ZXRWVGS3J3Vzh6R2pXdw?oc=5",
-   "summary": "The UK wants to abolish the House of Lords after 700 years. Here’s what that means AP News",
-   "published": "2026-12-18T20:50:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "30b9cf25f313",
-   "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdzBDQ1pLZTZLSHJhZTdTME95TUhSSDljRG9lLVpubVdlUUI4SDhfMmxERGZvbTktcDYzYWN1NWN2UmxNMmNEeklvdFdON20zMlZPdk1sV2Fwem1oUDJrTkZHNDJzNXZxQUJXZkJWcVNJR0lDaUhRdGJPano0c2RFVUNkX3BubldTOEVya3lwV0ZXRWVGS3J3Vzh6R2pXdw?oc=5",
    "has_text": false
   },
   {
@@ -1093,45 +1139,6 @@
    "id": "78c27a30317a"
   },
   {
-   "title": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3ZGR1dDUHBVUkJERUdKWkdxOVRXVUhFdkhTV05PZE1jeHlyUVFsV2RMQmx5SUJOalNqTTlQbFBzTXE3THJDY3FIUGJIeUZ3MDhlUlZ0RUhhRWNvWVhmRWxmcFM1ODRTcVRoa2VRUHo0cm9zZTc4clpWeVpndUV6cklZZU91aHA3VWItSTdoSWRLOUUyYlpKeEpOYUpjUzEtMVZkeHowaUJVUldfZDNYZFM1X3M?oc=5",
-   "summary": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits AP News",
-   "published": "2026-12-18T20:18:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "66779a0458a4",
-   "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3ZGR1dDUHBVUkJERUdKWkdxOVRXVUhFdkhTV05PZE1jeHlyUVFsV2RMQmx5SUJOalNqTTlQbFBzTXE3THJDY3FIUGJIeUZ3MDhlUlZ0RUhhRWNvWVhmRWxmcFM1ODRTcVRoa2VRUHo0cm9zZTc4clpWeVpndUV6cklZZU91aHA3VWItSTdoSWRLOUUyYlpKeEpOYUpjUzEtMVZkeHowaUJVUldfZDNYZFM1X3M?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Ohio woman accused in fatal shootings of 2 girls fired at 1 victim who was fleeing, prosecutor says",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMVVSOEVMSVRQUlpIWFdmTWFncFpOa3AwT3dJZElOT1FXOHozSEZ2TG51UkFPWHdxS1gtOHdSLTJ1YkJJNVVBU3JwUnNWTHhGV0tlOGlObXBOYmcxQ21mZjBFUzZPZ1FQazlYS1Z0UU5Qelk2MHowajVsM1lEWDdZZlQyb0lJNmtZVFQ4V0pUX2hUNUxCWnhnZDdQc3lZVnJnTW9PVUVjaGpqazA?oc=5",
-   "summary": "Ohio woman accused in fatal shootings of 2 girls fired at 1 victim who was fleeing, prosecutor says AP News",
-   "published": "2026-12-18T20:16:04+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "aa9366835ddd",
-   "article_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMVVSOEVMSVRQUlpIWFdmTWFncFpOa3AwT3dJZElOT1FXOHozSEZ2TG51UkFPWHdxS1gtOHdSLTJ1YkJJNVVBU3JwUnNWTHhGV0tlOGlObXBOYmcxQ21mZjBFUzZPZ1FQazlYS1Z0UU5Qelk2MHowajVsM1lEWDdZZlQyb0lJNmtZVFQ4V0pUX2hUNUxCWnhnZDdQc3lZVnJnTW9PVUVjaGpqazA?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
-   "link": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
-   "summary": "The Trump administration has cleared a first-of-its-kind hurdle to scour the Pacific Ocean seabed for increasingly coveted, metal-rich rocks. The National Oceanic and Atmospheric Administration certified a deep-sea mining exploration and recovery plan by The Metals Company USA this week, moving the application into environmental review. In 2025, President Donald Trump signed an executive order […]",
-   "published": "2026-12-18T20:11:38+00:00",
-   "source": "insideclimate",
-   "outlet": "Inside Climate News",
-   "counted": true,
-   "section": "top",
-   "id": "e192f29dbebd",
-   "article_url": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
-   "has_text": true
-  },
-  {
    "title": "Trump administration gears up for a legal fight over new Epstein files law",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObDVteGFFalVKdHAzS2IzWVpaVV9nSVM1TDFZZTVXM3F6dVFhUWVtaFZNRlZERzJtdGlHSWVGemRmRFRGdTJtY2xDNDlMRjItQS1HRWRib0F3V0xNNFo5YmFNQzQxVVlNaUZCenFkY1VCZmNKbnNfT1ZKWHpWT2VJSmY4bUF5TDZaQzVyVHpOa0lyQV9MRDA0OFRQMUl1Ty1Uc1NjNENVbmU?oc=5",
    "summary": "Trump administration gears up for a legal fight over new Epstein files law AP News",
@@ -1139,7 +1146,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "cc5443fc619d",
    "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObDVteGFFalVKdHAzS2IzWVpaVV9nSVM1TDFZZTVXM3F6dVFhUWVtaFZNRlZERzJtdGlHSWVGemRmRFRGdTJtY2xDNDlMRjItQS1HRWRib0F3V0xNNFo5YmFNQzQxVVlNaUZCenFkY1VCZmNKbnNfT1ZKWHpWT2VJSmY4bUF5TDZaQzVyVHpOa0lyQV9MRDA0OFRQMUl1Ty1Uc1NjNENVbmU?oc=5",
    "has_text": false
@@ -1169,6 +1176,19 @@
    "id": "6e7e70787de1",
    "article_url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
    "has_text": true
+  },
+  {
+   "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeEF0ZV9tci13T1RwQ0ZwbGlPMUhrU2d3eGk2bnk5aWhrYW5GMkpzLV9VdG1POVJXV1BaMFlPUkNiSU1LN3BQdkFFcGhTbVNibG83U1lxSFZZX1RTZW5HLXpfMTk2eXZxYUtGNDUtaGlfVG1Ed2lwZWpDZWluTDhBU2szaGJHRnZBNjhzTEYwUk01VEt5YU1kLVp2ZEg0NFNUNDdCZDA0bG9sM2pjdDh6SkstX29WVDh6bHVxOVln?oc=5",
+   "summary": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation AP News",
+   "published": "2026-12-18T19:55:11+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "78c52a69cd67",
+   "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeEF0ZV9tci13T1RwQ0ZwbGlPMUhrU2d3eGk2bnk5aWhrYW5GMkpzLV9VdG1POVJXV1BaMFlPUkNiSU1LN3BQdkFFcGhTbVNibG83U1lxSFZZX1RTZW5HLXpfMTk2eXZxYUtGNDUtaGlfVG1Ed2lwZWpDZWluTDhBU2szaGJHRnZBNjhzTEYwUk01VEt5YU1kLVp2ZEg0NFNUNDdCZDA0bG9sM2pjdDh6SkstX29WVDh6bHVxOVln?oc=5",
+   "has_text": false
   },
   {
    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
@@ -1217,7 +1237,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "836654b035ff",
    "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk1ENHFRMWRTblFoNlVMOUs3NndrV3ZNRmhDNHpUd1k5QmFZbUs2aTg5RHJHcko2MVlNUzJZVVlhcTRTOGFBVnpHTmVDMG82ZXR2OE5GUjNaeTVCWlEyai1OZm8xMjQzeW1FR0dVTkVtNm13Z2J0ekluNERhdjEtQ3FYRWlTbW9LbE0yTXJWaG5ObTIxc1FPbVEzV04?oc=5",
    "has_text": false
@@ -1233,19 +1253,6 @@
    "section": "top",
    "id": "89868c5782bd",
    "article_url": "https://thehill.com/homenews/campaign/6291480-newsom-khanna-democrat-2028-presidential-spat/",
-   "has_text": false
-  },
-  {
-   "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeEF0ZV9tci13T1RwQ0ZwbGlPMUhrU2d3eGk2bnk5aWhrYW5GMkpzLV9VdG1POVJXV1BaMFlPUkNiSU1LN3BQdkFFcGhTbVNibG83U1lxSFZZX1RTZW5HLXpfMTk2eXZxYUtGNDUtaGlfVG1Ed2lwZWpDZWluTDhBU2szaGJHRnZBNjhzTEYwUk01VEt5YU1kLVp2ZEg0NFNUNDdCZDA0bG9sM2pjdDh6SkstX29WVDh6bHVxOVln?oc=5",
-   "summary": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation AP News",
-   "published": "2026-12-18T19:46:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "78c52a69cd67",
-   "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeEF0ZV9tci13T1RwQ0ZwbGlPMUhrU2d3eGk2bnk5aWhrYW5GMkpzLV9VdG1POVJXV1BaMFlPUkNiSU1LN3BQdkFFcGhTbVNibG83U1lxSFZZX1RTZW5HLXpfMTk2eXZxYUtGNDUtaGlfVG1Ed2lwZWpDZWluTDhBU2szaGJHRnZBNjhzTEYwUk01VEt5YU1kLVp2ZEg0NFNUNDdCZDA0bG9sM2pjdDh6SkstX29WVDh6bHVxOVln?oc=5",
    "has_text": false
   },
   {
@@ -1269,7 +1276,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "4647f5200907",
    "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLW51eF9scE9Qbm5sOUxpTTV3ZFVFT1FhcTFYdVRUMzdwaERTT2RQYTdkaUJ1SEtTaEctR0ZFXzFvcjZJLWN2c1hudTgzdFdrWE5VekJjc3NSVVF3b1l0a2pvYWZ6ZTlzUjFjdTZsT212WlliMmEwWVNqeXFWZjFIekJOTDBraTZ5TGp1ZmtoQUt5T0ZsT0w2aC1Db09WVU11N212QUpWOG0tMjgxNHc?oc=5",
    "has_text": false
@@ -1295,7 +1302,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "6b71bc1ccf14",
    "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbllBVWV3WEVqak8zQUpSLVU4NjFLc3NSLWswWnk3cXFoak9kc1BLbTFHeFJHSkxpcGVVVDMtUzhtVnh2Rm5nTXltM0pKWHpxQXVoN3cwVkNPcFo5emZfUG1IdWhpUW9LRXdOTTB2bnBRYWpiX0dHME55QW53NEVXMlBMcTJrS0UxNHBacjhia2Yxd2hyV0RJTWs3dXVOcE5CMklkQQ?oc=5",
    "has_text": false
@@ -1332,7 +1339,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "be5d78630211",
    "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWm11VUNpNThldEV3V2Q3dkR1LUpCd1M1SUdFWDJXdjYyb0hBSm5pcmpLVnRNdUVXNW12cWZsZGpvdW1RRW1NbFZQbUdLZm9mbm1CdF9Fb0RTZlFJSUxZeUMzWUlGSjR0SGlGY1RrRlNIRHJoaUI1aFZWS3I1NllTRmdxc3M1dFB4dEw4cnQwMVo5ZG9PZnFHX2FISDBvR2dvZlhhTVlyTVZtemlTQVVCQVROTnhhZw?oc=5",
    "has_text": false
@@ -1345,22 +1352,9 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "e0a63e6ebb82",
    "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObUdJUkc3aWUwZHRreWFGdFpsbFpiSjVLOFFWX044QmVyajdweExaQk1qTktET1VycWFwOWJyLUhncWJLclVNZzQtSnNDVHdSa3hrd3ZqVEw5MUR4X1FvXzZ1OVpIWXpUbjRPQ1h6dGxMXzdocDBVOUFTX2tlMmJ6NTNrTmQ1NV9rdVgzTWI1TUtneTFHSFh1WEFiWFRNZ2tWLVE?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUoyeTBySkJEY2ZDeHR3bENwUUhfOFdKU1EtVkJ2YlBZcWZ5UmVyekFaQTdzTFQ0RzRISFVRQ2VnTXV3VWhsQTZTcnBpTExsWXZKXzVFWGZvWklrQzNvUGx6S0ZvUXBYMzBBaExteEN6UmlJcWVoaC1TUjJrQXF5NFFaSExFd2twQm9RTWgwZllwRGxnd3UtUk0wQzc5SnhnMHRQVjhkbw?oc=5",
-   "summary": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal AP News",
-   "published": "2026-12-18T19:13:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "4ad8eb3c78bc",
-   "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUoyeTBySkJEY2ZDeHR3bENwUUhfOFdKU1EtVkJ2YlBZcWZ5UmVyekFaQTdzTFQ0RzRISFVRQ2VnTXV3VWhsQTZTcnBpTExsWXZKXzVFWGZvWklrQzNvUGx6S0ZvUXBYMzBBaExteEN6UmlJcWVoaC1TUjJrQXF5NFFaSExFd2twQm9RTWgwZllwRGxnd3UtUk0wQzc5SnhnMHRQVjhkbw?oc=5",
    "has_text": false
   },
   {
@@ -1436,22 +1430,9 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "8ca8e606e70c",
    "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWpNRzFKUmpsbEJjakRzNGF3VDFpUUxCdFhLR3Q2UVR2aVFqQ2lvR0pwOXVLaVBpZGR6UlRRSUtzSW1Dc3VsdVMwckdZc1VRYnBNYXlrVHEtdXdaMklCeWwwa2lwMGlGZjEzR2phQ0lSdEpUMDVlazJud3ZOS2lFRDhNaHBVMjZ1ekdqT0hpNXROZDI5bUFaYkZZcEVqM1ha?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Muslim leaders urge more mosque security amid rising threats but are getting turned down for grants",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelBPVzZRTE1lTWxxZEEySDFoNWphMXpORFl5MF9wRXZqeUNKV1ZhVW5pQ1VWaWIzY3pza0RnMG5pdTZ6MWx3MWtqUF9SYnFjTzl0VEtvQWZucjBpTERhWDczXzJ3anptRVZZT2d5aG9GenlfeVFkUmkzNWZzSElkMFhYNUQ1djlRX3NfUFhoU3lfYWU3c0M3Y0ZYZ1hSSmVMcHRncFJkcGI4WnVwa1U4ajN4QzY?oc=5",
-   "summary": "Muslim leaders urge more mosque security amid rising threats but are getting turned down for grants AP News",
-   "published": "2026-12-18T18:56:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "5c5302fa4872",
-   "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelBPVzZRTE1lTWxxZEEySDFoNWphMXpORFl5MF9wRXZqeUNKV1ZhVW5pQ1VWaWIzY3pza0RnMG5pdTZ6MWx3MWtqUF9SYnFjTzl0VEtvQWZucjBpTERhWDczXzJ3anptRVZZT2d5aG9GenlfeVFkUmkzNWZzSElkMFhYNUQ1djlRX3NfUFhoU3lfYWU3c0M3Y0ZYZ1hSSmVMcHRncFJkcGI4WnVwa1U4ajN4QzY?oc=5",
    "has_text": false
   },
   {
@@ -1527,22 +1508,9 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "95658e6c667c",
    "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Germany hosts European and regional powers to discuss maritime security",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWVWX2tEbW5SWFU2aXZrajM2NXBma3dxZ185TGczRWx0d1ZpYnl0ZEg5SFNmTzFaTHNJaVZJd3dBR05RYjFpckNvajRaY2M1aEpaTXJESElQQVgxOF9PZ3cyRE9XckFHZk95Qk82bER0azVwdTZHdG1QWVIwajAyby1TN0UxVUlBMXlFd2xqOWhLMUdMTlpNcHNVckVpcDRhaEgwYzJ6WjQ?oc=5",
-   "summary": "Germany hosts European and regional powers to discuss maritime security AP News",
-   "published": "2026-12-18T18:16:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "af600f31148e",
-   "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWVWX2tEbW5SWFU2aXZrajM2NXBma3dxZ185TGczRWx0d1ZpYnl0ZEg5SFNmTzFaTHNJaVZJd3dBR05RYjFpckNvajRaY2M1aEpaTXJESElQQVgxOF9PZ3cyRE9XckFHZk95Qk82bER0azVwdTZHdG1QWVIwajAyby1TN0UxVUlBMXlFd2xqOWhLMUdMTlpNcHNVckVpcDRhaEgwYzJ6WjQ?oc=5",
    "has_text": false
   },
   {
@@ -1553,48 +1521,9 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "043028513e97",
    "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkZHaVZjY01pUS1Wbi13aHJ4aGRzM3FHR1VEMkY3UnJ6YTc5X0VidkZacENzZ3dDaVZ5ZU9FMUNpdUhwZTFCNzlLMTZDUlRPTW0ySU5ZemRpS0NCV3N4S08tMnF3LUhINEQ3V2V4NmNVV3ZyVW5HMWJmcHB0SXNzQVRvSUlWSWNDdVd3SnN0MmtmcTg1NHEtWWVWd2RwSEtidDRqVGRn?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
-   "link": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/",
-   "summary": "Developing countries have pushed for decades to have wealthy nations help them pay the costs they are facing from climate change. This week marked a historic—though very small—step in that direction. The United Nations Fund for responding to Loss and Damage approved its first package of grants toward that end, voting Thursday to send nearly […]",
-   "published": "2026-12-18T18:11:07+00:00",
-   "source": "insideclimate",
-   "outlet": "Inside Climate News",
-   "counted": true,
-   "section": "top",
-   "id": "6d1436f5a3c5",
-   "article_url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/",
-   "has_text": true
-  },
-  {
-   "title": "Ex-Philippine vice president accepts her removal from office and asks followers not to protest",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWtTTU9iUzktbURXM2xZRG1Ic2dJYVNFOUl0WFRtVXdaU1B0MXFOTlhCWWV6SkRldS16MnlqdHZHY3ZMMUJIY0xVdGt2TGJyQ25LRzA2UW5Wd05jdEZBbldwMEF5Z0dTUGt2REJTSU50Y28ySDduYkpGdnlxQV9ibFVZeU4xS2ZjRzdoODg2UEFQcXdPZXk2ek9FNVZVLURT?oc=5",
-   "summary": "Ex-Philippine vice president accepts her removal from office and asks followers not to protest AP News",
-   "published": "2026-12-18T18:11:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "5d7b7491fd41",
-   "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWtTTU9iUzktbURXM2xZRG1Ic2dJYVNFOUl0WFRtVXdaU1B0MXFOTlhCWWV6SkRldS16MnlqdHZHY3ZMMUJIY0xVdGt2TGJyQ25LRzA2UW5Wd05jdEZBbldwMEF5Z0dTUGt2REJTSU50Y28ySDduYkpGdnlxQV9ibFVZeU4xS2ZjRzdoODg2UEFQcXdPZXk2ek9FNVZVLURT?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5",
-   "summary": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido AP News",
-   "published": "2026-12-18T18:10:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "6bc711ea406b",
-   "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUJLRUJBMGhwZjBOWmFLZTQ5dWt6aUs1alRLMWprcmw1ekJjd2pEMGZaYkZvUkNVRG5XVTE3VnZPRV8tUWRCY2pndmpoY2ZUMkVod0g2dUFycHAxYzdyNlNHSi1lMU1mWXVTYWRGcks1OHEwZ2ctbTJlNG42OWlEZUZMTTBvU2RzZTdweElrdm5GUQ?oc=5",
    "has_text": false
   },
   {
@@ -1605,7 +1534,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "8c246f99277c",
    "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbEZhaHVuc1RLcE90NHlmWXF5TE01cTFJYmtoM1RjRVRiNlRBanVTUFBaSVRka2NIWlFoUmJ0RDhmbDl3UDlsM0tJSkV2dG9XOGswRU1uamd5bVd1SHMxZl9uclFhbmNiS0NzSzZEclZCS29kX0NWSDdzeHk1cGhwRmxrVGtrdmM2LW9qN0hkSDBzUW5NRzJLVld0SEU?oc=5",
    "has_text": false
@@ -1650,19 +1579,6 @@
    "has_text": false
   },
   {
-   "title": "Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2swR1pzcEZRQmg3MjJCY292SVJ3MnVLaW9TSU8tNENtU0tCY08teHB6OUVqSWJJVUF0VGJpdjdqVGU2UzY0MTRJSC1KRDM0Z0FUS3FKc0g0cDROM1psTUZuLWI0Tms0TnplZE1HM2lsNkhKT1Z6TjNTbl9xZUxuc3ZOaktKQXltcU9WVWhRdWY5MWh6XzhsQnpLcDd5Z25MUWVodDh1MTJsWjFyVVBVbQ?oc=5",
-   "summary": "Cash App operator Block Inc. fined nearly $1B for 'willfully' ignoring money laundering policies AP News",
-   "published": "2026-12-18T17:38:47+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "af5de8e9dd16",
-   "article_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2swR1pzcEZRQmg3MjJCY292SVJ3MnVLaW9TSU8tNENtU0tCY08teHB6OUVqSWJJVUF0VGJpdjdqVGU2UzY0MTRJSC1KRDM0Z0FUS3FKc0g0cDROM1psTUZuLWI0Tms0TnplZE1HM2lsNkhKT1Z6TjNTbl9xZUxuc3ZOaktKQXltcU9WVWhRdWY5MWh6XzhsQnpLcDd5Z25MUWVodDh1MTJsWjFyVVBVbQ?oc=5",
-   "has_text": false
-  },
-  {
    "title": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDRCNFR5eHloSC1haTJXMjlKUk44M1lLenpialBsb0ZsYzdGWHVjT2VCRnJlVVNVdVdGT2JzUElXalMzbklmbUs2YUZrVTl0R3VscTJhMzFfSmR2QzVfSjgybVFWSzA1RzE1d01ncXJPZjdSRXBuZjRhaHZVXzJwZ2JYazJoN0ZhSHNXUGlkNTc5R1lzVzlnMm9GTjBvT0pZTFloa1hfNFUzWGRMeGc?oc=5",
    "summary": "Shipwreck off Italian island of Lampedusa kills at least 15 migrants, including 7 children AP News",
@@ -1670,22 +1586,9 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "0359561d0853",
    "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDRCNFR5eHloSC1haTJXMjlKUk44M1lLenpialBsb0ZsYzdGWHVjT2VCRnJlVVNVdVdGT2JzUElXalMzbklmbUs2YUZrVTl0R3VscTJhMzFfSmR2QzVfSjgybVFWSzA1RzE1d01ncXJPZjdSRXBuZjRhaHZVXzJwZ2JYazJoN0ZhSHNXUGlkNTc5R1lzVzlnMm9GTjBvT0pZTFloa1hfNFUzWGRMeGc?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Medicaid recipients can volunteer to meet new work requirements. Millions could still lose coverage",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVIzU2ktWWNqMmtWYmdHTG5Qc2FoUm50aVVVc29rYVN5d3NCdy1nS2NEQ1hSRmpOM2hPU083c0hVV3JEZFcyZEpBUC02amRoUnA2WnRzS1pEeEdNWjRuV2dRSlZNLW5CQlpGV1p2dnJBcW9memo3clBuZzZhR2FaNGl4cEZZbjZYNjlqNm9Wa2tJRGhXSDMxc0g5dmdoZ0hTUGEyYW9XVQ?oc=5",
-   "summary": "Medicaid recipients can volunteer to meet new work requirements. Millions could still lose coverage AP News",
-   "published": "2026-12-18T17:27:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "1f46db5dddc7",
-   "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVIzU2ktWWNqMmtWYmdHTG5Qc2FoUm50aVVVc29rYVN5d3NCdy1nS2NEQ1hSRmpOM2hPU083c0hVV3JEZFcyZEpBUC02amRoUnA2WnRzS1pEeEdNWjRuV2dRSlZNLW5CQlpGV1p2dnJBcW9memo3clBuZzZhR2FaNGl4cEZZbjZYNjlqNm9Wa2tJRGhXSDMxc0g5dmdoZ0hTUGEyYW9XVQ?oc=5",
    "has_text": false
   },
   {
@@ -1709,7 +1612,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "9ff293b92e02",
    "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0JkU2RMc0JMSEdRR2w5NXlETE9zeXNfNWw1QVZfVk0tdF94UnhtSFJxbFlHak1vU3FuX2Nkb3VGWlExNm9NcEJNQzU3WVBRUWl0MF9xWV9SS3k0TndhT2xYWjZQOWF1OWlJSkxjclg5Z29PNmNydXAwaXVYNUYzRmlJa0JUODZOSFB1WmlQeVZCOFhDYjZOYUxoRHJ0aWRo?oc=5",
    "has_text": false
@@ -1804,19 +1707,6 @@
    "id": "276b7b6ecdc2"
   },
   {
-   "title": "Texas Tech QB Thomas Castellanos gets court order allowing him to play in CFP game vs. Miami",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0lQUTg1X0Q5OTNvRm5YeFF3eXU2MU02OFA0aEx0a0FZVl84RU5DdnViYTA1WW1aejJGM2Vwck0tcGxUQUtZa3BKcF9uN3pWSk1rQTFDS2NRcGJqQ19sUXlnVVlra1g3QUlxaFFZbEJScEFaeFRlUDEwaFBVZUFlcGNSSUNpMU1TV3ZQNTlxVzJvLWd5eHV1QV9KVHFXWm8?oc=5",
-   "summary": "Texas Tech QB Thomas Castellanos gets court order allowing him to play in CFP game vs. Miami AP News",
-   "published": "2026-12-18T16:53:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "163b67979f02",
-   "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0lQUTg1X0Q5OTNvRm5YeFF3eXU2MU02OFA0aEx0a0FZVl84RU5DdnViYTA1WW1aejJGM2Vwck0tcGxUQUtZa3BKcF9uN3pWSk1rQTFDS2NRcGJqQ19sUXlnVVlra1g3QUlxaFFZbEJScEFaeFRlUDEwaFBVZUFlcGNSSUNpMU1TV3ZQNTlxVzJvLWd5eHV1QV9KVHFXWm8?oc=5",
-   "has_text": false
-  },
-  {
    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
@@ -1843,32 +1733,6 @@
    "has_text": false
   },
   {
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "published": "2026-12-18T16:25:48+00:00",
-   "source": "bbc",
-   "outlet": "BBC News",
-   "counted": true,
-   "section": "top",
-   "id": "c913e4bdc466",
-   "article_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "has_text": true
-  },
-  {
-   "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-   "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-   "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-   "published": "2026-12-18T16:24:32+00:00",
-   "source": "bbc",
-   "outlet": "BBC News",
-   "counted": true,
-   "section": "top",
-   "id": "d64e10c4dac9",
-   "article_url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-   "has_text": true
-  },
-  {
    "title": "Burnham denies rift with King Charles III over plan to replace House of Lords",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVFJRbTZSN0RmVEJzOV9PQ25La0R2enRkMGpZWEdIazU3SWpXaXNqd0ptaXJvdldvMTVNVl9BQTdQMGhDMF83bGpHbVRzZkFFczczZjRDYzFQZDZWZXBOSW5ZQTMtUDhhXzlXazhlYmcxMVk0aGcwWDNkek5QbFYwQjhCOXJiUC11NGI3X01YUmpIeFpVSlljRWlUUVlFbEdFRlJ4YWliLVk?oc=5",
    "summary": "Burnham denies rift with King Charles III over plan to replace House of Lords AP News",
@@ -1876,7 +1740,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "92a66b6d2def",
    "article_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVFJRbTZSN0RmVEJzOV9PQ25La0R2enRkMGpZWEdIazU3SWpXaXNqd0ptaXJvdldvMTVNVl9BQTdQMGhDMF83bGpHbVRzZkFFczczZjRDYzFQZDZWZXBOSW5ZQTMtUDhhXzlXazhlYmcxMVk0aGcwWDNkek5QbFYwQjhCOXJiUC11NGI3X01YUmpIeFpVSlljRWlUUVlFbEdFRlJ4YWliLVk?oc=5",
    "has_text": false
@@ -1892,19 +1756,6 @@
    "section": "top",
    "id": "537a94a2e7b2",
    "article_url": "https://thehill.com/homenews/house/6290800-house-ethics-cory-mills-justice-referral/",
-   "has_text": false
-  },
-  {
-   "title": "Independent review finds Arizona State skipped safety procedures in hockey player's collapse",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHlRZGd0OUdkdmlnMDlkaHVWby1COWlRWmJ6dzZvaFY0dFlFWDlPQ3JEcXRYeDlCelJBd2I3R0dDaHBHV3JwdE0yVkpac0pudFIyMWQ2VTZyMnNoaWppaUdKakhkVm1GYWRGYjlHNUo5bHNyWVpaVlZIOTJfbG5tMjhrNXNPQVR3U3NWV3VDZDR0RU5CYzlaUVZYT1N3OEl2Y2gtdVZCUQ?oc=5",
-   "summary": "Independent review finds Arizona State skipped safety procedures in hockey player's collapse AP News",
-   "published": "2026-12-18T16:01:49+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "2bfd67bd1026",
-   "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHlRZGd0OUdkdmlnMDlkaHVWby1COWlRWmJ6dzZvaFY0dFlFWDlPQ3JEcXRYeDlCelJBd2I3R0dDaHBHV3JwdE0yVkpac0pudFIyMWQ2VTZyMnNoaWppaUdKakhkVm1GYWRGYjlHNUo5bHNyWVpaVlZIOTJfbG5tMjhrNXNPQVR3U3NWV3VDZDR0RU5CYzlaUVZYT1N3OEl2Y2gtdVZCUQ?oc=5",
    "has_text": false
   },
   {
@@ -1958,16 +1809,16 @@
    "has_text": false
   },
   {
-   "title": "Grenade attack in Colombian capital kills 1 and wounds 4 others",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0daTFctdHlWemE0Ukx4cElibGY4UTB2MVdkSVdjTWlxb2M3MXFGMkdqa2J6ZW54QkFkUjh4YW43a3pHVEJfaWVoVmtNVGxUY1RvQmVsZTFlbEFIT0cxXy1LTUU2N3lSRmdCaUJwOXEyVUlza1RHT0tOVUFXam5LX0duRkRpdlBjeEhtczNB?oc=5",
-   "summary": "Grenade attack in Colombian capital kills 1 and wounds 4 others AP News",
-   "published": "2026-12-18T15:57:00+00:00",
+   "title": "Wyoming went hard fighting cheatgrass in 2026, but the noxious weed is still winning",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3pHdzB3Qm5FTl8zTFJvSHhHQ2JNM3Z0STBDUGJnamcxbXo0NFUtSnpGc2JzeGxHMkVYcmx4Y3V2Z29TNVAtVktLYldnR010OEJ1ZllCa01Qa0JpdHNoMTh3VVVFUkhfa2R4R2NydUtUekxHV0o2LUdNODVaNlJpMWNSR2lfTTVDSENwT1Rjb3VSSXg3V0V0T08wd1J3Zm1mQWtmbVZB?oc=5",
+   "summary": "Wyoming went hard fighting cheatgrass in 2026, but the noxious weed is still winning AP News",
+   "published": "2026-12-18T15:52:00+00:00",
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
-   "id": "a5978725e86d",
-   "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ0daTFctdHlWemE0Ukx4cElibGY4UTB2MVdkSVdjTWlxb2M3MXFGMkdqa2J6ZW54QkFkUjh4YW43a3pHVEJfaWVoVmtNVGxUY1RvQmVsZTFlbEFIT0cxXy1LTUU2N3lSRmdCaUJwOXEyVUlza1RHT0tOVUFXam5LX0duRkRpdlBjeEhtczNB?oc=5",
+   "section": "climate",
+   "id": "5420f4387979",
+   "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3pHdzB3Qm5FTl8zTFJvSHhHQ2JNM3Z0STBDUGJnamcxbXo0NFUtSnpGc2JzeGxHMkVYcmx4Y3V2Z29TNVAtVktLYldnR010OEJ1ZllCa01Qa0JpdHNoMTh3VVVFUkhfa2R4R2NydUtUekxHV0o2LUdNODVaNlJpMWNSR2lfTTVDSENwT1Rjb3VSSXg3V0V0T08wd1J3Zm1mQWtmbVZB?oc=5",
    "has_text": false
   },
   {
@@ -1991,7 +1842,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "9837f6e01463",
    "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOalJnWG52a3ZxM3NtdFp4ejNESUFKMUE4eDdUREN5UnNOU3pKSlJDbnZnbzhYNURYZ3FiX2FxRmMzc3JUTGsyeS0yQlpzRm5IMFBmemVuQTdMems0NDY2bzlUc2lfR2RDZ0planpXa2UtQlN5RnZiV09ULXlhYkpYOW5VZHFMRFpMeVBQU3lpZGprdWdxbGQyNVNKWUo5Zw?oc=5",
    "has_text": false
@@ -2067,7 +1918,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "01f7164e3c79",
    "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1BiRFN5b25HTUpnVUhMZmhPUldLWElpTEM0UWdCUjhmamVqSDFNbDhoQ1NicFpDdHh3WmpGNHI1UzNCejNjdFdGeFRNSnFQTVlzS1NjRmhncDFuMFZuUHRqcWJlNjlzRWI0SWFUMWdkc1ltMUVyQ2E5MnpaaWxPTnNVYklYV21qdmZuQU96NW5LRW11UlRDMEFDZTFySTRaXzR5T1MwNGx4TUxJYUZ2emM2RQ?oc=5",
    "has_text": false
@@ -2110,28 +1961,6 @@
    "id": "78bb670a7b41"
   },
   {
-   "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-   "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
-   "published": "2026-12-18T15:26:35+00:00",
-   "source": "nasa",
-   "outlet": "NASA",
-   "counted": false,
-   "section": "top",
-   "id": "e7ffa85878dc"
-  },
-  {
-   "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-   "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
-   "published": "2026-12-18T15:23:15+00:00",
-   "source": "nasa",
-   "outlet": "NASA",
-   "counted": false,
-   "section": "top",
-   "id": "7ee1b88d6c25"
-  },
-  {
    "title": "Death toll from Serbia’s explosives factory blasts rises to 16",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0JRTl9TYjlSOUdmLXp0Nmd6N2gyVnpXcllCbndyR3RlRmVtZmhJM3lHS2VWNzlIdURlNkZQVXJWX0lPaTRMajJ5SkVyUjJGQmd1NERiQ2YzZnJFcTlhR0xFMjltTXRhNExFSEV0RFNTaUNMcnY1Z2M4eFFnSVl3OXF5MEJkYkRnR2dFaHAzVXNRRlVsRG1EN1BJQy1fQk9kRF9tdm0zNnNFZ2lORGhB?oc=5",
    "summary": "Death toll from Serbia’s explosives factory blasts rises to 16 AP News",
@@ -2139,7 +1968,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "7582d0fa0f5a",
    "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0JRTl9TYjlSOUdmLXp0Nmd6N2gyVnpXcllCbndyR3RlRmVtZmhJM3lHS2VWNzlIdURlNkZQVXJWX0lPaTRMajJ5SkVyUjJGQmd1NERiQ2YzZnJFcTlhR0xFMjltTXRhNExFSEV0RFNTaUNMcnY1Z2M4eFFnSVl3OXF5MEJkYkRnR2dFaHAzVXNRRlVsRG1EN1BJQy1fQk9kRF9tdm0zNnNFZ2lORGhB?oc=5",
    "has_text": false
@@ -2152,7 +1981,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "67a4b3f14def",
    "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONk40dXRuZ0JrZ0QycnJEUlJQZmFMNVBWdGVWZUZtR0RyUEpjamQ2b3BXb2cxNHhjeDhHWnVnMndRUmR6TVA1ZkVUc2phclh3TnM1ZEJzSklDZHpjQ2Z0SjBJWEFOOHBsSG81d1NpNzc1S3NMcS0xTEFWdXBXWmlfU0VwaHQ0ZHNJYkh3Y05BRlJ3T3Z2c19TLXdPZw?oc=5",
    "has_text": false
@@ -2194,6 +2023,19 @@
    "section": "top",
    "id": "9d248bd7b964",
    "article_url": "https://thehill.com/policy/defense/6290445-hegseth-orders-military-oath-god/",
+   "has_text": false
+  },
+  {
+   "title": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3ZGR1dDUHBVUkJERUdKWkdxOVRXVUhFdkhTV05PZE1jeHlyUVFsV2RMQmx5SUJOalNqTTlQbFBzTXE3THJDY3FIUGJIeUZ3MDhlUlZ0RUhhRWNvWVhmRWxmcFM1ODRTcVRoa2VRUHo0cm9zZTc4clpWeVpndUV6cklZZU91aHA3VWItSTdoSWRLOUUyYlpKeEpOYUpjUzEtMVZkeHowaUJVUldfZDNYZFM1X3M?oc=5",
+   "summary": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits AP News",
+   "published": "2026-12-18T15:00:24+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "66779a0458a4",
+   "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3ZGR1dDUHBVUkJERUdKWkdxOVRXVUhFdkhTV05PZE1jeHlyUVFsV2RMQmx5SUJOalNqTTlQbFBzTXE3THJDY3FIUGJIeUZ3MDhlUlZ0RUhhRWNvWVhmRWxmcFM1ODRTcVRoa2VRUHo0cm9zZTc4clpWeVpndUV6cklZZU91aHA3VWItSTdoSWRLOUUyYlpKeEpOYUpjUzEtMVZkeHowaUJVUldfZDNYZFM1X3M?oc=5",
    "has_text": false
   },
   {
@@ -2288,19 +2130,6 @@
    "has_text": true
   },
   {
-   "title": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnc4Sk5lWXRtYXlLZktfLWFaemRwZ3Y3MDN4cjZQdzFreXlQMnBDaWNkSWxSOVFXckZ0UkY4RXV3MW5XTGVhRUdaazYweUlFaVJoNmFYWEo1eERlcEQ3dzhoU2ZkZWhWd0xtaUlkejNld2t4Nkpyc0I2d1J1alpkenNvZll4SnpoWFdCNEIzOEtfbXppOW9JTlRIR3puOFF6U0FvbHl3?oc=5",
-   "summary": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests AP News",
-   "published": "2026-12-18T14:33:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "1b4d7417d696",
-   "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnc4Sk5lWXRtYXlLZktfLWFaemRwZ3Y3MDN4cjZQdzFreXlQMnBDaWNkSWxSOVFXckZ0UkY4RXV3MW5XTGVhRUdaazYweUlFaVJoNmFYWEo1eERlcEQ3dzhoU2ZkZWhWd0xtaUlkejNld2t4Nkpyc0I2d1J1alpkenNvZll4SnpoWFdCNEIzOEtfbXppOW9JTlRIR3puOFF6U0FvbHl3?oc=5",
-   "has_text": false
-  },
-  {
    "title": "The difficult lessons from an assassin’s plan",
    "link": "https://thehill.com/opinion/criminal-justice/6286197-mangione-unitedhealthcare-murder-case/",
    "summary": "What should concern corporate leaders is that an otherwise routine business communication became part of the preparations for an assassination.",
@@ -2311,6 +2140,19 @@
    "section": "top",
    "id": "86c9ba4fb84e",
    "article_url": "https://thehill.com/opinion/criminal-justice/6286197-mangione-unitedhealthcare-murder-case/",
+   "has_text": false
+  },
+  {
+   "title": "At a rescue center in Miami, injured pelicans, ibises and other seabirds can recover",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYS16UVBwOWpaeVBaTlhWN1lWZUdaNGZCZkNLNUwwV01aQ0pYblJuZWMtdUVzallPNnZMdkN5cUVORi1pWUdLZ0Q0QmRIUnlBcG1wZE5HVUJiSVBVR3ZDTmN1d3Y3b2VNUm45VlctN2xuNEpGRmE4TUVOcE5fS1ZPNUR1S3F5V3JQTWxMTEtwWmk1QQ?oc=5",
+   "summary": "At a rescue center in Miami, injured pelicans, ibises and other seabirds can recover AP News",
+   "published": "2026-12-18T14:29:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "db21e84a218b",
+   "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYS16UVBwOWpaeVBaTlhWN1lWZUdaNGZCZkNLNUwwV01aQ0pYblJuZWMtdUVzallPNnZMdkN5cUVORi1pWUdLZ0Q0QmRIUnlBcG1wZE5HVUJiSVBVR3ZDTmN1d3Y3b2VNUm45VlctN2xuNEpGRmE4TUVOcE5fS1ZPNUR1S3F5V3JQTWxMTEtwWmk1QQ?oc=5",
    "has_text": false
   },
   {
@@ -2373,7 +2215,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "e1d166d825e9",
    "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZTktZWZNMnl6clJsTDBBUE01bDJBMzhEYThCendSSE43Rk1ObG1YLXdTYmppTDc3NExCamEyN2lRRHlDMHNNR1VRRkVPY3NIdlB0ZUc0WXVOT3BubnNnclloc0xMN21fUWdUSl9qOGpRR2VZWVB6em40TnlLSG9scmhfRUhqazVuZUZheEpUbTlLaFJfVWM4VThBdE13WmczR0o1UjI1Qjh2RkhCTFE?oc=5",
    "has_text": false
@@ -2386,21 +2228,10 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "1274feb94659",
    "article_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzJzTWdkSlhIbm1nZFlod2RSMjNOaXZhRkxrdXpPa2ZGWW96ZlVpOEZoS21VSGItZDRENUoyRjJ5Z19MUkFCYmNxa3hVNGluYy1JLVVaLTZqYW4tT3hBQVo1TDF0Qy0zcUxYWDdnR3BuTzlwY2p6NENlWmI5NDByWnhfbTBrN09GaGRsY21SWVZIWWtzTHZQNHhwOER2TXViTXJPNDVPWQ?oc=5",
    "has_text": false
-  },
-  {
-   "title": "PHOTO ESSAY: Portraits of U.S. scam victims tell a story of trust, deception and loss",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUGVySVFXNWZOdzVOcFljS2hMV2Fvam12VjFJWngzNEVBWndnRnVDWHpDUkswQ2xTNHJlWkFhenlFdTloaHpkU3FNdF9PSHJfV1BkNklrVnhzdk5hN0NvNjJxUDk4d2l2T01VSFMyT3NVdjV4TDlqWmxjMEJrU0g0RHVVb202SnFKaXVTckVlalRpVUZOWnBqeUpIYi01UFl5Z3ZMcjhCUFFodDA3aFZ0VmxLejdUaGc?oc=5",
-   "summary": "PHOTO ESSAY: Portraits of U.S. scam victims tell a story of trust, deception and loss AP News",
-   "published": "2026-12-18T14:05:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "072facaf3c4b"
   },
   {
    "title": "As tribes fight prediction markets in court, a handful see a business opportunity",
@@ -2410,7 +2241,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "bd7ceb002c0b",
    "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSE1KMUVZNEZCUmtkRkRqNWZ0ckV4NXMxS3NQT0w4M1BuOUR2Z0NsNkRTY2ZoWWJzQ2k0WWJSVjctTnZzUDd5ZGs5d2VaakNGYWV1NUpCM056TEFUU1BEdTZkcDdxd3ZmbEgzeG9tZm5Lak5aWkNEaHhsZG9YYXNXYXgyd3hzYWdTRGtCS2ZRbW8wYlU4NmwxN25nUkRzVGdwYm1xcjVBcTZSU2pM?oc=5",
    "has_text": false
@@ -2455,19 +2286,6 @@
    "has_text": false
   },
   {
-   "title": "Germany approves sweeping intelligence overhaul amid rising Russian and extremist threats",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVGI2TEFEajJMTFdIOTVzU2pLMm1mVjJUTm5aVHdjUlpnM3FtcTJ4c3NwNVQ4M0g3WGMyS3YxY3VhZDlMRnIyZXloV1hSel9vaHBWekhxQlpJd0FPV2YwcC1YS1FiV3hJNkMzQ0w1cWFUbkV5RUlHb1dMYmhEeXBETV82WGE1bkFLNmhOMWlOMzRNM1gyRVpfLWFucEFEV0tidHFmdTBpdkVrQ2VJT1E?oc=5",
-   "summary": "Germany approves sweeping intelligence overhaul amid rising Russian and extremist threats AP News",
-   "published": "2026-12-18T13:56:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "b714aad62d37",
-   "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVGI2TEFEajJMTFdIOTVzU2pLMm1mVjJUTm5aVHdjUlpnM3FtcTJ4c3NwNVQ4M0g3WGMyS3YxY3VhZDlMRnIyZXloV1hSel9vaHBWekhxQlpJd0FPV2YwcC1YS1FiV3hJNkMzQ0w1cWFUbkV5RUlHb1dMYmhEeXBETV82WGE1bkFLNmhOMWlOMzRNM1gyRVpfLWFucEFEV0tidHFmdTBpdkVrQ2VJT1E?oc=5",
-   "has_text": false
-  },
-  {
    "title": "Cholera outbreak in central Mozambique leaves 150 hospitalized as WHO warns of wider Africa surge",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVAycDItTU4xdl9EOW9JaHBLYy1CS1JTemthUHlEVV9PbFNRbnhuOU9QVWUyc19WMWVkSTdsTDdvQmxTYXBhVkZ1TGpEMVlybVpSTW1fQnNyd0Y1c0FFOW5IQmtYX2VycGM1bmFkcUV2cUhSUUV2YzZMbEFRM3E1SF9ITkF0RG5Kc2xfQ0NSb0JEMnYtTUNidzZJRXNKeUk?oc=5",
    "summary": "Cholera outbreak in central Mozambique leaves 150 hospitalized as WHO warns of wider Africa surge AP News",
@@ -2475,7 +2293,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "f154aedccb81",
    "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVAycDItTU4xdl9EOW9JaHBLYy1CS1JTemthUHlEVV9PbFNRbnhuOU9QVWUyc19WMWVkSTdsTDdvQmxTYXBhVkZ1TGpEMVlybVpSTW1fQnNyd0Y1c0FFOW5IQmtYX2VycGM1bmFkcUV2cUhSUUV2YzZMbEFRM3E1SF9ITkF0RG5Kc2xfQ0NSb0JEMnYtTUNidzZJRXNKeUk?oc=5",
    "has_text": false
@@ -2491,6 +2309,19 @@
    "section": "top",
    "id": "e32383b5c98f",
    "article_url": "https://thehill.com/homenews/administration/6290104-donald-trump-jr-jd-vance-populism-turning-point-usa/",
+   "has_text": false
+  },
+  {
+   "title": "Germany approves sweeping intelligence overhaul amid rising Russian and extremist threats",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVGI2TEFEajJMTFdIOTVzU2pLMm1mVjJUTm5aVHdjUlpnM3FtcTJ4c3NwNVQ4M0g3WGMyS3YxY3VhZDlMRnIyZXloV1hSel9vaHBWekhxQlpJd0FPV2YwcC1YS1FiV3hJNkMzQ0w1cWFUbkV5RUlHb1dMYmhEeXBETV82WGE1bkFLNmhOMWlOMzRNM1gyRVpfLWFucEFEV0tidHFmdTBpdkVrQ2VJT1E?oc=5",
+   "summary": "Germany approves sweeping intelligence overhaul amid rising Russian and extremist threats AP News",
+   "published": "2026-12-18T13:39:54+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "b714aad62d37",
+   "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVGI2TEFEajJMTFdIOTVzU2pLMm1mVjJUTm5aVHdjUlpnM3FtcTJ4c3NwNVQ4M0g3WGMyS3YxY3VhZDlMRnIyZXloV1hSel9vaHBWekhxQlpJd0FPV2YwcC1YS1FiV3hJNkMzQ0w1cWFUbkV5RUlHb1dMYmhEeXBETV82WGE1bkFLNmhOMWlOMzRNM1gyRVpfLWFucEFEV0tidHFmdTBpdkVrQ2VJT1E?oc=5",
    "has_text": false
   },
   {
@@ -2596,19 +2427,6 @@
    "id": "9ff9e3510d41",
    "article_url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
    "has_text": true
-  },
-  {
-   "title": "Deliberations resume Friday at trial of US soldier who won $400K betting on Maduro's ouster",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaUpxSFkwOHFaTGU2NWUzQm45MlJSa1FHOW5ncFJqSVpsVVFjMDRQZ01DTUh2UEItRFNWMHlmMEttbGVteUtCN3hubGdwd2ZOVVdlSVpBUnZUeXBVQXM1dWROdTFHRy1aYkZZYUM4aUtoYnB5Nlk5VWFROVp3ZnVGQkUwVjcxTDQzTXgwYlM0d3hfVWFiczBhdG1QbnNWZ3c?oc=5",
-   "summary": "Deliberations resume Friday at trial of US soldier who won $400K betting on Maduro's ouster AP News",
-   "published": "2026-12-18T12:46:11+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "ee262f4cb46b",
-   "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaUpxSFkwOHFaTGU2NWUzQm45MlJSa1FHOW5ncFJqSVpsVVFjMDRQZ01DTUh2UEItRFNWMHlmMEttbGVteUtCN3hubGdwd2ZOVVdlSVpBUnZUeXBVQXM1dWROdTFHRy1aYkZZYUM4aUtoYnB5Nlk5VWFROVp3ZnVGQkUwVjcxTDQzTXgwYlM0d3hfVWFiczBhdG1QbnNWZ3c?oc=5",
-   "has_text": false
   },
   {
    "title": "Eight people die as floods hit Tanzania's main city",
@@ -2722,7 +2540,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "403a59cbec43",
    "article_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSUV6YUM3ZVI0elBGQmJjU0pDaHo4VEU1a0RLaTBiUURMUkVZXzliMU9RRDhHQnFwREhCQ1BaMmphTV94VnNuMUNndEc1LVdpbm5UV01URW16MktmN3hKemFXcHVhTVJiMmZJTW9FbjlfZFkzR09MckFCUEhrSkJpRF93Z1JGS1p3amtRck5md24wbGRYZ0pMcXdFSlpmRE1E?oc=5",
    "has_text": false
@@ -2774,7 +2592,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "61d3a7f88953",
    "article_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaUZ3OUtEaHA4M1U5NS1EWFZKLXA1Uy1uWUdjRmEyOE9ZaVFsNTV6TzJBb0hLYVdMSVlEYXdsZVdQb2tUaW9VUmNWQzcwQWNzb3BuOHd3STNKazFpTXp0bjBIZFBsWGp1VzlZM2F2a3dJU1JuNWY4eElXc2YyUTR3OGZCeWdTV19abEJQSklPN3ZlWnM3SnE0?oc=5",
    "has_text": false
@@ -2813,7 +2631,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "4e8523ac1f38",
    "article_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNFpfS3djMlgzNEp1dEVkOUlOelFobVdkRmktNTJvaE4xdGxKM01Lc0hjc2FHNUdnb0FockdmblkyMTZqeFp3SjZ1MkRKY2M1bmxoelZuXzRsampOb2JxMzl0M25JY3dsSFRXVmZyaVVLQXVSVUg1V21uVEpXOUVrbXJDOVhxdzFtS0dJWTRobjU1YVFMcm8zc0tmZw?oc=5",
    "has_text": false
@@ -2845,19 +2663,6 @@
    "has_text": false
   },
   {
-   "title": "Ukraine broadens its EU negotiations in a major symbolic step toward membership",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORl9KajFmbnU1WHU5aElGdC1tN1ZINGNsX3VVbE5tbDhBenBGSy1vbWRlamltTHhuT3RHQ2NaYkQyc3BGenk1Wnk5VzAzN05lcm9mWkp3aTNRM0FGMEFLa2hLSkVKQkJDUDM3RWFRN3ZXQ2R5VmViN21MNjFUREJuRWt0TlhqT05CanRWVi1SaGRLdC16QVZRSm9pMDREZw?oc=5",
-   "summary": "Ukraine broadens its EU negotiations in a major symbolic step toward membership AP News",
-   "published": "2026-12-18T10:47:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "c70f08c80738",
-   "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORl9KajFmbnU1WHU5aElGdC1tN1ZINGNsX3VVbE5tbDhBenBGSy1vbWRlamltTHhuT3RHQ2NaYkQyc3BGenk1Wnk5VzAzN05lcm9mWkp3aTNRM0FGMEFLa2hLSkVKQkJDUDM3RWFRN3ZXQ2R5VmViN21MNjFUREJuRWt0TlhqT05CanRWVi1SaGRLdC16QVZRSm9pMDREZw?oc=5",
-   "has_text": false
-  },
-  {
    "title": "How natural gas is gaining ground among Democrats",
    "link": "https://www.axios.com/2026/12/18/natural-gas-gaining-ground-democrats",
    "summary": "Affordability worries, the AI boom and Democrats' electoral gains in fossil fuel-producing states are boosting natural gas's political standing within the party. Why it matters: After years of growing opposition to fossil fuels , some Democrats are softening their stance on natural gas as it becomes more central to America's economy. Driving the news: Democrats are welcoming lawmakers from major oil and gas-producing states, including Sens.-elect James Talarico of Texas and Mary Peltola of Alaska. Even in the liberal Northeast, Democratic governors are warming to natural gas amid rising energy",
@@ -2878,7 +2683,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "1a912abfe6b2",
    "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTEJUbFBvQVdab2wwdmJhVnNMQVA2bzNHSnN5SUptbTNOX1lrNGdnMFFNVGNlQVNtejc3THBGLUlKUXQtRERCUUdYSmdiVjN5YkFXaHczTWpySkpleEh6LURCVEdPc1QtYmV1TEZZQmJfa0xsWlJsdHgyVmY2QlpKcHBlQldGWVU2TkxHMGQwdUhqWDg4?oc=5",
    "has_text": false
@@ -2891,7 +2696,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "811bb257b12f",
    "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNUZtdU5ZZnUyX0hNcTR3Q3F5RkVVTUc3djN3ajlIYXhGT0xjZDN5Rzl1Q09WbDNxRkJMM2hTNEkyUE9CVGxqWU55emJfQmZjenZROHJMY3pzUHZTRUxCSTJrRG5Ra3RoNWFVcXg2bFBkb05IV2dHWmtpMXJrUjNGMVJiMW1RMVItdVdKZDVtN2phTTZ6VmNoaUU0OVJHY2U5V0lGM05Kc3g1cUFMM01N?oc=5",
    "has_text": false
@@ -2908,17 +2713,6 @@
    "id": "8185cf18c5d7",
    "article_url": "https://www.axios.com/2026/12/18/rosa-delauro-the-axios-show-trump",
    "has_text": true
-  },
-  {
-   "title": "Do you know what happened this week? Test your knowledge",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ySTlsYUFwcW15MENjOXdOajFjZ05SUGlRSzJobUtTUUZ3a0tsUEFGSlNyT1JBTGlYclM2SE1JQnJPWlk2TnNoc0VlYmlSRTlXaDZBSXl2U0FOWjIxVXZCdA?oc=5",
-   "summary": "Do you know what happened this week? Test your knowledge AP News",
-   "published": "2026-12-18T10:00:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "83b10a719871"
   },
   {
    "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
@@ -2970,19 +2764,6 @@
    "section": "top",
    "id": "4a6724dd1a67",
    "article_url": "https://kffhealthnews.org/race-and-health/immigrant-parent-fears-avoiding-medical-care-for-kids-children-ice-detentions/",
-   "has_text": true
-  },
-  {
-   "title": "Alabama Regulators Wrote New Data Center Rules. Average Alabamians Had Little Say.",
-   "link": "https://insideclimatenews.org/news/18122026/alabama-residents-left-out-of-new-data-center-rules/",
-   "summary": "Wired for Profit: Seventh in a series about Alabama Power’s influence over electric rates, renewable energy, pollution and politics in the Yellowhammer State. Lucille Kimble-Foster was determined. A longtime nurse and community organizer, Kimble-Foster had heard that the Alabama Public Service Commission, the state’s utility regulator, was preparing to implement new regulations governing large data […]",
-   "published": "2026-12-18T10:00:00+00:00",
-   "source": "insideclimate",
-   "outlet": "Inside Climate News",
-   "counted": true,
-   "section": "top",
-   "id": "f26bebe04b43",
-   "article_url": "https://insideclimatenews.org/news/18122026/alabama-residents-left-out-of-new-data-center-rules/",
    "has_text": true
   },
   {
@@ -3058,7 +2839,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "46bbad5ee624",
    "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeWpWZUNDODBXMlFaa0l5T3J5TWtjNEMzS3hVc2c4Qi1uanhjaWhXanN5ZGgzaDhHSTlNVlRDR04zZDNCa2d3dWxVa0VtdjRtZ0xmemhFSGtqdXROMlc3ZGxBamQ4Sm9JemN4aW8xdHRRYy0yUmI1dUhnRlpGNkhvVTBZaTI3di1GaTJXbzhvUDRDb2NEdXNpa2VfT1NFdUxtNXRYMy1kdVVVT2hwbWc5dEJLUXl6dw?oc=5",
    "has_text": false
@@ -3071,22 +2852,9 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "62b8877db535",
    "article_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmJqaHRUQzZaZHFnSktpbG85ZjRwSlk4SWFWY2tBS3VSU0U3UXlWUGpCM3hVaXdyQV91Q3pPZy12WXVkcm1EbGhfRUYzQ2hwamphQ2syeGZJeGNqT0pRXzZnQWdwcU1GMUpCVTAxdWdfQl9fVUV2TjFfY3VvcHBDWTlwcEx6NWxMM0g1NUZ0WkllUnRFalFwM1ctVklSeVlMUmt3U0lyR2JIbjBp?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SSXZMcWhaRVh1VDljX0p5NnpBNVJkdWNFblRzY2cwWnktZFVvd0ZHZk1md0V5cWNyRFpFdGVzRkl3Z1poRC0xYWxRQkp0OTh3TW5HeWJhWkcyc2MxTjB6QnBPejNxOWR6LUZKS1NB?oc=5",
-   "summary": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72 AP News",
-   "published": "2026-12-18T09:04:12+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "06b9d9ab8e39",
-   "article_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SSXZMcWhaRVh1VDljX0p5NnpBNVJkdWNFblRzY2cwWnktZFVvd0ZHZk1md0V5cWNyRFpFdGVzRkl3Z1poRC0xYWxRQkp0OTh3TW5HeWJhWkcyc2MxTjB6QnBPejNxOWR6LUZKS1NB?oc=5",
    "has_text": false
   },
   {
@@ -3097,7 +2865,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "0264521a4049",
    "article_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeGRjakowcUViNng4eE5xY2xYZ1AwYm5mMVNaeDJzVkE2RS1YUndOY0FHem9ZVWN6bDM1WE9FU0YzbDhKN25xYTBRclo4dzlwNTUwb2FBeFhqeXl6bDl0X0lQMGJJeGRtdS1ialpldmlpSkN6NU5qSm9VN2JFWmI0RFpqRkE1MEZodTU2VjlHNHpTWVdE?oc=5",
    "has_text": false
@@ -3110,7 +2878,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "c142ff33fea1",
    "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeklBTVRlMUFkc1RpZ1ZnYlBOVUxwaDNoR1pxRWRhVmNGQmx2OGRZTGUteWVyQmJGNW5VVXBPZDRibUV2OVlSSm9Ecm1lQ0oxVzlIa1k5YktLUVZvRlRxTy05b1FfbFlNS3hKZ2ZsbnNPRXV5bGFycWNkRnJkUG5hR2NXRzlPcXlVMEw5QVktQ0ViampwTnBnQzdlZW9wNHF6R2NLbl80LUpjcFVpRzln?oc=5",
    "has_text": false
@@ -3127,43 +2895,6 @@
    "id": "44c4ca3c6010",
    "article_url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
    "has_text": true
-  },
-  {
-   "title": "Japan’s central bank raises its benchmark interest rate to around 1.5%",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVFUzh1aUJKaElVLTBPZkhVTTY2VjlqeGtlSmFuMTNvOTZqMGVXdUdiQjJtMm12c3dpSjdMR2Y4dnJ1bkpQUVp0TnpSM3owRFRFcENheVB6VWxsYlExblF1Z0NJYmt2ZDRVN2lkX2NPbXN2TldQbnl1LUdhZzlvVHE4a0VVT3pERzY0UWlHaw?oc=5",
-   "summary": "Japan’s central bank raises its benchmark interest rate to around 1.5% AP News",
-   "published": "2026-12-18T07:43:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "766003905af0",
-   "article_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFVFUzh1aUJKaElVLTBPZkhVTTY2VjlqeGtlSmFuMTNvOTZqMGVXdUdiQjJtMm12c3dpSjdMR2Y4dnJ1bkpQUVp0TnpSM3owRFRFcENheVB6VWxsYlExblF1Z0NJYmt2ZDRVN2lkX2NPbXN2TldQbnl1LUdhZzlvVHE4a0VVT3pERzY0UWlHaw?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Le Pen's possible path to power in France includes tough choices for her personally. Here's why",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSTVUNmRYN3NEa0hEeWpodkpOMlliR3N2X3B0enFVZXIybWxUQndOdnNOY2tyaXFURW1wZDB1bUdkY1FIRzNudmlqSUdJTHFvOHNZQ0pVUUpmQy1hWmtTLUlZaTlHZzNPVXktU1lsdmFZbXZucTAzbTNzQlFDcV9VeVp5SW5LRjhfbmF1bldHUDMwQ1F1dVhYa09VcFh6NlB6NWpLcElKRTEwZmdldlBmRFZjYw?oc=5",
-   "summary": "Le Pen's possible path to power in France includes tough choices for her personally. Here's why AP News",
-   "published": "2026-12-18T06:33:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "9e1d479e7aeb"
-  },
-  {
-   "title": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX2ZpWlA1cDVRUENiZEczcjZDUU9BaTM2eHRCMzlLbFlPLW1qQUljTlRMdjBCb2xFck95ODkzcmppaThPV2lXd2hsV05mVHRYOVhYbFJ4OWlud3g1bFpfZVplTUdueXh0a09uZ0s0bnE5cFBKSU82V1R4ZnA5X2QtSXdpWWlvVWxoaERUeG1fVWJ3TU94aHRqaW1Dc1RRcXcwSTd5d0JR?oc=5",
-   "summary": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin AP News",
-   "published": "2026-12-18T06:21:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "f48852b28726",
-   "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX2ZpWlA1cDVRUENiZEczcjZDUU9BaTM2eHRCMzlLbFlPLW1qQUljTlRMdjBCb2xFck95ODkzcmppaThPV2lXd2hsV05mVHRYOVhYbFJ4OWlud3g1bFpfZVplTUdueXh0a09uZ0s0bnE5cFBKSU82V1R4ZnA5X2QtSXdpWWlvVWxoaERUeG1fVWJ3TU94aHRqaW1Dc1RRcXcwSTd5d0JR?oc=5",
-   "has_text": false
   },
   {
    "title": "Heath's restoration to 'cut fire and flood risk'",
@@ -3205,25 +2936,27 @@
    "has_text": true
   },
   {
-   "title": "Mike Evans injures Achilles in other leg during 49ers’ 31-21 win over Chargers",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWkhXNG85c3BjazFXblpfT1liNjVGMm5lU0pOTkc5dXRNeGJnVG85bWQ2dVRISW9ZbWliTlh4ci11cWpQWWQ1WEdVZ3pZZlZMRURHZm1FSElRQ2V4Z1BQUmc3cXo5RHlHNlpiWE5BVVcwQWo5ZGlPQ3BmVGxnM3BLaTk4VEJTTENaNmdoblNWa1FYRTloX3cxYw?oc=5",
-   "summary": "Mike Evans injures Achilles in other leg during 49ers’ 31-21 win over Chargers AP News",
-   "published": "2026-12-18T05:52:00+00:00",
+   "title": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWgzeXNtcGhPOGdjaWYtZmFMaFM1YWtqRWZZLU9CVjd5YXZSWWFlVENXdzZVR2NjUVdRWkF0VDlUdXpPVVVQNW14ZEdTSEluMVZCcXRxa0JXdzg2a2NtUUZ5d01yNHlGTElvYnpBRFdKYk9Jc19id2Z2SHNUdm91R0lFM3plQ1VidlYtbmJmZHpyWHpiQTYtR2czTWU2WEJKOGlfbXdEb2dDcTcyOGt5emZkMA?oc=5",
+   "summary": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case AP News",
+   "published": "2026-12-18T05:42:49+00:00",
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
-   "id": "6f21468a6787"
+   "section": "climate",
+   "id": "0e89566d3446",
+   "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWgzeXNtcGhPOGdjaWYtZmFMaFM1YWtqRWZZLU9CVjd5YXZSWWFlVENXdzZVR2NjUVdRWkF0VDlUdXpPVVVQNW14ZEdTSEluMVZCcXRxa0JXdzg2a2NtUUZ5d01yNHlGTElvYnpBRFdKYk9Jc19id2Z2SHNUdm91R0lFM3plQ1VidlYtbmJmZHpyWHpiQTYtR2czTWU2WEJKOGlfbXdEb2dDcTcyOGt5emZkMA?oc=5",
+   "has_text": false
   },
   {
    "title": "Lawmakers from both parties scrutinize U.S. Commerce Secretary Lutnick over Nvidia chip exports to China, in photos",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSGdYb3IybnI2Y2NIQXJGQUFFcTVPdEF4VmY2ZjZQSzNTcHhnRmdLam9iYnB5NUl1V1NyMFhTeF85QTBSY3l5RjRCUl9JeldXLVBaSndua2l3MG9qbU5nR3FOaDdYeHNyUUc0amswYTY2dF9UUTYtbjVjcnBIdTUzUHVBbmt4S3dDSjktUnZzd2NhdHU5YTRpSjZPaGtEaUh5Wi1xYVRNY3RaLWdTWWdPRU04TVlXLW5DSkFtZXBtMmtHVTg4S0hxVDhLMElhcl80eG9vbVQzTDgtS0ZVYUFySXhLVUI1R29DbXA1LXdwbEhwSnVfMndnVDN4Mnc?oc=5",
    "summary": "Lawmakers from both parties scrutinize U.S. Commerce Secretary Lutnick over Nvidia chip exports to China, in photos AP News",
-   "published": "2026-12-18T05:47:54+00:00",
+   "published": "2026-12-18T05:42:00+00:00",
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "7efa9f55752f",
    "article_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSGdYb3IybnI2Y2NIQXJGQUFFcTVPdEF4VmY2ZjZQSzNTcHhnRmdLam9iYnB5NUl1V1NyMFhTeF85QTBSY3l5RjRCUl9JeldXLVBaSndua2l3MG9qbU5nR3FOaDdYeHNyUUc0amswYTY2dF9UUTYtbjVjcnBIdTUzUHVBbmt4S3dDSjktUnZzd2NhdHU5YTRpSjZPaGtEaUh5Wi1xYVRNY3RaLWdTWWdPRU04TVlXLW5DSkFtZXBtMmtHVTg4S0hxVDhLMElhcl80eG9vbVQzTDgtS0ZVYUFySXhLVUI1R29DbXA1LXdwbEhwSnVfMndnVDN4Mnc?oc=5",
    "has_text": false
@@ -3236,9 +2969,22 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "94acbf84850c",
    "article_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEVBZkppYXhXa0Q4ZVZPSmxNNlVoTnFhbjdGX1hkTkpBVGg0NWZncV9lcEtGbjBteW5ROXQxTTVQY194cGhUUmVRMURpeW14YTBIV2NFYTVHVkRrcTVReGNjU09lSlp4SHFkNXFqR1J3dldpclBfYkl3cVNubDlKQUZ1d3FPSkU?oc=5",
+   "has_text": false
+  },
+  {
+   "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn?oc=5",
+   "summary": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice AP News",
+   "published": "2026-12-18T05:30:23+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "12e94c01b087",
+   "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn?oc=5",
    "has_text": false
   },
   {
@@ -3249,48 +2995,9 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "2d85b0c4a52a",
    "article_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1QyQmpReExEVUtoeUJscjljaXR6ek9uTVJqVDdqVGtvUmF0T2pReU1yNnZwVnVuVUhHcnRXRWdyZnBSZWJERDZaOGlfUWkzeGR2Q2ZVZlM2UUpTOWlsMDViSURRbmZGU2RzRDNtT3QwRDNSQUczUTRqSFpPODdiVERSVVBiYTNFNjNoOW1UME14M1FGS2xQTDlpNlU4UXBDdWxDY29LSlh5OWVKMDdPYlE5X1NIQjlvY0ZWTllzR2JZdw?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNmZMZVUxZzBFR0xTWTFic2tQZ0hVeHhGN3p0blFmR3JEQmdKc1RxMkJTNzgxS3luRUk1UklDOGhzTm5wV2JWbU43cXY3OGl0SjJHdTJPWGw1Z0RYTUlYalAxc2R2RUpKVEhjNjBMYkVPUUtoWldjSmVaMzV1VzBNYkJmVXdxOG1WQm1idndFSzJkM2ZmOV9XYkJheTFDUmJxRk1SaXlSNW5oX0F2OWJtel9VVnNpMUhubGM4bHp3?oc=5",
-   "summary": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting AP News",
-   "published": "2026-12-18T05:09:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "f22342e863c6",
-   "article_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNmZMZVUxZzBFR0xTWTFic2tQZ0hVeHhGN3p0blFmR3JEQmdKc1RxMkJTNzgxS3luRUk1UklDOGhzTm5wV2JWbU43cXY3OGl0SjJHdTJPWGw1Z0RYTUlYalAxc2R2RUpKVEhjNjBMYkVPUUtoWldjSmVaMzV1VzBNYkJmVXdxOG1WQm1idndFSzJkM2ZmOV9XYkJheTFDUmJxRk1SaXlSNW5oX0F2OWJtel9VVnNpMUhubGM4bHp3?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWgzeXNtcGhPOGdjaWYtZmFMaFM1YWtqRWZZLU9CVjd5YXZSWWFlVENXdzZVR2NjUVdRWkF0VDlUdXpPVVVQNW14ZEdTSEluMVZCcXRxa0JXdzg2a2NtUUZ5d01yNHlGTElvYnpBRFdKYk9Jc19id2Z2SHNUdm91R0lFM3plQ1VidlYtbmJmZHpyWHpiQTYtR2czTWU2WEJKOGlfbXdEb2dDcTcyOGt5emZkMA?oc=5",
-   "summary": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case AP News",
-   "published": "2026-12-18T05:01:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "0e89566d3446",
-   "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWgzeXNtcGhPOGdjaWYtZmFMaFM1YWtqRWZZLU9CVjd5YXZSWWFlVENXdzZVR2NjUVdRWkF0VDlUdXpPVVVQNW14ZEdTSEluMVZCcXRxa0JXdzg2a2NtUUZ5d01yNHlGTElvYnpBRFdKYk9Jc19id2Z2SHNUdm91R0lFM3plQ1VidlYtbmJmZHpyWHpiQTYtR2czTWU2WEJKOGlfbXdEb2dDcTcyOGt5emZkMA?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn?oc=5",
-   "summary": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice AP News",
-   "published": "2026-12-18T05:01:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "12e94c01b087",
-   "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn?oc=5",
    "has_text": false
   },
   {
@@ -3301,23 +3008,21 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "821890ff5ec2",
    "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNci1DbmIxZ0VEbl9oTm1VVWVNdmduY2NENTZSaEcwVkxVVmQ5Wk1EdTdlNW1HTm1CVzczWHlJSV8xNW1pbjJ0T0JRNWJPYW9NektCNHotVXhNNElpMmozMmd2dFpYZC1BcU5qZ1dXcVlWRXgxOWszTGFseWptR0ZaMVc4YWNwTk9kS2VMajhNQXFSdnh5eEFQX3A1UlJRaHcxeUtjWnpmMll0U2ZfY0E5N3F3?oc=5",
    "has_text": false
   },
   {
-   "title": "Israel advances approval for more settler homes in the West Bank, and other Mideast news",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTJReG5WQ0tUNEFJdTNXYTRMcW9manh0LWdMZmJPbVVmbXJ5WVdZdEtjb2NlRHc0RWh3NHFUb25HdXdaU250LUJJVXFaNWpUS1E0bWQ2Mi1mbE5JN3FqYmNzMXBWSEwxLU1vclpfMDBQM1UxQkREQ0lsMGNYM1dtZlpscFcyOGZ1ZDE5cW1yUHRuWklHZ2NQcWlXRTVucG1vdmRSUFdvWTVtU2pQZnZjOU56Vm8?oc=5",
-   "summary": "Israel advances approval for more settler homes in the West Bank, and other Mideast news AP News",
-   "published": "2026-12-18T04:59:00+00:00",
+   "title": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa0V1LU16OHdGMGlWUzdJOEtYMmhpTU5qQzJqOUxxYThvYXdmeWRSYldoNE1EQ28teVFsV00xWUxFN2pfU3FGMkVuVVVsbEwtZmxMQm5ERXNQcXN0YksxWmpJeUFEa1lvVGowTVJvT2tQRXBodENoR0h1elhxdkppRUpsdk0wQWVWcUo1bE9vdHc1RkYtVWxTVXZmUTdxU0tz?oc=5",
+   "summary": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there AP News",
+   "published": "2026-12-18T05:01:00+00:00",
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
-   "id": "adb69feabd43",
-   "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTJReG5WQ0tUNEFJdTNXYTRMcW9manh0LWdMZmJPbVVmbXJ5WVdZdEtjb2NlRHc0RWh3NHFUb25HdXdaU250LUJJVXFaNWpUS1E0bWQ2Mi1mbE5JN3FqYmNzMXBWSEwxLU1vclpfMDBQM1UxQkREQ0lsMGNYM1dtZlpscFcyOGZ1ZDE5cW1yUHRuWklHZ2NQcWlXRTVucG1vdmRSUFdvWTVtU2pQZnZjOU56Vm8?oc=5",
-   "has_text": false
+   "section": "climate",
+   "id": "ef20bb29d043"
   },
   {
    "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
@@ -3327,22 +3032,9 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "d1d25735d9e9",
    "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUktkU3lqS0xaTW03U00xNXdOZTQ4RWx6c2RNdEJUVTRnZWN6OXVaZTdrWGUwZXlVREw2MFBWN2p6aG4yZmdwSFdrWjEtRWhDdUNnNmpCdlF4T2F4NnpOMWVXeFJUbFRMSmFCbWZ4cU1KczRkTTc5Q0VGcDdlM1V4bWJNa2N5R3U0Z29IcGFoS0c4SlVWS29meURyeTlrWjBwTUlpZWt2dy1Cd2h3SUhYaF85YzE?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3?oc=5",
-   "summary": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution AP News",
-   "published": "2026-12-18T04:32:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "d9bd14754204",
-   "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3?oc=5",
    "has_text": false
   },
   {
@@ -3353,7 +3045,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "47c25a4c5014",
    "article_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODNrbXZrMG1RR2hZWkRqUTA2R2dBcWVtaWd5bWZCR3RaVnhISFBuMHgzTUdabHJJXzN4WWVkYkdzREFhNHlzVG1FRUFZVTlMdHV6NjFTZkUyLXdMYW1jeXF5a2xrQkFZNW8yLTNXU2MwRnFWMWF0T3VqeDI2WjAwcnUtel9VSkxqTmJscTh3?oc=5",
    "has_text": false
@@ -3379,7 +3071,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "36de363cd057",
    "article_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN2JEVTdiY2QwM2F0MWdsNTRjdElWY25LbDlySXE4TmdxN3dVRHMzLS1ROEZqZTBYclJGSkM1ZVRLV1hxR0FYc1hwQ1pNaXpIMUdRM1p6aHptaUZ3U3pKMHRDSFBIRE1BVTJqTVV4WnFjXzJTNWFIV0pRU2o4cjI2M19zZmM3cjY0QUU4VWpraG9ZUQ?oc=5",
    "has_text": false
@@ -3392,22 +3084,9 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "1d815c460d35",
    "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOamQwYWFDekJHZkpQdG04S3lXWmttemNQQS1YY0d3LWVjdTdBb2R3Vmt2RG5SUTdsWkFUTDZMOVI5c0xDbGZUZVl2R01aVXR0eHVqQXdMQlpxVmtFQVRaV2RzazZ0ay1OQnZXZHM4SmxRVjVDbFlVZlo5NklRcEVQRWxNTmFoY2F6SUJaLWhpeW0wSlo0RF9fRTBNVHJ0ZVRVdjdiSEF0VnhqQ3h4VHc?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2NReThxMDROQ21GZnZnSHZwV1BkbFdyNGdvZXlBNlhFaVJITm5BSTJhOXBYMGNPbkZEMVh1N2l3RFNBcXhzc2ZKVE1oU1VKM19FMnRWVEJBOGFhMXdWZ3BheDV3UGQ5ang1TTY5ck5ud0pZMHdha01PQmoxNGFGU3c5d3l2N0dXYnVUYnlwYU5aR3o4Z1Z0blJqd3hDNHpRVS1EVjNpa011UXJnYWFPUFdTMDM?oc=5",
-   "summary": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people AP News",
-   "published": "2026-12-18T03:38:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "3c0a258e869b",
-   "article_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2NReThxMDROQ21GZnZnSHZwV1BkbFdyNGdvZXlBNlhFaVJITm5BSTJhOXBYMGNPbkZEMVh1N2l3RFNBcXhzc2ZKVE1oU1VKM19FMnRWVEJBOGFhMXdWZ3BheDV3UGQ5ang1TTY5ck5ud0pZMHdha01PQmoxNGFGU3c5d3l2N0dXYnVUYnlwYU5aR3o4Z1Z0blJqd3hDNHpRVS1EVjNpa011UXJnYWFPUFdTMDM?oc=5",
    "has_text": false
   },
   {
@@ -3418,22 +3097,9 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "141ac948b9f5",
    "article_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHpIV2lDMS1ZeWZVV0hlSGl6eHQ1RlNmVU15OFRiNHpfZW9qTWNwa0hfdDFLYTRzYUlHcGR3RlZGYXJZU2tzNy1oSVlpekF0YWNKZDhlRC1CcmJrd2YzVGNaUFZERG52Z3YzUnZ0OEpiWlk2cVY2T25lUzVQMGVmdWpkcGNMakN0MzVXeDFzV3M3QzRnZi1HbHhlLUprZw?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Maxey scores 31, Embiid 30 as 76ers top Mavs 111-108, spoil Cooper Flagg's 1st career triple-double",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkVCWGxCbkFLbjNjRU1JMTM4OUhEMUdLeHJURTNkMFdWUE1hSWtrS3VfbWdzRlE0NUFySmJiX2gxb3NzcFMwVVBKRU9KUmN4d0ZpLUNtbC13a2h5dXQxVl9ZTXlCZlg1TmNwQkhUU0tWR040VXQ3bTRvb01CQUtLamNvXzRWT0ZK?oc=5",
-   "summary": "Maxey scores 31, Embiid 30 as 76ers top Mavs 111-108, spoil Cooper Flagg's 1st career triple-double AP News",
-   "published": "2026-12-18T02:41:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "top",
-   "id": "126f9d45c1c9",
-   "article_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVkVCWGxCbkFLbjNjRU1JMTM4OUhEMUdLeHJURTNkMFdWUE1hSWtrS3VfbWdzRlE0NUFySmJiX2gxb3NzcFMwVVBKRU9KUmN4d0ZpLUNtbC13a2h5dXQxVl9ZTXlCZlg1TmNwQkhUU0tWR040VXQ3bTRvb01CQUtLamNvXzRWT0ZK?oc=5",
    "has_text": false
   },
   {
@@ -3457,7 +3123,7 @@
    "source": "ap",
    "outlet": "AP News",
    "counted": true,
-   "section": "top",
+   "section": "climate",
    "id": "8313e2dc8f24",
    "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRW9XT2JTM3FqLXJsX09wODJ1R01DWlZTZ1FlSE5KN1JmalNEVGNSdHVFQ05RODVZTEdrazhraGp2SFpjMFdEOVFZV0dzcFNmMkJrMGpwTEhzRHVfMmFBRHcwa1c0dTk5TlFHbDVwQTFOWkcyNmY2Z3RSRnpUZHJLbFY4QVRwMXZHTDNMQUdOSFFtNUdUUWxIem5fZ3BtakU?oc=5",
    "has_text": false
@@ -3578,6 +3244,19 @@
    "id": "0ca54fc11027",
    "article_url": "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump",
    "has_text": true
+  },
+  {
+   "title": "School districts and school boards sue to block rules for federal school choice tax credit",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRkQ5S3dtd19fZW5rWnlNTHAxZzhkcUs1STQyNGNWUkxEMXZVcXNVeXZuajdZNGZSQV9OaDF0M1M4b3hPNEwwdXVYRy1uSlB6OElwZWFUVDJnTTN0c0tuTi1mVDg1RmF6TmsxLWJkTkQzRmd1TUxZV2lMdm0zNFY1Sl81WWhBaFRET0VtQXYtODR1bjdMdk9PZGlWeVFRN25XVjJabV9tWkxjNzVuM3FEWEpn?oc=5",
+   "summary": "School districts and school boards sue to block rules for federal school choice tax credit AP News",
+   "published": "2026-12-18T00:32:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "bc85625f972d",
+   "article_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRkQ5S3dtd19fZW5rWnlNTHAxZzhkcUs1STQyNGNWUkxEMXZVcXNVeXZuajdZNGZSQV9OaDF0M1M4b3hPNEwwdXVYRy1uSlB6OElwZWFUVDJnTTN0c0tuTi1mVDg1RmF6TmsxLWJkTkQzRmd1TUxZV2lMdm0zNFY1Sl81WWhBaFRET0VtQXYtODR1bjdMdk9PZGlWeVFRN25XVjJabV9tWkxjNzVuM3FEWEpn?oc=5",
+   "has_text": false
   },
   {
    "title": "Texas Republican calls for firing of Pentagon’s No. 3 official",
@@ -3710,19 +3389,6 @@
    "has_text": false
   },
   {
-   "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
-   "link": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/",
-   "summary": "Georgia has become one of the country’s leading markets for data center development, and the industry’s growth shows little sign of slowing. But growing concerns over electricity costs and the demands of powering the industry’s expansion are prompting a closer look at that growth. The Public Service Commission recently voted to make data centers pay […]",
-   "published": "2026-12-17T23:36:04+00:00",
-   "source": "insideclimate",
-   "outlet": "Inside Climate News",
-   "counted": true,
-   "section": "top",
-   "id": "1200e2ebd5f4",
-   "article_url": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/",
-   "has_text": true
-  },
-  {
    "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcW1HYlVFbU5oM3R1Rnh6LU5jV2I4dXlEUUFnV2N5SkptaWlIU0hDY3dQU2I3RHRkTzZ1ZTA3a2NqWndkcEJMRjNTYlhCQ0daTFB6UEVucFcyai1ka3V3VGRWZ0VKY1U2Q3FwQ0tqQU0yWjlCdmJiR2JPbjdCM2hYWUQ2VlRtYkYwNUZPUWlSYkQtamVBSWM0WUcxV2FpcWpEM0owMWxR?oc=5",
    "summary": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown AP News",
@@ -3733,19 +3399,6 @@
    "section": "climate",
    "id": "43e0ddfa5774",
    "article_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcW1HYlVFbU5oM3R1Rnh6LU5jV2I4dXlEUUFnV2N5SkptaWlIU0hDY3dQU2I3RHRkTzZ1ZTA3a2NqWndkcEJMRjNTYlhCQ0daTFB6UEVucFcyai1ka3V3VGRWZ0VKY1U2Q3FwQ0tqQU0yWjlCdmJiR2JPbjdCM2hYWUQ2VlRtYkYwNUZPUWlSYkQtamVBSWM0WUcxV2FpcWpEM0owMWxR?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Juvenile justice systems in view as New York courts press ahead in deadly subway beating case",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2tqZ2xEbkdEeDJ1bzRZRHRvSnhYMHJTc2FnVGp6UDB2RDFSNzdzR2JtVlc0Q3RpbjFtWWxNZ3g0b3NHWVpzeWNYQm5yaTRWQmx0MTZxaG05czFQOERWd1FxOHhvb2pwODkzYzlqamdsM2VlU2VLanc3ejlTdDRDOWNpMUc0V0pFbVd2NlFhSzFHNGwwZk1ibXYyS2ZEcV9HUTREb19oQ194am5IMWY3TXdnWQ?oc=5",
-   "summary": "Juvenile justice systems in view as New York courts press ahead in deadly subway beating case AP News",
-   "published": "2026-12-17T23:24:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "climate",
-   "id": "074d20189dce",
-   "article_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2tqZ2xEbkdEeDJ1bzRZRHRvSnhYMHJTc2FnVGp6UDB2RDFSNzdzR2JtVlc0Q3RpbjFtWWxNZ3g0b3NHWVpzeWNYQm5yaTRWQmx0MTZxaG05czFQOERWd1FxOHhvb2pwODkzYzlqamdsM2VlU2VLanc3ejlTdDRDOWNpMUc0V0pFbVd2NlFhSzFHNGwwZk1ibXYyS2ZEcV9HUTREb19oQ194am5IMWY3TXdnWQ?oc=5",
    "has_text": false
   },
   {
@@ -4009,19 +3662,6 @@
    "has_text": false
   },
   {
-   "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
-   "summary": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying AP News",
-   "published": "2026-12-17T21:46:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "climate",
-   "id": "a9f81b65a0a9",
-   "article_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
-   "has_text": false
-  },
-  {
    "title": "US life expectancy hit another record high in 2025",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTDh1WTRyd2t6cHlVTkxjaVNtQUJRdHdUWDY5VWhmV2JjX2xQOUZFdEMtYnkzMlNsYmhENjZHejcwRG0wb1VqWmRtZjBmbzFGeGtOZzY0OTR3QkNKMUJsWWkxR3c4VnFLWlNDMGlRSVdETW8zWE9PNHppMFZ6RGNkaExEZ3V1WFkzYzJv?oc=5",
    "summary": "US life expectancy hit another record high in 2025 AP News",
@@ -4046,19 +3686,6 @@
    "id": "644f424a6d47",
    "article_url": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss",
    "has_text": true
-  },
-  {
-   "title": "Puerto Rico's ailing grid connected to island's largest solar energy and battery storage project",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdXVWLTFZNk1rUUp1Z3NkeW5Pa0NLd21yX2t5eDNCZXZpSVltMmY2WHBMdnZtZFBaU3gtRFlJMTR4ZG9hOThtbDNhbF9SREpkVDZFN0w1WU1mSFRvbzN4UmV5c1F2dDhoMHZQX1YzVFY1bDA1WldScVBLMXd3NEpDRHk1My01anZBNE5hSklYcG9aQjVmYnpSU2E3WmhBcXlOMHc?oc=5",
-   "summary": "Puerto Rico's ailing grid connected to island's largest solar energy and battery storage project AP News",
-   "published": "2026-12-17T21:33:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "climate",
-   "id": "9d81b18a02d9",
-   "article_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdXVWLTFZNk1rUUp1Z3NkeW5Pa0NLd21yX2t5eDNCZXZpSVltMmY2WHBMdnZtZFBaU3gtRFlJMTR4ZG9hOThtbDNhbF9SREpkVDZFN0w1WU1mSFRvbzN4UmV5c1F2dDhoMHZQX1YzVFY1bDA1WldScVBLMXd3NEpDRHk1My01anZBNE5hSklYcG9aQjVmYnpSU2E3WmhBcXlOMHc?oc=5",
-   "has_text": false
   },
   {
    "title": "Trump’s nominations for 2 top military posts are likely to fail, AP sources say",
@@ -4256,19 +3883,6 @@
    "has_text": true
   },
   {
-   "title": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5",
-   "summary": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto AP News",
-   "published": "2026-12-17T20:41:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "climate",
-   "id": "06bf0b6ac339",
-   "article_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5",
-   "has_text": false
-  },
-  {
    "title": "Push to cap insulin costs stalls in Senate amid end-of-year scramble",
    "link": "https://thehill.com/policy/healthcare/6289000-bipartisan-senate-insulin-cap-stalls/",
    "summary": "Lawmakers are looking to push through a broadly supported health package before the end of the year, but even if this passes, several bipartisan healthcare priorities will be left behind — including a bill that would cap the cost of insulin. The Improving Needed Safeguards for Users of Lifesaving Insulin Now (Insulin) Act would limit…",
@@ -4279,6 +3893,19 @@
    "section": "top",
    "id": "130815e5bebe",
    "article_url": "https://thehill.com/policy/healthcare/6289000-bipartisan-senate-insulin-cap-stalls/",
+   "has_text": false
+  },
+  {
+   "title": "House ethics panel refers GOP Rep. Andy Ogles for possible prosecution",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPamtZdmcyRmFaVFloUVVIeExlcUpoQ0ZSQll4V3NsNnlHUDBzV1FGb0FuUzlaZDhwMXFrOHM4dUhlUl9fQUNObDVwaXpLNmRZa3dwZ1lmVkR4d29mMF9Kc2FJM2JiVGh3WndMc2s5aTd2amFfeDBoLVFlMXktWU1HUlNEZGZXdWxaSWhReE1uUjJEZFdOdE9JckloLUQ?oc=5",
+   "summary": "House ethics panel refers GOP Rep. Andy Ogles for possible prosecution AP News",
+   "published": "2026-12-17T20:38:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "0c633cf957f3",
+   "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPamtZdmcyRmFaVFloUVVIeExlcUpoQ0ZSQll4V3NsNnlHUDBzV1FGb0FuUzlaZDhwMXFrOHM4dUhlUl9fQUNObDVwaXpLNmRZa3dwZ1lmVkR4d29mMF9Kc2FJM2JiVGh3WndMc2s5aTd2amFfeDBoLVFlMXktWU1HUlNEZGZXdWxaSWhReE1uUjJEZFdOdE9JckloLUQ?oc=5",
    "has_text": false
   },
   {
@@ -4425,6 +4052,19 @@
    "has_text": true
   },
   {
+   "title": "How Congress overrode Trump’s veto of the bill to release more files on Jeffrey Epstein",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYTF6QlVtM2NKeldzRi0zUHBhSnE4dDVXRklDWDUyaW9lMnlwN0dtLUVQQVNMSm5oMFllZGlkY3N5WVFDZmVSdnVtOVE1VzJrVGFTakd6SWtITF9teldJY29ZSk8tUFJKbThJZHhrZjhfb2NHU1lpRWNGRUFPWVVfQV9WNTJZR1lMempvb3hhVlA5Z3N6dUd5VVVzd0M?oc=5",
+   "summary": "How Congress overrode Trump’s veto of the bill to release more files on Jeffrey Epstein AP News",
+   "published": "2026-12-17T19:19:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "1fd2a99160bc",
+   "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYTF6QlVtM2NKeldzRi0zUHBhSnE4dDVXRklDWDUyaW9lMnlwN0dtLUVQQVNMSm5oMFllZGlkY3N5WVFDZmVSdnVtOVE1VzJrVGFTakd6SWtITF9teldJY29ZSk8tUFJKbThJZHhrZjhfb2NHU1lpRWNGRUFPWVVfQV9WNTJZR1lMempvb3hhVlA5Z3N6dUd5VVVzd0M?oc=5",
+   "has_text": false
+  },
+  {
    "title": "Carney says cyberattacks could cut off cities as Canada urges citizens to prepare",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLVpLczQ0REFHdGRiOVNIYnNWN2FaLWxJZW5CbHF0QzFrUjBVTk5ocDJqdHE5UDdwZkdCSVRQb202NlJzdFBBTG5QNjB5YmdOR2VVYVg5b2ZLNXZyMW1nTlQwOVJacDBWdmNFcE95TjVpV0RCWUthUkVhSkQ2amRYZk1VbWIwanZYS1ZlX0h3aE9YeW51RjM1a1hmV3U?oc=5",
    "summary": "Carney says cyberattacks could cut off cities as Canada urges citizens to prepare AP News",
@@ -4435,19 +4075,6 @@
    "section": "climate",
    "id": "ad557c938e1d",
    "article_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLVpLczQ0REFHdGRiOVNIYnNWN2FaLWxJZW5CbHF0QzFrUjBVTk5ocDJqdHE5UDdwZkdCSVRQb202NlJzdFBBTG5QNjB5YmdOR2VVYVg5b2ZLNXZyMW1nTlQwOVJacDBWdmNFcE95TjVpV0RCWUthUkVhSkQ2amRYZk1VbWIwanZYS1ZlX0h3aE9YeW51RjM1a1hmV3U?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Romania says it foiled Russian sabotage plots targeting its defense and energy sectors",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1VJUnZuYVhhcGZMYVpjYkJjY0RFZGRvdVdhbEYyQVA0VnJua2RMak9yVUlVRjNYc0pKQXhPM0x3eDJUVzlEeW1fbHNOSkxHcXBSNVM5cHhneWg4Zmh3dFF3TmhHMERPU0h6WFRyVGpobFZncFdPeHUwMW02MlpOTmRCMU1WbFF1UGVqRXdzakVvSk5BMnpFX0JiVWRfSTd3emh6SzhEczd3ZmM?oc=5",
-   "summary": "Romania says it foiled Russian sabotage plots targeting its defense and energy sectors AP News",
-   "published": "2026-12-17T19:09:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "climate",
-   "id": "4b50c9dd163b",
-   "article_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1VJUnZuYVhhcGZMYVpjYkJjY0RFZGRvdVdhbEYyQVA0VnJua2RMak9yVUlVRjNYc0pKQXhPM0x3eDJUVzlEeW1fbHNOSkxHcXBSNVM5cHhneWg4Zmh3dFF3TmhHMERPU0h6WFRyVGpobFZncFdPeHUwMW02MlpOTmRCMU1WbFF1UGVqRXdzakVvSk5BMnpFX0JiVWRfSTd3emh6SzhEczd3ZmM?oc=5",
    "has_text": false
   },
   {
@@ -4514,19 +4141,6 @@
    "id": "3509640efb8b",
    "article_url": "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un",
    "has_text": true
-  },
-  {
-   "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5",
-   "summary": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation AP News",
-   "published": "2026-12-17T17:51:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "climate",
-   "id": "0332f44dc126",
-   "article_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5",
-   "has_text": false
   },
   {
    "title": "Here's what's next for Trump after the House overrides his Epstein veto",
@@ -4672,6 +4286,19 @@
    "has_text": true
   },
   {
+   "title": "The words that defined 2026 tell a story about our anxieties, and aspirations",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BS1JIX2FvTW5WaUl5Vkw0b1pqSDdrSWZOS2lKZHJWcUlhYTlmbVZvOTFvTDVnV1U5UnRvRllEMVotQ3NqUjk0VUU2aFNpdGMzNXJSN3phXzdYTUlGQUtnRHo2cjRhZGJCbkhXZnZSMXN3cXlTRHc4?oc=5",
+   "summary": "The words that defined 2026 tell a story about our anxieties, and aspirations AP News",
+   "published": "2026-12-17T16:16:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "36131c3b7b8c",
+   "article_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BS1JIX2FvTW5WaUl5Vkw0b1pqSDdrSWZOS2lKZHJWcUlhYTlmbVZvOTFvTDVnV1U5UnRvRllEMVotQ3NqUjk0VUU2aFNpdGMzNXJSN3phXzdYTUlGQUtnRHo2cjRhZGJCbkhXZnZSMXN3cXlTRHc4?oc=5",
+   "has_text": false
+  },
+  {
    "title": "Democrats clear the decks for healthcare agenda",
    "link": "https://www.semafor.com/article/12/17/2026/democrats-clear-the-decks-for-healthcare-agenda",
    "summary": "Why liberals are willing to negotiate on an end-of-year package.",
@@ -4696,17 +4323,6 @@
    "id": "afcb31c659e0",
    "article_url": "https://www.sciencenews.org/article/ai-conference-report-neurips-anxious",
    "has_text": false
-  },
-  {
-   "title": "If a holiday ritual is starting to feel like a burden, here’s how to make changes",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX05mdVBONFhtbVlsWHdnZ0xRaldybTlmY0RaeDY2MmcxdzFGTENKZ0lUakdxUVJfQ05xNXk4RFBPcGctWThIZWYtLVZyY1QxUkhDODNaME5xcUYwNE51cDNvam1iekdxTnI4a3oxZmh0SnNvTm9ZNVBBaTc3RFgzWkcxTlBtQQ?oc=5",
-   "summary": "If a holiday ritual is starting to feel like a burden, here’s how to make changes AP News",
-   "published": "2026-12-17T15:27:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "climate",
-   "id": "7de5081b9ecf"
   },
   {
    "title": "\"Disgust\": Republicans rage over Trump's Epstein act veto",
@@ -4772,19 +4388,6 @@
    "has_text": false
   },
   {
-   "title": "Closing the Book on a Tough Year for Rooftop Solar",
-   "link": "https://insideclimatenews.org/news/17122026/inside-clean-energy-rooftop-solar-tough-year/",
-   "summary": "For many rooftop solar companies, the best thing about 2026 is that it’s almost over. Tariffs, rising interest rates and a phaseout of tax credits have combined to make this year the worst of this decade for new generating capacity. The companies that remain are looking forward to better business conditions in 2027, fueled in […]",
-   "published": "2026-12-17T14:00:00+00:00",
-   "source": "insideclimate",
-   "outlet": "Inside Climate News",
-   "counted": true,
-   "section": "top",
-   "id": "2e85a632de2c",
-   "article_url": "https://insideclimatenews.org/news/17122026/inside-clean-energy-rooftop-solar-tough-year/",
-   "has_text": true
-  },
-  {
    "title": "Anthropic's $17B chip deal takes shape",
    "link": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape",
    "summary": "Anthropic is in talks to borrow $17 billion from a group of Wall Street lenders to buy more Nvidia chips.",
@@ -4809,19 +4412,6 @@
    "id": "cf8369406b55",
    "article_url": "https://www.semafor.com/article/12/16/2026/centrists-reignite-public-option-debate",
    "has_text": true
-  },
-  {
-   "title": "Europe is speed-building an alternative to US-made Patriot batteries. Here’s why",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYmRKOVZ3Y3VGY2c4eDBBSlZjUXVzYTJoWnBqaGVSbWZLT2N2cUxfUzNJY3lCOEZUMTFHUVpjcWZKVURGV0ZjbTAxd0xUcWtZd3o5YTZ6d3NCdTBTamsyQUY4TzRLWmlNOWtnNlgtcjlzU1RvckJmelpjN09Xb21iMS1DLThsb2lMNTI5Sk44NUxacWdHNFA1andaRXBHM0RweWY0c0lIT2VIWndfYjVn?oc=5",
-   "summary": "Europe is speed-building an alternative to US-made Patriot batteries. Here’s why AP News",
-   "published": "2026-12-17T13:26:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "climate",
-   "id": "63a13e39ec15",
-   "article_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYmRKOVZ3Y3VGY2c4eDBBSlZjUXVzYTJoWnBqaGVSbWZLT2N2cUxfUzNJY3lCOEZUMTFHUVpjcWZKVURGV0ZjbTAxd0xUcWtZd3o5YTZ6d3NCdTBTamsyQUY4TzRLWmlNOWtnNlgtcjlzU1RvckJmelpjN09Xb21iMS1DLThsb2lMNTI5Sk44NUxacWdHNFA1andaRXBHM0RweWY0c0lIT2VIWndfYjVn?oc=5",
-   "has_text": false
   },
   {
    "title": "Race for UN's top job deadlocked over Sudan allegations",
@@ -4863,17 +4453,6 @@
    "has_text": true
   },
   {
-   "title": "After ‘The Bear,’ Liza Colón-Zayas confronts the tough questions of ‘Downstate’",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVlWNEJDQUZmMnRsLVZCNmVtcDNyZldacDJSZVpMbkNraVd4SGhUTVJiZk5pWlFDdU54YUp0eGgxQXVaNG5kQVcxQTRqeUpBQ3cxQnBlc0NrbnNEQzlDOWNOZGVpOUdheHRYZ0pyUUVzbGhSSk5aYWVGb216Q20wRmJlMjNZU3RlVDJmeWloTk81RVZ6bmRGVjIzbw?oc=5",
-   "summary": "After ‘The Bear,’ Liza Colón-Zayas confronts the tough questions of ‘Downstate’ AP News",
-   "published": "2026-12-17T13:03:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "climate",
-   "id": "9983f30ad175"
-  },
-  {
    "title": "How Congress can override Trump's Epstein files veto",
    "link": "https://www.axios.com/2026/12/17/trump-epstein-files-veto-how-congress-override",
    "summary": "Congress may override President Trump 's Wednesday night veto of the Epstein Files Transparency Act II in a rare rebuke of presidential power. Why it matters: A successful override would mark the first time Congress has overturned a presidential veto since a defense bill in early 2021, in the waning days of Trump's first term. It would also mark just the seventh override of any president since 2001. The latest: The House voted 415-5 to override the veto Wednesday morning. The only \"no\" votes came from Republican Reps. Chuck Edwards (N.C.), Clay Higgins (La.) Tom McClintock (Calif.), Andy Ogles",
@@ -4900,19 +4479,6 @@
    "has_text": true
   },
   {
-   "title": "Delight at first peat bog beaver release",
-   "link": "https://www.bbc.co.uk/news/articles/cx7v22r4g0mdo?at_medium=RSS&at_campaign=rss",
-   "summary": "Craddocks Moss is the first lowland raised bog in England where beavers have been released.",
-   "published": "2026-12-17T12:38:11+00:00",
-   "source": "bbc",
-   "outlet": "BBC News",
-   "counted": true,
-   "section": "climate",
-   "id": "d18a9baa6930",
-   "article_url": "https://www.bbc.co.uk/news/articles/cx7v22r4g0mdo?at_medium=RSS&at_campaign=rss",
-   "has_text": true
-  },
-  {
    "title": "Trump’s golf course fails BAAJA’s first courtroom test",
    "link": "https://www.semafor.com/article/12/17/2026/trumps-golf-course-fails-baajas-first-courtroom-test",
    "summary": "Government lawyers and environmental groups are already squaring off over the permitting reform law’s changes to when infrastructure projects can be blocked by a judge.",
@@ -4926,6 +4492,19 @@
    "has_text": true
   },
   {
+   "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU093OEpudVFPQzRqZV9KY0NmUUxhT0kybzBDbTROMmpCNy1USjR1ZVF3ODN5WWFjZVgtUFgtazY1S2p1dXRDeGRfZFBtdFB4RVlKMEZCWThYbkdRQnNBclZMck1Bak5EbXR4bGN0VlExVUQxMGlQNWhCZEtqZU92djN6ZjJhSXdOc3N0aWgxRHpuRkVfYkE?oc=5",
+   "summary": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk AP News",
+   "published": "2026-12-17T12:01:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "25372915a903",
+   "article_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU093OEpudVFPQzRqZV9KY0NmUUxhT0kybzBDbTROMmpCNy1USjR1ZVF3ODN5WWFjZVgtUFgtazY1S2p1dXRDeGRfZFBtdFB4RVlKMEZCWThYbkdRQnNBclZMck1Bak5EbXR4bGN0VlExVUQxMGlQNWhCZEtqZU92djN6ZjJhSXdOc3N0aWgxRHpuRkVfYkE?oc=5",
+   "has_text": false
+  },
+  {
    "title": "Trump vetoes bill calling for release of more Epstein files",
    "link": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
    "summary": "President Trump late Wednesday vetoed the bill that called for the Justice Department to release more Justice Department files involving the late sex offender Jeffrey Epstein . Why it matters: The bill , which Trump called \"unconstitutional,\" had passed Congress with overwhelming bipartisan support. Trump's move sets up a showdown over whether lawmakers will override Trump's veto. The House will vote Thursday morning to override the veto, Speaker Mike Johnson (R-La.) said Wednesday evening. The last time Congress overrode a presidential veto was Jan. 1, 2021 . Zoom in: Trump's Justice Departme",
@@ -4937,19 +4516,6 @@
    "id": "c396bc0c283a",
    "article_url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
    "has_text": true
-  },
-  {
-   "title": "Why some Americans don’t make charitable donations, according to a new AP-NORC poll",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGNEQ3dzR05hYzNqWXQtZWZlVGZSdFdhZU9RdUZoYkVUc2FtenNCQl95Y0lOaWd6bGhXNkR1TVFadFVDNVRpWUhXN1g1LVloUHpxb2FFNjNMakVhNEltcDhTLUNpYUpCcUZVaElRYkFPRFNuOU1NUmpGLW9rVDd4V3dJbDZqWWJFX0RJNXBBeXEtX2JOVE5JeDJuR3JtelZCUE9XYmpzaHFfV1NyWlpYc05oSmlxWEE?oc=5",
-   "summary": "Why some Americans don’t make charitable donations, according to a new AP-NORC poll AP News",
-   "published": "2026-12-17T11:54:28+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "climate",
-   "id": "8efceaf0e17d",
-   "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGNEQ3dzR05hYzNqWXQtZWZlVGZSdFdhZU9RdUZoYkVUc2FtenNCQl95Y0lOaWd6bGhXNkR1TVFadFVDNVRpWUhXN1g1LVloUHpxb2FFNjNMakVhNEltcDhTLUNpYUpCcUZVaElRYkFPRFNuOU1NUmpGLW9rVDd4V3dJbDZqWWJFX0RJNXBBeXEtX2JOVE5JeDJuR3JtelZCUE9XYmpzaHFfV1NyWlpYc05oSmlxWEE?oc=5",
-   "has_text": false
   },
   {
    "title": "Why it matters that 2026 will become UK's warmest year on record",
@@ -5002,6 +4568,19 @@
    "id": "fb43c932b17d",
    "article_url": "https://www.semafor.com/article/12/17/2026/chinese-technology-firms-adjust-to-tightening-us-restrictions",
    "has_text": true
+  },
+  {
+   "title": "Why some Americans don’t make charitable donations, according to a new AP-NORC poll",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGNEQ3dzR05hYzNqWXQtZWZlVGZSdFdhZU9RdUZoYkVUc2FtenNCQl95Y0lOaWd6bGhXNkR1TVFadFVDNVRpWUhXN1g1LVloUHpxb2FFNjNMakVhNEltcDhTLUNpYUpCcUZVaElRYkFPRFNuOU1NUmpGLW9rVDd4V3dJbDZqWWJFX0RJNXBBeXEtX2JOVE5JeDJuR3JtelZCUE9XYmpzaHFfV1NyWlpYc05oSmlxWEE?oc=5",
+   "summary": "Why some Americans don’t make charitable donations, according to a new AP-NORC poll AP News",
+   "published": "2026-12-17T11:36:00+00:00",
+   "source": "ap",
+   "outlet": "AP News",
+   "counted": true,
+   "section": "climate",
+   "id": "8efceaf0e17d",
+   "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGNEQ3dzR05hYzNqWXQtZWZlVGZSdFdhZU9RdUZoYkVUc2FtenNCQl95Y0lOaWd6bGhXNkR1TVFadFVDNVRpWUhXN1g1LVloUHpxb2FFNjNMakVhNEltcDhTLUNpYUpCcUZVaElRYkFPRFNuOU1NUmpGLW9rVDd4V3dJbDZqWWJFX0RJNXBBeXEtX2JOVE5JeDJuR3JtelZCUE9XYmpzaHFfV1NyWlpYc05oSmlxWEE?oc=5",
+   "has_text": false
   },
   {
    "title": "AI deals lift global stock markets",
@@ -5134,19 +4713,6 @@
    "has_text": true
   },
   {
-   "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
-   "link": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-   "summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written the right way, they’d be good for business. Yet, at the federal level, no such rules have taken effect. Methane, an invisible gas, remains effectively unregulated, casually and […]",
-   "published": "2026-12-17T10:00:00+00:00",
-   "source": "insideclimate",
-   "outlet": "Inside Climate News",
-   "counted": true,
-   "section": "top",
-   "id": "a81582b0983d",
-   "article_url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-   "has_text": true
-  },
-  {
    "title": "Trump administration says it can still pursue layoffs after settlement over DOGE cuts",
    "link": "https://www.semafor.com/article/12/16/2026/trump-administration-says-it-can-still-pursue-layoffs-after-settlement-over-doge-cuts",
    "summary": "Office of Personnel Management Director Scott Kupor emphasized that the settlement still allows for future cuts and keeps old layoffs in place.",
@@ -5170,97 +4736,6 @@
    "section": "top",
    "id": "c6f76f48d921",
    "article_url": "https://www.semafor.com/article/12/17/2026/lutnick-faces-a-hostile-congress",
-   "has_text": true
-  },
-  {
-   "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-   "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-   "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-   "published": "2026-12-17T07:52:54+00:00",
-   "source": "bbc",
-   "outlet": "BBC News",
-   "counted": true,
-   "section": "top",
-   "id": "55761a120cdd",
-   "article_url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-   "has_text": true
-  },
-  {
-   "title": "2026 will be UK's hottest year on record",
-   "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-   "summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
-   "published": "2026-12-17T07:12:25+00:00",
-   "source": "bbc",
-   "outlet": "BBC News",
-   "counted": true,
-   "section": "climate",
-   "id": "b48bdcfe0ee6",
-   "article_url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-   "has_text": true
-  },
-  {
-   "title": "Defense Business Brief: 1:1 with the Army’s chief weapons buyer",
-   "link": "https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/",
-   "summary": "",
-   "published": "2026-12-17T07:05:32+00:00",
-   "source": "defenseone",
-   "outlet": "Defense One",
-   "counted": true,
-   "section": "top",
-   "id": "a08477dbfb1a",
-   "article_url": "https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/",
-   "has_text": true
-  },
-  {
-   "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTltZ1llUHI3ZkdyQk4tMUpKSWRoWlZYaDNPQ1lXaGFmM21mdEFrcFBqb2NZNTlsTV9oaFpJUkNKZTJyWEpxUkNzZTJVMUgwdzJiSjU2SXF1em1mUDFwYW11aGt1cWNHWHN3VVg2YjVhVTBjZ2dOS25icThaS2RGVWpJNWNlY1NKVkhSY0p6cTdCeFd6RVBkeEJ6aDhGcGM?oc=5",
-   "summary": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override AP News",
-   "published": "2026-12-17T05:50:00+00:00",
-   "source": "ap",
-   "outlet": "AP News",
-   "counted": true,
-   "section": "climate",
-   "id": "7511eec8e351",
-   "article_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTltZ1llUHI3ZkdyQk4tMUpKSWRoWlZYaDNPQ1lXaGFmM21mdEFrcFBqb2NZNTlsTV9oaFpJUkNKZTJyWEpxUkNzZTJVMUgwdzJiSjU2SXF1em1mUDFwYW11aGt1cWNHWHN3VVg2YjVhVTBjZ2dOS25icThaS2RGVWpJNWNlY1NKVkhSY0p6cTdCeFd6RVBkeEJ6aDhGcGM?oc=5",
-   "has_text": false
-  },
-  {
-   "title": "Army’s new munitions tracker uses AI to forecast usage, solve problems",
-   "link": "https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/",
-   "summary": "The Total Army Combat and Training Munitions Information System took just four months to go from contract award to fully operational.",
-   "published": "2026-12-17T03:26:24+00:00",
-   "source": "defenseone",
-   "outlet": "Defense One",
-   "counted": true,
-   "section": "top",
-   "id": "a4e55d37c133",
-   "article_url": "https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/",
-   "has_text": true
-  },
-  {
-   "title": "The estimated cost of the Sentinel ICBM program has doubled",
-   "link": "https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/",
-   "summary": "“We made some assumptions,” the program chief said. “Many of those assumptions did not ring true.”",
-   "published": "2026-12-17T02:47:23+00:00",
-   "source": "defenseone",
-   "outlet": "Defense One",
-   "counted": true,
-   "section": "top",
-   "id": "e737e616a30b",
-   "article_url": "https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/",
-   "has_text": true
-  },
-  {
-   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-   "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-   "published": "2026-12-17T02:23:09+00:00",
-   "source": "bbc",
-   "outlet": "BBC News",
-   "counted": true,
-   "section": "top",
-   "id": "107786b0f1e0",
-   "article_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
    "has_text": true
   }
  ]
