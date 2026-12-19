@@ -7193,5 +7193,40 @@
   "publish_run": 50480917778,
   "published": "https://www.instagram.com/p/DhIYWgUm5Mz/",
   "published_at": "2026-12-19T12:57:33+0000"
+ },
+ {
+  "slug": "2026-12-19-noon",
+  "slot": "noon",
+  "date": "2026-12-19",
+  "category": "World",
+  "headline": "Trump to South Korea: a deal, or 28,500 US troops leave.",
+  "cluster_headline": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+  "outlet": "PBS NewsHour",
+  "photo": true,
+  "photo_subject": "Donald Trump",
+  "cover_band": "5-7",
+  "ages_named": {
+   "5-7": 7,
+   "8-12": 11,
+   "13-17": 13
+  },
+  "publish_target": "2026-12-19T12:04-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-19-noon-alt",
+   "category": "Government",
+   "headline": "Rubio says Somalis with no green card can be deported.",
+   "photo": true,
+   "photo_subject": "Marco Rubio",
+   "cluster_headline": "Somali refugees without permanent residence can be deported, Rubio determines",
+   "outlet": "PBS NewsHour",
+   "cover_band": "5-7",
+   "ages_named": {
+    "5-7": 6,
+    "8-12": 10,
+    "13-17": 13
+   }
+  },
+  "note": "Noon 2026-12-19. Run fired at 10:10 CT for the 12:00 slot. Target drawn once at 10:12 CT: 2026-12-19T12:04-06:00. Headlines were the 14:15Z pull, two hours old; no fetch.yml dispatch. Rank: #1 Mangione sentenced (AP, Axios, BBC, PBS, The Hill; 5 outlets, 6 items), #2 the soldier convicted over Polymarket bets (4), #3 the Epstein veto aftermath (3 outlets, 5 items), #4 Rubio determining Somali refugees without green cards can be deported (AP, PBS, The Hill; 3), #5 Trump threatening to pull troops from South Korea unless Seoul does a trade deal (AP, PBS, The Hill; 3), #6 House Ethics referring Cory Mills (3), #7 the Protect College Sports Act in the Senate (2), #8 China cancelling Dune screenings (2), #9 the legal fight over the Epstein files law (2), #10 Ukraine hitting the Kerch Bridge again (2), #11 Commerce blacklisting foreign firms (2), #12 Arkansas's chief justice challenging her suspension (2), #13 the UN approving the Lebanon peacekeeping drawdown (2), #14 Hegseth's AmericaFest speech (2), #15 Hassan targeting Burgum over data centers (2). Rule 3: the last Good news entry is 2026-12-18-noon (Glossip) and two stories have run since, so this is not the positive slot; the count stands at 3 after this slot. Rule 1: #1 ran 12-18 evening, out; #2 ran this morning, out; #3 and #9 are 12-17 evening's override moved on, out. Rule 5: #4, #5 and #6 are tied at three outlets each. Category diversity in the last seven days: Security 5, Government 5, Good news 4, Health 3, World 3, Economy 2. #4 and #6 are Government; #5 is World, so #5 takes the slot. It was this morning's alternate, which never ran and stays fair game; built fresh in the 5-7 band. Rule 2: the lead subject is Trump; this morning's primary was Van Dyke, no clash. Not a hard story, no shield. Rule 8: the alternate is the highest remaining cluster of another category passing 1, 2 and 6: #4 Rubio's Somali determination, Government, lead subject Rubio. Mills (#6) was 12-18 evening's alternate and ranks below it. Sources: the primary from PBS NewsHour's AP text (09c2688a53f9), the only article in the cluster with text: Friday in Palm Beach with Lee Jae Myung, 'essentially free military', 'if we can't, we'll have to leave', about 28,500 troops, the threat made before but never this explicit, the South Koreans should take North Korea into consideration, Lee's 3.5% of GDP, the Kim meeting next year. AP and The Hill had no text; The Hill's item is a Vietnam opinion piece. The alternate from PBS NewsHour's AP text (3afc98bed829), the only article with text: Rubio's Friday determination, DHS can begin removal proceedings for all Somali refugees who are not lawful permanent residents, more than 150,000 admitted since 1991, roughly 4,400 without green cards, no number given for how many could be affected, 'serious adverse foreign policy consequences', 'a persistent terrorist threat emanates from Somalia's territory', the benefits-fraud line. AP and The Hill had no text. The alternate's 5-7 card is shielded: a deportation order is nothing a six-year-old can act on, and a classmate's family may be in it. Photos: the last two entries were none and none, so allowed. Primary subject Trump, who made the threat; not in the last three entries' primary subjects (this morning's alternate carried him but never ran). Alternate subject Rubio, who made the determination; not a scandal about him. commons.yml dispatched twice through gh api at 16:13Z. Trump landed at 16:14Z: the 2025 official portrait, 1638x2048, Daniel Torok, public domain, not a composite. The Rubio run succeeded but its push lost the race to the Trump commit (cannot lock ref main); re-dispatched at 16:17Z, landed at 16:19Z: the official State Department portrait (cropped), 4438x5577, public domain, not a composite. Cover band 5-7 after this morning's 13-17; the primary drew 7 (and 11 and 13), the alternate 6 (and 10 and 13). Render: the primary failed three times (5-7 73px, 8-12 120px, 13-17 120px over; then 2, 48, 13; then 13-17 by 13): why lines cut from 140-160 characters to 65-80, every Try answer to one line, the 8-12 script 352 to 290, the 13-17 script 377 to 275 with the closing question cut to 'Negotiation, or threat?'. The alternate failed three times (WHY TOO LONG 5-7 by 3, 8-12 215px and 13-17 178px over; then 48 and 13; then 13 and 13): the three why_long lines cut under the 328-character summary, the 8-12 script 385 to 290, the 13-17 script 359 to 300, why lines and Try answers to one line. Then the alternate's headline 'Rubio: Somali refugees without green cards can be deported.' passed the check but ran three lines on the cover, so it became 'Rubio says Somalis with no green card can be deported.' With both passing, a developmental sentence went onto the primary's 5-7 and 13-17 why lines and the alternate's 8-12 and 13-17; all still exit 0. voice.py clean on both. All ten slides looked at: both headlines two lines, both cover questions two lines. Reel built for the primary, 13.9s, no REEL line, caption 1,859 characters. Publish: no GitHub MCP tool in the session; publish.yml dispatched through gh api, as the last five runs."
  }
 ]
