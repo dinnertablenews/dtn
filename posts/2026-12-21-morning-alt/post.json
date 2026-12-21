@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-21",
+  "category": "Science",
+  "outlet": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/science/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship",
+  "source_domain": "pbs.org/newshour",
+  "headline": "Starship stayed home. A fuel leak stopped the countdown.",
+  "summary": "SpaceX's Starship, the biggest rocket ever built, was almost half fueled in Texas Sunday when leaking ground equipment stopped the countdown by itself. Elon Musk also cited cloudy skies and ships too close to the flight path. SpaceX said it would try again Monday if the fix is quick. If it isn't flying by Tuesday, it waits until January.",
+  "cover_question": {
+    "band": "13-17",
+    "q": "Isn't a scrub just a failure?"
+  },
+  "cover_answer": "No. They stopped before anything broke.",
+  "table_question": "Is calling it off ever the brave choice?",
+  "photo_subject": "SpaceX Starship",
+  "ages": {
+    "5-7": {
+      "chip": "Good one to bring up",
+      "script": "A giant rocket in Texas was supposed to blast off Sunday, and it didn't. Some fuel was leaking from the equipment on the ground, so a computer stopped the countdown by itself, like a smoke alarm that doesn't wait for you to notice. Nobody was hurt and nothing blew up. They want to try again Monday.",
+      "why": "A smoke alarm that stops the countdown on its own. Nothing broke, which is what the alarm is for.",
+      "why_long": "A five-year-old reasons from what is in front of them, and rocket plus leak adds up to an explosion. The script gives them the smoke alarm instead: a machine noticed and stopped everything before anything went wrong. Expect \"did it blow up?\" Honest answer: no. It never left the ground, and that is what the alarm was for."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "SpaceX was filling Starship with fuel Sunday when the ground equipment started leaking. A countdown is a checklist, and a leak fails it, so the computer stopped the clock on its own. Musk said the weather was iffy too. They try again Monday; if it isn't up by Tuesday, they wait for January.",
+      "why": "A checklist with no maybe column. Leak, stop, fix, start over.",
+      "why_long": "At this age kids want to know whether rules get applied every time or only when it suits. The script hands them a checklist with no maybe column: a leak fails it, so the computer stops the clock. Expect \"couldn't they just launch anyway?\" Honest answer: a person could override it. The point of the rule is that nobody does."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Isn't a scrub just a failure? SpaceX stopped Starship's countdown Sunday over a fuel leak, iffy weather and stray ships, and Musk called the delay prudent. Last month the booster came down in pieces; this time the tower is meant to catch both halves. Scrub, or launch?",
+      "why": "A scrub called prudent, from a company that breaks rockets on purpose.",
+      "why_long": "A teenager can hold two true things: SpaceX breaks rockets on purpose to learn fast, and it stopped this one for a leak and clouds. The script asks when caution is the bolder move, an argument they can rehearse on you. Expect \"so when is it a failure?\" Honest answer: last month, when the booster broke up in the Gulf. Sunday cost a day."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Did the rocket break?",
+        "a": "No. The leak was in the equipment on the ground. The computer stopped the countdown before anything could go wrong."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why does one leak stop a launch?",
+        "a": "No maybe column on the checklist. A leak near a half-fueled rocket fails it."
+      },
+      {
+        "q": "What is Starship for?",
+        "a": "NASA needs it for its Artemis moon program. Musk wants both halves to land and fly again."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Isn't a scrub just a failure?",
+        "a": "No. It never left the pad. Last month's booster broke up; that cost them."
+      },
+      {
+        "q": "Why does NASA need a private rocket?",
+        "a": "NASA needs it for its Artemis moon program, the article says. Nothing more."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#Starship",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 6,
+    "8-12": 12,
+    "13-17": 17
+  },
+  "photo": "data/images/2026-12-21-morning-alt.jpg",
+  "photo_credit": "Photo: Steve Jurvetson, Wikimedia Commons, CC BY 2.0",
+  "caption": "No. They stopped before anything broke.\n\nSpaceX's Starship, the biggest rocket ever built, was almost half fueled in Texas Sunday when leaking ground equipment stopped the countdown by itself. Elon Musk also cited cloudy skies and ships too close to the flight path. SpaceX said it would try again Monday if the fix is quick. If it isn't flying by Tuesday, it waits until January.\n\nSource: PBS NewsHour\nPhoto: Steve Jurvetson, Wikimedia Commons, CC BY 2.0\n\nSwipe for what to say at age 6, at 12, and at 17.\n\nThe dinner table question: Is calling it off ever the brave choice? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #Starship #DinnerTableNews"
+}
