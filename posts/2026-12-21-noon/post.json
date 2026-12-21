@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-21",
+  "category": "Science",
+  "outlet": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/science/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship",
+  "source_domain": "pbs.org/newshour",
+  "headline": "Half fueled, Starship's countdown stopped itself.",
+  "summary": "SpaceX's Starship, the biggest rocket ever built, was almost half fueled in Texas on Sunday when leaking ground equipment stopped the countdown on its own. Elon Musk also named cloudy skies and ships too close to the flight path. SpaceX said it would try again Monday if the fix is quick, and wait until January if it isn't flying by Tuesday.",
+  "cover_question": {
+    "band": "5-7",
+    "q": "Why did the rocket stay on the ground?"
+  },
+  "cover_answer": "Fuel was leaking, so a computer stopped the clock.",
+  "table_question": "When has stopping taken more nerve than going on?",
+  "photo_subject": "SpaceX Starship",
+  "ages": {
+    "5-7": {
+      "chip": "Good one to bring up",
+      "script": "The biggest rocket in the world was being filled with fuel in Texas on Sunday when some fuel started leaking from the equipment on the ground. A computer noticed and stopped the countdown by itself, the way a garage door stops when something is in its way. Nothing blew up and nobody got hurt. They will fix the leak and try again.",
+      "why": "A garage door that stops on its own. Nothing happened, which is the point.",
+      "why_long": "A child this age takes the loudest feature for the whole event, and the loudest feature of a rocket story is the explosion they picture. The script hands them a garage door instead: a sensor saw something in the way and stopped the motion before anything happened. Expect \"did it blow up?\" The answer is no. It never left the ground."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "SpaceX was pumping fuel into Starship on Sunday when the ground equipment sprang a leak. The countdown computer is a circuit breaker: it trips on its own, and nobody has to decide. Musk added clouds and ships near the flight path and called the delay prudent. Next try Monday, or January.",
+      "why": "A breaker that trips itself. Nobody had to be the one to say stop.",
+      "why_long": "Kids this age are working out whether rules hold every time or only when it suits. The breaker is the point: it tripped on its own, so nobody at SpaceX had to say stop with the tank half full. Expect \"couldn't they override it?\" Honest answer: the article doesn't say. Building the stop into the machine means nobody has to."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Does a company that breaks rockets on purpose get to call a delay prudent? Musk did, after a ground leak stopped Starship's countdown with the tank half full. Last month the booster came down in the Gulf in pieces. When is waiting the bolder call?",
+      "why": "Prudent, says the company that breaks rockets to learn.",
+      "why_long": "A teenager can hold two true things: SpaceX breaks rockets on purpose to learn fast, and it stopped this one for a leak and clouds. The script puts Musk's word, prudent, in front of them and asks if he earned it. Expect pushback that a scrub is spin. Honest answer: last month's booster, in pieces in the Gulf, is what failure looks like."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Why did the rocket stay on the ground?",
+        "a": "Fuel was leaking from the equipment on the ground, so a computer stopped the countdown. Nothing blew up."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why not just launch anyway?",
+        "a": "Half a tank next to a leak is not a thing you gamble on."
+      },
+      {
+        "q": "What is Starship supposed to do this time?",
+        "a": "Fly, then come back. The tower's arms are meant to catch both halves."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Is a scrub a failure?",
+        "a": "No. It never left the pad. The failure was last month's booster."
+      },
+      {
+        "q": "Why does NASA depend on Musk's rocket?",
+        "a": "NASA's Artemis moon program needs it. Musk wants it to fly again."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#Starship",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 7,
+    "8-12": 10,
+    "13-17": 15
+  },
+  "photo": "data/images/2026-12-21-noon.jpg",
+  "photo_credit": "Photo: Steve Jurvetson, Wikimedia Commons, CC BY 2.0",
+  "caption": "Fuel was leaking, so a computer stopped the clock.\n\nSpaceX's Starship, the biggest rocket ever built, was almost half fueled in Texas on Sunday when leaking ground equipment stopped the countdown on its own. Elon Musk also named cloudy skies and ships too close to the flight path. SpaceX said it would try again Monday if the fix is quick, and wait until January if it isn't flying by Tuesday.\n\nSource: PBS NewsHour\nPhoto: Steve Jurvetson, Wikimedia Commons, CC BY 2.0\n\nSwipe for what to say at age 7, at 10, and at 15.\n\nThe dinner table question: When has stopping taken more nerve than going on? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #Starship #DinnerTableNews"
+}

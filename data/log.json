@@ -7421,5 +7421,40 @@
   "publish_run": 50788975321,
   "published": "https://www.instagram.com/p/DhNiSLHG43v/",
   "published_at": "2026-12-21T13:00:34+0000"
+ },
+ {
+  "slug": "2026-12-21-noon",
+  "slot": "noon",
+  "date": "2026-12-21",
+  "category": "Science",
+  "headline": "Half fueled, Starship's countdown stopped itself.",
+  "cluster_headline": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
+  "outlet": "PBS NewsHour",
+  "photo": true,
+  "photo_subject": "SpaceX Starship",
+  "cover_band": "5-7",
+  "ages_named": {
+   "5-7": 7,
+   "8-12": 10,
+   "13-17": 15
+  },
+  "publish_target": "2026-12-21T12:10-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-21-noon-alt",
+   "category": "Culture",
+   "headline": "Frankie Valli dies at 92. He toured into his 90s.",
+   "photo": false,
+   "photo_subject": null,
+   "cluster_headline": "Four Seasons frontman Frankie Valli dies aged 92",
+   "outlet": "BBC News",
+   "cover_band": "5-7",
+   "ages_named": {
+    "5-7": 7,
+    "8-12": 8,
+    "13-17": 16
+   }
+  },
+  "note": "Noon 2026-12-21. Run fired at 10:10 CT, an hour before the task's 11:10, for the 12:00 slot; the schedule is still pinned to UTC. Target drawn once at 10:12 CT: 2026-12-21T12:10-06:00. Headlines were the 09:00Z pull, seven hours old; no fetch.yml dispatch. Rank: #1 Hezbollah supporters' mass protest in Beirut (AP, BBC x2, PBS; 3 outlets, 4 items), #2 the Starship fuel-leak scrub, AP now saying postponed (AP x2, PBS; 2 outlets, 3 items), #3 Frankie Valli dead at 92 (AP, BBC x2; 2 outlets, 3 items), #4 the Senate passing AI chip export bills unanimously (Semafor, The Hill; 2), #5 Brazil's Amazon water crisis and hydropower (AP, PBS; 2), #6 Congress rushing AI export controls (AP, PBS; 2), #7 Israel's PM condemning the violent Tel Aviv protest (AP, PBS; 2), #8 faster blood transfusions for crash victims (AP, PBS; 2), #9 the Senate declining to vote on the pregnancy-rights nominee (2), #10 the Senate confirming 100-plus nominees (2), #11 the Senate refusing the GAO pick (2), #12 the Senate staff-dating rule (PBS, The Hill; 2), #13 upstate New York suing over renaming Lake Ontario (2), #14 spy powers extended (2), #15 the defense bill failing to advance (2). Rule 1: #1 Beirut ran last night, #12 the staff rule ran this morning; both out. Rule 2: today's morning lead subject is the Senate, so #4, #9, #10 and #11 skip; none leads by two outlets. Rule 3: last Good news was 2026-12-20-morning; three have run since (12-20 noon, 12-20 evening, 12-21 morning), so this is the fourth and not the positive slot; the evening slot is. Rule 5: #2 Starship and #3 Valli tie at two outlets and three items; Science and Culture both appear zero times in the last 7 days, so the tie-break has nothing to say and the ranking holds. Primary: Starship, Science, PBS text (the two AP items have no text). Starship was the alternate on 12-20 evening and 12-21 morning and never ran, so it stays fair game; the copy is fresh, not the alternate's. Alternate: #3 Frankie Valli, Culture, the highest remaining cluster of another category; two BBC articles have text, AP's has none; leaned on the BBC news piece. Not a hard story. Photo: primary SpaceX Starship, commons.yml dispatched by gh api at 16:13Z, landed at 16:16Z, Steve Jurvetson, CC BY 2.0, a single photograph (ignition at the pad), no photo_zoom. The last two entries had no photo; the last three primaries had no photo subject (the Starship photo sat only on alternates that never ran). Alternate has no photo: a death. Cover band 5-7 after this morning's 13-17; the primary drew 7 (and 10 and 15), the alternate 7 (and 8 and 16). Primary cover question 'Why did the rocket stay on the ground?', answer 'Fuel was leaking, so a computer stopped the clock.' Alternate cover question 'Why is everyone sad about a singer?', answer 'People loved his songs for 60 years. He was 92.' Render: the primary failed three times (summary 350, why_long 13-17 over, 5-7 37px, 8-12 142px, 13-17 120px; then 8-12 83px, 13-17 61px; then 8-12 13px): summary to 342, the 8-12 script 367 to 283, the 13-17 script 313 to 246, every Try answer to one line, the three why lines shortened. The alternate failed five times, mostly WHY TOO LONG on 8-12 and 13-17 against a 332-character summary, plus 8-12 178px and 13-17 120px on the first pass: the 8-12 script 395 to 294, Try answers to one line. Both 5-7 why_long lines opened on 'A six-year-old' while the drawn age is 7; changed to 'A child this age' on both, re-rendered, reel rebuilt. Both exit 0, all ten slides looked at, both headlines two lines, both cover questions two lines. voice.py clean on both. No card had room for the extra developmental sentence in why; it lives in why_long. Reel built for the primary, 14.2s, no REEL line, caption 1,860 characters. Publish: no GitHub MCP tool in the session; commons.yml and publish.yml dispatched through gh api, as the previous runs."
  }
 ]
