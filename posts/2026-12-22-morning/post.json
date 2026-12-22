@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-22",
+  "category": "Security",
+  "outlet": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+  "source_domain": "bbc.com",
+  "headline": "331 to 0. Congress wants every AI chip tracked.",
+  "summary": "The House passed the chip export bill 331-0 on Monday, a day after the Senate passed it with nobody against. Companies will have to track where their advanced AI chips end up, so none are smuggled into China. Nvidia's CEO had told Congress he believed computers with his chips were getting there. Trump has not said whether he will sign.",
+  "cover_question": {
+    "band": "13-17",
+    "q": "Why can't Nvidia sell to anyone?"
+  },
+  "cover_answer": "The fastest ones run AI. The US says China can't have them.",
+  "table_question": "Should a country keep its best inventions to itself?",
+  "photo_subject": "United States Capitol",
+  "ages": {
+    "5-7": {
+      "chip": "Bring it up if it fits the day",
+      "script": "The grown-ups who make our laws voted to keep track of the tiny computer chips America makes, the ones that let the smartest computers think. A chip is smaller than a cracker, and some had been sneaked off to another country. Now each one has to say where it is, like a library book with a stamp inside. The grown-ups have it.",
+      "why": "A cracker and a library stamp. The chip is the only idea they need.",
+      "why_long": "A five-year-old takes one vivid feature for the whole event, so the script gives them one: a chip smaller than a cracker that now has to say where it is. The library stamp is a thing they have held, and it does the law's work. Expect \"who sneaked it?\" Honest answer: the grown-ups aren't sure, so they want the chips to tell them."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "Nvidia makes the fastest computer chips, the ones AI runs on. The US won't let the best ones go to China, but Nvidia's boss told Congress he thought some got smuggled in anyway. So the House voted 331 to 0 to track every chip, like a package scanned at every stop. Trump still has to sign.",
+      "why": "Rule, rule broken, new rule. The barcode is the mechanism.",
+      "why_long": "This age is working out cause and effect and whether adults enforce rules, so the script hands them the chain: a rule, the rule broken, a new rule with teeth. The scanned package is the mechanism they already know. Expect \"how do you smuggle a chip?\" Honest answer: the articles don't say, only that Nvidia's boss thinks it did."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "When does a product become a weapon? Congress just decided the fastest AI chips are one: 331-0 in the House, unanimous in the Senate, to track every chip and to stop allies selling chipmaking machines to China. Europe objected. Who decides what another country may buy?",
+      "why": "Two true things: a product, and a weapon. Let them argue it.",
+      "why_long": "A teenager can hold two true things: a chip is a product, and a chip is what the AI race runs on. The script hands them the vote and Europe's objection and asks who decides what another country may buy. Expect \"isn't this just about China?\" Honest answer: the bill names Russia, Iran and North Korea too, and the EU says it hits Europe."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "What's a chip?",
+        "a": "A tiny flat piece inside computers and phones that does the thinking. The ones in this story are the fastest in the world."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why can't China just make its own?",
+        "a": "It's trying, fast. America's are still the best, so China wants them."
+      },
+      {
+        "q": "How do you track a chip?",
+        "a": "Built-in location checks. A chip designer in Congress calls it easy."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Why can't Nvidia sell to anyone?",
+        "a": "The US calls it national security. Nvidia's CEO says it sent none."
+      },
+      {
+        "q": "Will Trump sign it?",
+        "a": "He hasn't said. At 331-0, Congress could override a veto."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#Nvidia",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 7,
+    "8-12": 10,
+    "13-17": 16
+  },
+  "photo": "data/images/2026-12-22-morning.jpg",
+  "photo_credit": "Photo: Martin Falbisoner, Wikimedia Commons, CC BY-SA 3.0",
+  "caption": "The fastest ones run AI. The US says China can't have them.\n\nThe House passed the chip export bill 331-0 on Monday, a day after the Senate passed it with nobody against. Companies will have to track where their advanced AI chips end up, so none are smuggled into China. Nvidia's CEO had told Congress he believed computers with his chips were getting there. Trump has not said whether he will sign.\n\nSource: BBC News\nPhoto: Martin Falbisoner, Wikimedia Commons, CC BY-SA 3.0\n\nSwipe for what to say at age 7, at 10, and at 16.\n\nThe dinner table question: Should a country keep its best inventions to itself? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #Nvidia #DinnerTableNews"
+}
