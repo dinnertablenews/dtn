@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-22",
+  "category": "Economy",
+  "outlet": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o",
+  "source_domain": "bbc.com",
+  "headline": "9 million kids just got two SpaceX shares.",
+  "summary": "SpaceX put one share into each of more than 9 million Trump Accounts on Monday and Elon Musk matched it, so each child got two, worth about $300. The accounts are a new government savings program for children under 18. Treasury has created 70 million; parents have claimed 9 million. Deposits since July total $13 billion.",
+  "cover_question": {
+    "band": "5-7",
+    "q": "Do I own a piece of a rocket now?"
+  },
+  "cover_answer": "Maybe. Nine million kids got two slices of SpaceX Monday.",
+  "table_question": "If someone gave you $300 you couldn't touch until 18, is it yours?",
+  "photo_subject": "Elon Musk",
+  "ages": {
+    "5-7": {
+      "chip": "Good one to bring up",
+      "script": "The rocket company SpaceX gave millions of kids a tiny piece of itself, two little slices each, like two slices of a pizza cut into millions. Together they're worth about as much as a bike. The money sits in a special account with the kid's name on it until they're grown up. The grown-ups have it.",
+      "why": "Two slices of a very big pizza. The bike says how much.",
+      "why_long": "A five-year-old reasons from what is in front of them, so the script turns a share into a slice and $300 into a bike. The account with their name on it is the anchor, and the wait until grown up is the only rule. Expect \"can I have it now?\" Honest answer: no, it waits until you're 18, and that is the whole point of it."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "Congress created Trump Accounts this year: a savings account for every kid under 18, which parents have to claim. On Monday SpaceX dropped one share into each of 9 million claimed accounts and Elon Musk added another, about $300 a kid. The money is locked until 18, like a piggy bank with a timer.",
+      "why": "Account, claim, share, lock. The piggy bank with a timer is the mechanism.",
+      "why_long": "This age is working out rules and whether they apply evenly, so the script hands them the chain: Congress makes the account, parents claim it, a company adds a share, the lock holds until 18. The piggy bank with a timer is the mechanism. Expect \"did I get one?\" Honest answer: only if your account is claimed. Most aren't."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Should a billionaire pick which stock 9 million kids own? SpaceX and Elon Musk put two shares in every claimed Trump Account on Monday, about $300 each. Adam Michel of the Cato Institute says Congress meant the accounts for index funds, not donated stock. Gift, or workaround?",
+      "why": "Michel's objection does the work. Let them argue with him.",
+      "why_long": "A teenager can hold two true things: 9 million kids got $300 they didn't have, and a tax economist says Treasury bent the law's intent to allow it. The script gives them Michel's objection and asks which weighs more. Expect \"why hasn't everyone claimed one?\" Honest answer: Trump's name, no say in the stock, no idea how."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Do I own a piece of a rocket now?",
+        "a": "A tiny piece of the rocket company, if your family claimed your account. Two shares, worth about $300 together."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why can't I spend it now?",
+        "a": "The account opens the year you turn 18. Early withdrawals cost."
+      },
+      {
+        "q": "Why would Elon Musk give kids money?",
+        "a": "He hasn't said. Bessent: so every American can be a shareholder."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Why haven't most parents claimed one?",
+        "a": "Trump's name, no say in the stock, not knowing how to sign up."
+      },
+      {
+        "q": "Is $300 of SpaceX a good investment?",
+        "a": "Nobody knows. The price has swung since June, and it's locked 5 years."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#TrumpAccounts",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 6,
+    "8-12": 10,
+    "13-17": 13
+  },
+  "photo": "data/images/2026-12-22-noon-alt.jpg",
+  "photo_credit": "Photo: Gage Skidmore, Wikimedia Commons, CC BY-SA 4.0",
+  "caption": "Maybe. Nine million kids got two slices of SpaceX Monday.\n\nSpaceX put one share into each of more than 9 million Trump Accounts on Monday and Elon Musk matched it, so each child got two, worth about $300. The accounts are a new government savings program for children under 18. Treasury has created 70 million; parents have claimed 9 million. Deposits since July total $13 billion.\n\nSource: BBC News\nPhoto: Gage Skidmore, Wikimedia Commons, CC BY-SA 4.0\n\nSwipe for what to say at age 6, at 10, and at 13.\n\nThe dinner table question: If someone gave you $300 you couldn't touch until 18, is it yours? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #TrumpAccounts #DinnerTableNews"
+}
