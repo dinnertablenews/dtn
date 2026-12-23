@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-23",
+  "category": "Climate",
+  "outlet": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o",
+  "source_domain": "bbc.com",
+  "headline": "49,000 flights today. A blizzard is in the way.",
+  "summary": "A storm that buried Seattle's airport in 5 inches of snow on Sunday, almost a year's worth, is crossing the country. Kansas and Oklahoma could get a foot, with near-zero visibility, and the rain reaches the East Coast on Christmas Eve. Today is the busiest flying day in 20 years, with 49,000 flights, and more than 1,000 are already delayed or cancelled.",
+  "cover_question": {
+    "band": "5-7",
+    "q": "Why is everyone's plane late?"
+  },
+  "cover_answer": "A storm is crossing the whole country on the busiest day.",
+  "table_question": "If the weather turns, do you cancel the trip or push on?",
+  "ages": {
+    "5-7": {
+      "chip": "Bring it up if it fits the day",
+      "script": "A giant snowstorm is crossing the whole country this week. In Seattle, a year's worth of snow fell in one day, deep enough to cover your boots, and planes couldn't fly until the sky cleared. Today more planes are flying than on any day in 20 years, so lots of them are waiting their turn. The pilots decide when it's safe, and they're good at it.",
+      "why": "A day of snow, boots deep. Pilots wait.",
+      "why_long": "A six-year-old reasons from what is in front of them, so the script hands them one picture: snow over the boots, all of it in one day. Cantor found that at this age the frightening thing is the vivid image, so the script ends on the pilot who decides, a grown-up with the job. Expect \"will we still get there?\" Honest answer: probably, later than planned."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "The storm is sliding east: a foot of snow on Kansas and Oklahoma today, rain on the East Coast by Christmas Eve. Snow plus wind means near-zero visibility, so controllers let fewer planes take off, like a four-lane highway squeezed to one. On the busiest flying day in 20 years, that backs up fast.",
+      "why": "Wind, snow, no visibility, fewer takeoffs.",
+      "why_long": "This age can follow a chain of causes, and this one has four links: snow and wind, visibility near zero, fewer planes cleared, a record day backing up. The lane closure is a jam they have sat in. Expect \"why not cancel everything?\" Honest answer: there are breaks in the weather, and pilots fly over the storm once they are up."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Should an airline cancel flights a day ahead on a forecast, or let people try? American, Southwest, Delta and JetBlue are letting passengers rebook free. Meanwhile 200,000 homes have no power, 150,000 in Washington state. Which gets the airtime this week, the flights or the cold houses?",
+      "why": "Cancel early or not, and whose storm gets covered.",
+      "why_long": "A teenager can hold two true things at once: a flight home matters, and a house with no heat in Washington matters more. The script asks which one the coverage follows. Cancel on a forecast or let people try has costs either way; Kuhn's point is that arguing it well is a skill. Expect \"is this climate change?\" Honest answer: the articles don't say."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Why is everyone's plane late?",
+        "a": "A storm is crossing the country on the busiest flying day."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "How much is a foot of snow?",
+        "a": "Up to your knee. Kansas could get that in a day."
+      },
+      {
+        "q": "Why does snow stop planes?",
+        "a": "Wind and snow cut visibility to near zero. Fewer planes go."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Can't planes just fly over the storm?",
+        "a": "Up high, yes. Taking off in a blizzard is the problem."
+      },
+      {
+        "q": "Is this because of climate change?",
+        "a": "The articles don't say. One storm can't tell you."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#ChristmasStorm",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 7,
+    "8-12": 11,
+    "13-17": 16
+  },
+  "caption": "A storm is crossing the whole country on the busiest day.\n\nA storm that buried Seattle's airport in 5 inches of snow on Sunday, almost a year's worth, is crossing the country. Kansas and Oklahoma could get a foot, with near-zero visibility, and the rain reaches the East Coast on Christmas Eve. Today is the busiest flying day in 20 years, with 49,000 flights, and more than 1,000 are already delayed or cancelled.\n\nSource: BBC News\n\nSwipe for what to say at age 7, at 11, and at 16.\n\nThe dinner table question: If the weather turns, do you cancel the trip or push on? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #ChristmasStorm #DinnerTableNews"
+}
