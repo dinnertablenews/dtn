@@ -7723,5 +7723,40 @@
   "publish_run": 51472258769,
   "published": "https://www.instagram.com/p/DhUGDaloCG5/",
   "published_at": "2026-12-24T02:08:32+0000"
+ },
+ {
+  "slug": "2026-12-24-morning",
+  "slot": "morning",
+  "date": "2026-12-24",
+  "category": "Economy",
+  "headline": "US and China extend their trade truce. Six more months.",
+  "cluster_headline": "US-China trade truce extended by six months",
+  "outlet": "BBC News",
+  "photo": true,
+  "photo_subject": "Scott Bessent",
+  "cover_band": "13-17",
+  "ages_named": {
+   "5-7": 6,
+   "8-12": 9,
+   "13-17": 15
+  },
+  "publish_target": "2026-12-24T07:10-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-24-morning-alt",
+   "category": "Security",
+   "headline": "SpaceX admits it slowed Ukraine's Starlink in October.",
+   "photo": false,
+   "photo_subject": null,
+   "cluster_headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "outlet": "BBC News",
+   "cover_band": "13-17",
+   "ages_named": {
+    "5-7": 7,
+    "8-12": 9,
+    "13-17": 17
+   }
+  },
+  "note": "Rank: #1 the US-China trade truce extended six months (AP, BBC, PBS, Semafor, The Hill; 5 outlets), #2 Trump after the Eisenkot meeting, Iran strikes 'not urgent' (AP, Axios, BBC, Semafor; 4), #3 SpaceX admitting it restricted Starlink in Ukraine (Axios, BBC, The Hill; 3), #4 Trump warning the chip bill could start a trade war (Axios, Semafor, The Hill; 3), #5 a Russian barrage killing 17 before the Christmas ceasefire (3), #6 MLB telling Congress it lost money seven seasons (3), #7 UAE investors leaving the Trump-linked crypto firm (3), #8 a judge halting the Somali deportations (3), #9 the Red Cross headquarters sale (2), #10 holiday-travel storms (2), #11 and #13 Clint Eastwood (2 each), #12 the ICE officer fired after the Maine shooting (2), #14 Pakistan's airstrikes in Afghanistan (2), #15 AI and personal finance (2). Pick: morning takes #1, which did not run yesterday evening (Eastwood did). Rule 1: #2 is the Eisenkot visit that ran 2026-12-22-evening with the headline moved on, #9 ran 2026-12-23-morning, #11/#13 ran 2026-12-23-evening; #4 is the chip bill Congress passed, which ran 2026-12-22-morning, now at the veto stage. Rule 2: first slot of the day, nothing to skip. Good news count: 1 since 2026-12-23-noon (Roger the chimp), so not the positive slot. Alternate: #3, SpaceX admitting it slowed Starlink in Ukraine, Security, the highest remaining cluster of another category that passes rule 1 (#2 does not). It is the harder story of the two; nothing lighter ranks above it once the repeats are out. Sources: BBC for the primary (PBS's AP wire for the 145% figure, the Busan date and the first extension; Semafor for the administration official's 'kind of have us' quote in the 13-17 why_long). AP and The Hill had no text. Alternate: BBC, with Axios for the 80 mph figure and Todd Harrison's quote; The Hill had no text. Photo on the primary: Scott Bessent, who announced the extension with Greer; official Treasury portrait, public domain, not a composite, no photo_zoom. Clear of the last three entries (Red Cross HQ, none, none); the last two entries had no photo. No photo on the alternate: the story is SpaceX admitting the throttling under a Senate inquiry, which the scandal rule excludes. Shield on the alternate's 5-7 card (a war). Cover band 13-17 after evening's 8-12. Cover question 'Who actually won this truce?', answer 'Nobody yet. Both sides bought time, and both wanted it.' (Jeff Moon to the BBC). Alternate cover question 'Can one company slow a war?', answer 'It slowed the internet, with one setting. No warning.' Render: first pass failed TOO LOW on 8-12 (142px) and 13-17 (107px) on both posts, plus WHY TOO LONG on every card. Scripts cut to 273-297 over four passes, Try answers to one line, why_long to under the summary. The alternate's cover question ran three lines under a two-line headline and was cut from 'Can one company switch off a war's internet?' to two lines. Both exit 0, all ten slides looked at, both headlines two lines, both cover questions two lines. voice.py: nothing flagged. site.py built clean. No card had room for the extra developmental sentence in why; it lives in why_long. Reel built for the primary after the last text change, 13.6s, no REEL line. Publish: no GitHub MCP tool in the session; commons.yml and publish.yml dispatched through gh api, as the previous runs. Commons came back in under two minutes."
  }
 ]
