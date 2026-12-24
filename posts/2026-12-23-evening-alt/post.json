@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-23",
+  "category": "Science",
+  "outlet": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo",
+  "source_domain": "bbc.com",
+  "headline": "Both halves of Starship came home. A first for any rocket.",
+  "summary": "Starship Flight 16 lifted off Monday. SpaceX caught the booster minutes later, and on Tuesday afternoon it caught the upper stage too. It is the first time both stages of an orbital rocket have come back. SpaceX had caught each before, never both from one flight. Semafor puts launch costs at $3,600 a kilogram last year, from over $25,000.",
+  "cover_question": {
+    "band": "8-12",
+    "q": "Why does catching it matter?"
+  },
+  "cover_answer": "You fly it again. That is what cuts the cost of space.",
+  "table_question": "Should one company get to set the price for everyone?",
+  "photo_subject": "SpaceX Starship",
+  "ages": {
+    "5-7": {
+      "chip": "Good one to bring up",
+      "script": "A giant rocket called Starship went up on Monday. It has two pieces, a bottom and a top, and this time the company caught both of them when they came back down, like catching a ball you threw straight up. Nobody had ever caught both pieces of a rocket like this before. Now they can check them over and fly them again.",
+      "why": "Two pieces, both caught, a ball thrown straight up. A win with nothing scary in it.",
+      "why_long": "A six-year-old reasons from what is in front of them, so the script gives them two pieces and a catch, and the ball thrown straight up is the physical picture they need. The word \"first\" means little to this age; the catch itself is the event. Expect \"where did it go?\" Honest answer: up to space and back, both pieces, set to fly again."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "Starship has two stages: a booster and the ship on top. SpaceX caught the booster Monday and the ship Tuesday. No one had brought both stages of a rocket back before. The chain: catch it, fly it again, skip building a new one, and the price of orbit falls. A bus beats a car you scrap after one trip.",
+      "why": "Two catches, one chain to a lower price.",
+      "why_long": "This age is working out cause and effect, so the script hands them the chain: a catch, a reuse, a rocket nobody has to rebuild, a price that falls. The bus against the one-trip car is one they already know. Expect \"why did the top take a day to come back?\" Honest answer: the articles don't say. Booster Monday, ship Tuesday, both caught."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Who else can bring back both halves of a rocket? Semafor's numbers: more than $25,000 a kilogram to orbit decades ago, $3,600 last year, one forecast of $300 by 2040. A Cambridge professor told Semafor space \"is becoming a marketplace.\" Who sets the rules in a market one company built?",
+      "why": "Cheaper orbit, one company's keys. Two true things.",
+      "why_long": "A teenager can hold two true things at once: cheaper launches open space to everyone, and one company did the opening. The script puts Semafor's three prices in a row and asks who writes the rules after that, an argument with no settled answer. Expect \"does Musk own space now?\" Honest answer: no. He owns the cheapest way there, for now."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Where did it go?",
+        "a": "Up to space and back. Both pieces came home."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why does catching it matter?",
+        "a": "You fly it again. That is what cuts the cost of space."
+      },
+      {
+        "q": "Why did the top part take a whole day?",
+        "a": "The articles don't say. Booster Monday, ship Tuesday."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Does SpaceX own space now?",
+        "a": "No. Semafor calls it the dominant force on launch prices."
+      },
+      {
+        "q": "Asteroid mining, really?",
+        "a": "One forecast says $300 a kilo by 2040. One forecast."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#Starship",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 6,
+    "8-12": 11,
+    "13-17": 13
+  },
+  "photo": "data/images/2026-12-23-evening-alt.jpg",
+  "photo_credit": "Photo: Steve Jurvetson, Wikimedia Commons, CC BY 2.0",
+  "caption": "You fly it again. That is what cuts the cost of space.\n\nStarship Flight 16 lifted off Monday. SpaceX caught the booster minutes later, and on Tuesday afternoon it caught the upper stage too. It is the first time both stages of an orbital rocket have come back. SpaceX had caught each before, never both from one flight. Semafor puts launch costs at $3,600 a kilogram last year, from over $25,000.\n\nSource: BBC News\nPhoto: Steve Jurvetson, Wikimedia Commons, CC BY 2.0\n\nSwipe for what to say at age 6, at 11, and at 13.\n\nThe dinner table question: Should one company get to set the price for everyone? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #Starship #DinnerTableNews"
+}
