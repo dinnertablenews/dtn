@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-24",
+  "category": "Security",
+  "outlet": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+  "source_domain": "bbc.com",
+  "headline": "SpaceX admits it slowed Ukraine's Starlink in October.",
+  "summary": "SpaceX said Wednesday it put an 80 mph speed limit on Starlink in Ukraine in October, saying Ukraine used the satellite internet for drones its US Air Force contract did not allow. Ukraine says it got no warning and asked SpaceX and the Air Force for answers many times. The limit is lifted now, except in Russian-held parts of Ukraine.",
+  "cover_question": {
+    "band": "5-7",
+    "q": "Who slowed the internet?"
+  },
+  "cover_answer": "SpaceX did, in October. Ukraine got no warning.",
+  "table_question": "Should a referee call a rule nobody called all game?",
+  "ages": {
+    "5-7": {
+      "shield": true,
+      "script": "Ukraine is a country fighting a war because Russia attacked it. Its soldiers get internet from satellites, machines in space higher than any airplane, run by a company called SpaceX. The company made that internet slower for a while, and now it has said why. The grown-ups in charge are asking it questions. You are safe here.",
+      "why": "If they hear it: satellites, slow internet, grown-ups asking. No drones.",
+      "why_long": "A six-year-old takes one vivid feature for the whole event and reads your face before your words, so the anchor is internet that got slow, a thing they have seen. Cantor found fear at this age comes from what a child can picture, so the drones stay out. Expect \"is the war coming here?\" Honest answer: no. It is far away."
+    },
+    "8-12": {
+      "chip": "Bring it up if it fits the day",
+      "script": "Ukraine's army guides drones with Starlink, SpaceX's satellite internet. In October SpaceX said that broke its US Air Force contract and put an 80 mph speed limit on Starlink across Ukraine. No warning. A referee calling a rule in the fourth quarter nobody called all game.",
+      "why": "A rule enforced late, no whistle. Fairness is their subject.",
+      "why_long": "This age is testing whether adults apply rules consistently, and this story is that test: a clause in a contract, enforced suddenly, no notice. The referee calling a rule in the fourth quarter is the mechanism. Expect \"was Ukraine cheating?\" Honest answer: SpaceX says the contract never allowed drones. Ukraine says nobody said so."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "If one company owns the internet an army fights on, who sets the rules? SpaceX says Ukraine flew drones on Starlink against its Air Force contract, so it slowed the network, no warning. Analyst Todd Harrison says it looks like Musk altering US foreign policy. Who decides: a contract, or Congress?",
+      "why": "A contract and a war. Two true things, and who decides.",
+      "why_long": "A teenager can hold two true things at once: SpaceX had a contract term and enforced it, and a war's internet should not hang on one company's reading of it. Kuhn's research says argument improves with practice: give SpaceX's side straight. Expect \"is Musk on Russia's side?\" Honest answer: he was pictured with Lavrov last week."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Who slowed the internet?",
+        "a": "SpaceX, the company that runs the satellites it comes from. It says Ukraine broke a rule."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why does Ukraine use SpaceX's internet?",
+        "a": "It comes from satellites. The BBC calls it vital for Ukraine's drones."
+      },
+      {
+        "q": "Did SpaceX warn them?",
+        "a": "Ukraine says no. It asked SpaceX and the Air Force, and heard nothing."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Can one company slow a war?",
+        "a": "It slowed the internet, with one setting. No warning."
+      },
+      {
+        "q": "Is the limit still on?",
+        "a": "Lifted where Ukraine holds ground. Still on in Russian-held parts."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#Starlink",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 6,
+    "8-12": 10,
+    "13-17": 14
+  },
+  "caption": "SpaceX did, in October. Ukraine got no warning.\n\nSpaceX said Wednesday it put an 80 mph speed limit on Starlink in Ukraine in October, saying Ukraine used the satellite internet for drones its US Air Force contract did not allow. Ukraine says it got no warning and asked SpaceX and the Air Force for answers many times. The limit is lifted now, except in Russian-held parts of Ukraine.\n\nSource: BBC News\n\nSwipe for what to say at age 6, at 10, and at 14.\n\nThe dinner table question: Should a referee call a rule nobody called all game? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #Starlink #DinnerTableNews"
+}

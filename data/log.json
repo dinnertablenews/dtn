@@ -7761,5 +7761,31 @@
   "publish_run": 51574464043,
   "published": "https://www.instagram.com/p/DhVR0LfIDVT/",
   "published_at": "2026-12-24T13:10:35+0000"
+ },
+ {
+  "slug": "2026-12-24-noon",
+  "slot": "noon",
+  "date": "2026-12-24",
+  "category": "Sports",
+  "headline": "MLB says it lost money 7 years straight. It sent no numbers.",
+  "cluster_headline": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push",
+  "outlet": "PBS NewsHour",
+  "photo": true,
+  "photo_subject": "Rob Manfred",
+  "cover_band": "5-7",
+  "ages_named": {
+   "5-7": 7,
+   "8-12": 9,
+   "13-17": 13
+  },
+  "publish_target": "2026-12-24T12:08-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-24-noon-alt",
+   "category": "Security",
+   "headline": "SpaceX admits it slowed Ukraine's Starlink in October.",
+   "photo": false
+  },
+  "note": "Noon 2026-12-24. Run fired at 10:10 CT, an hour before the task's 11:10, for the 12:00 slot; the schedule is still pinned to UTC. Target drawn once at 10:12 CT: 2026-12-24T12:08-06:00. Headlines were the 11:29Z pull, nearly five hours old; no fetch.yml dispatch. Rank: #1 the US-China trade truce extended six months (AP, BBC, PBS, The Hill; 4 outlets, 7 items), #2 Trump after the Eisenkot meeting, Iran strikes 'not urgent' (AP, Axios, BBC, Semafor; 4), #3 SpaceX admitting it restricted Starlink in Ukraine (AP, BBC, The Hill; 3 outlets, 4 items), #4 Trump warning the chip bill could start a trade war, veto hinted (Axios, Semafor, The Hill; 3), #5 MLB telling Congress it has lost money seven seasons (AP, PBS, The Hill; 3), #6 UAE investors leaving the Trump-linked crypto firm (AP, PBS, Semafor; 3), #7 a judge halting the Somali deportations (AP, PBS, The Hill; 3), #8 Clint Eastwood (2 outlets, 4 items), #9 the trade truce again (2), #10 the ICE officer fired after the Maine shooting (2), #11 the Red Cross headquarters sale (2), #12 a Singapore bus driver shot by police (2), #13 Sheikh Hasina's return to Bangladesh (2), #14 Eastwood appreciations (2), #15 a Russian barrage killing 17 before the Christmas ceasefire (2). Rule 3: the last Good news entry is 2026-12-23-noon (Roger the chimp) and two stories have run since (yesterday evening, this morning), count 2; not the positive slot. Rule 1: #1 and #9 ran this morning; #2 is the Eisenkot visit that ran 2026-12-22-evening with the headline moved on; #4 is the chip bill that ran 2026-12-22-morning, now at the veto stage; #8, #11 and #14 ran yesterday. #3 was this morning's alternate and never ran, so it stays fair game. Rule 2: this morning's lead subject was Bessent and the US-China truce; none of the remaining clusters repeats it. Rule 5: #3, #5, #6 and #7 are tied at three outlets, within one outlet of each other, so the diversity tie-break applies. In the last seven days Government has run five times, Security four, Sports once (12-20 noon) and Economy once, so #5 MLB takes the slot as Sports over #3 Security; the two-outlet clusters were not pulled into the tie-break, as before. Not a hard story, no shield. Rule 8: the alternate is #3, SpaceX admitting it slowed Starlink in Ukraine, Security, the highest remaining cluster of another category that passes 1, 2 and 6. It is the harder story of the two; nothing lighter ranks above it once the repeats are out. The copy is this morning's alternate rewritten for the 5-7 cover band from the same two articles, with the one 'today' corrected to 'now'. Sources: the primary from PBS NewsHour's AP wire (70761693442d), the only article in the cluster with text: the 25-page letter, the 12 House Democrats, Manfred, the seven seasons, 57.6% to 47.4%, the union's 'distortions' statement and its 55%, the Dec. 10 letter from Min and Pocan, the league not sharing figures for the losses, the Dodgers at nine times the Marlins' local revenue, the Dec. 2 lockout, the 1994-95 strike and the cancelled World Series, Milwaukee as the only small-market champion in a decade, Feb. 9 and March 24. The Hill and AP had RSS lines only. The clubhouse key and the allowance are ours. Alternate: BBC (23e42147f32d) with Axios (17f8b37a1b2d) for the 80 mph figure and Todd Harrison's quote; AP and The Hill had no text. Photos: the last two entries were none (12-23 evening) and Bessent (12-24 morning), so photos are allowed; the last three subjects are none, none and Bessent. Primary: Rob Manfred, a public figure on a letter to Congress, not a death, arrest or scandal; commons.yml dispatched through gh api at 16:14Z and returned Arturo Pardavila III's photograph from 2014, CC BY-SA 2.0, a single photograph, no photo_zoom. No photo on the alternate: SpaceX admitting the throttling under a Senate inquiry, which the scandal rule excludes, as this morning. Shield on the alternate's 5-7 card (a war). Cover band 5-7 after this morning's 13-17; the primary drew 7 (and 9 and 13), the alternate 6 (and 10 and 14). Primary cover question 'Is baseball cancelled?', answer 'Not yet. Owners and players are fighting over money first.' Alternate cover question 'Who slowed the internet?', answer 'SpaceX did, in October. Ukraine got no warning.' Render: first pass failed TOO LOW on the primary's 8-12 (120px past the slide) and 13-17 (24px) and WHY TOO LONG on every primary card and the alternate's 13-17; the 8-12 script cut from 311 to 283, Try answers to one line each, why_long to under the summary over four passes. The alternate's first cover question ('Can a company turn off the internet?') ran three lines under a two-line headline and was replaced. Both exit 0, all ten slides looked at, both headlines two lines, both cover questions two lines. voice.py: nothing flagged. site.py built clean. No card had room for the extra developmental sentence in why; it lives in why_long. Reel built for the primary after the last text change, 13.1s, no REEL line. Publish: no GitHub MCP tool in the session; commons.yml and publish.yml dispatched through gh api, as the previous runs."
  }
 ]
