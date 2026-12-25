@@ -7827,5 +7827,40 @@
   "publish_run": 51693042907,
   "published": "https://www.instagram.com/p/DhWpIHHDmTn/",
   "published_at": "2026-12-25T01:53:31+0000"
+ },
+ {
+  "slug": "2026-12-25-morning",
+  "slot": "morning",
+  "date": "2026-12-25",
+  "category": "Good news",
+  "headline": "Bethlehem's square was full again. Bagpipes and all.",
+  "cluster_headline": "Thousands gather for Christmas in Bethlehem with cautious hope",
+  "outlet": "PBS NewsHour",
+  "photo": true,
+  "photo_subject": "Church of the Nativity",
+  "cover_band": "5-7",
+  "ages_named": {
+   "5-7": 7,
+   "8-12": 11,
+   "13-17": 15
+  },
+  "publish_target": "2026-12-25T07:07-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-25-morning-alt",
+   "category": "World",
+   "headline": "Day two of Ukraine's truce. It mostly held.",
+   "photo": false,
+   "photo_subject": null,
+   "cluster_headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "outlet": "BBC News",
+   "cover_band": "5-7",
+   "ages_named": {
+    "5-7": 7,
+    "8-12": 10,
+    "13-17": 13
+   }
+  },
+  "note": "Morning 2026-12-25. Run fired at 05:10 CT, an hour before the task's 06:10, for the 07:00 slot; the schedule is still pinned to UTC. Target drawn once at 05:11 CT: 2026-12-25T07:07-06:00. Headlines were the 06:09Z pull; no fetch.yml dispatch. Rank: #1 Trump saying he will sign the chip export bill, announced with the trade truce extension (AP, PBS, Semafor, The Hill; 4 outlets, 5 items), #2 the Christmas ceasefire in Ukraine, largely holding into its second day (BBC, PBS, Semafor; 3 outlets, 5 items), #3 the suicide bombing at a funeral in Pakistan, 27 dead (AP, BBC, PBS; 3), #4 the Dutch court banning Meta's glasses (AP, BBC, PBS; 3), #5 thousands in Bethlehem's Manger Square for Christmas Eve (AP, PBS; 2), #6 Kinshasa floods, 115 dead (2), #7 Trump taking NORAD Santa calls (2), #8 a judge ordering ICE to restore detainee locations (2), #9 the military supporting immigration enforcement (2), #10 the Sea-Tac ICE arrest ruling (2), #11 talk of US action against Cuba (2), #12 NFL fines for holiday weight (2), #13 the Miami Trump library suit tossed (2), #14 the UN caretaker secretary-general (2), #15 Senate Democrats on the Red Cross deal (The Hill only). Rule 3: the last Good news entry is 2026-12-23-noon (Roger the chimp) and four stories have run since (12-23 evening, 12-24 morning, noon, evening), count 4, so this is the positive slot. The most uplifting cluster in the top 15 is #5, Bethlehem filling Manger Square after cancelling Christmas for the first two years of the Gaza war: a recovery. #2 is the other candidate, and a truce that both sides say the other broke, with 16 dead in the hours before it, is not clean enough to carry the Good news label. Rule 1 on the rest: #1 is the chip bill that ran 2026-12-22-morning, at the signing stage, as the last two runs ruled; #4 ran yesterday evening. #2 was yesterday evening's alternate and never ran, so it stays fair game. Rule 2: nothing in today's log yet, no clash. Lead subject Bethlehem. Not a hard story, no shield. Rule 8: the positive slot takes the highest remaining cluster of any other category as the alternate: #1 is out on rule 1, so #2, the Ukraine ceasefire holding into its second day, World, lead subject Ukraine and Russia. The headline has moved on from yesterday's alternate (the truce beginning) to the truce holding, and an alternate never counts as run either way. It is a hard story against a soft primary, which rule 8 accepts when the slot is the positive one. Sources: the primary from the PBS NewsHour text (b198c96f01da), the AP report that PBS carries and the only article in the cluster with text: the Thursday crowds in Manger Square, scout bands on drums and bagpipes, the two cancelled Christmases, 140,000 expected Christian tourists against 40,000 last December, about 80% of residents depending on tourism, settler attacks on Christian sites, Christians under 2% of the West Bank. The alternate leans on BBC's truce round-up (523aaf603795: the 21:00 GMT Wednesday start, Zelensky's 'dead and injured' from smaller attacks, Putin's 'minor violations', at least 16 killed before it, the three US-brokered truces, the Kremlin not discussing an extension, the Kyiv residents) and BBC's Sumy piece (217666793807: Major Farat, 'it's silent', the pause used to evacuate the wounded and rotate soldiers, his expectation that fighting continues). PBS's AP piece supplied the Kyiv families at the St Sophia tree and the US monitoring from European Command; PBS's interview supplied the retired admiral expecting a big strike after. Photo on the primary: Church of the Nativity, a landmark, the positive story; the last two entries were one photo and none, and the last three subjects were Bessent, Manfred and none. commons.yml dispatched through gh api at 11:13Z and landed at 11:15Z with Neil Ward's 2012 photograph of the square and bell tower, CC BY 2.0. A single wide photograph, not a composite, no photo_zoom needed; looked at, the tower and wall fill the disc. No photo on the alternate: a war with no single subject. Cover band 5-7 after yesterday evening's 8-12. Cover question first 'Why did Bethlehem skip Christmas?', which rendered three lines under a two-line headline and passed the check; cut to 'Why did they skip Christmas?' for two lines. Answer 'A war next door. This year the square was full again.' Alternate cover question 'Can a war stop for Christmas?', answer 'For two days, this one mostly did.' Render: first pass failed WHY TOO LONG on five of six cards and TOO LOW on 8-12 and 13-17 of both posts (178 and 142px on the primary, 296 and 178 on the alternate), plus the alternate summary at 359. Primary 8-12 script cut from 437 to 290 and 13-17 from 359 to 262, alternate 8-12 from 490 to 303 and 13-17 from 374 to 237, Try answers to one line, over five passes. Both exit 0, all ten slides looked at, both headlines two lines, both cover questions two lines. voice.py: nothing flagged. No card had room for the extra developmental sentence in why; it lives in why_long. Reel built for the primary, 13.9s, no REEL line, caption 1,866 characters. Publish: no GitHub MCP tool in the session; commons.yml and publish.yml dispatched through gh api, as the previous runs."
  }
 ]
