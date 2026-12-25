@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-25",
+  "category": "Culture",
+  "outlet": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
+  "source_domain": "bbc.com",
+  "headline": "Kids called about Santa. Trump picked up.",
+  "summary": "Trump and the first lady took kids' calls to NORAD's Santa Tracker line at Mar-a-Lago on Thursday, asking when Santa would reach their town. NORAD has followed the sleigh every December 24 for 71 years, since a child dialed a military hotline after a store ad misprinted the number. It says it uses satellites, jets and 49 radar stations.",
+  "cover_question": {
+    "band": "8-12",
+    "q": "How do they know where Santa is?"
+  },
+  "cover_answer": "Radar, satellites and jets, NORAD says. For 71 years now.",
+  "table_question": "If you dialed a wrong number, would you play along or hang up?",
+  "photo_subject": "Donald Trump",
+  "ages": {
+    "5-7": {
+      "chip": "Good one to bring up",
+      "script": "Last night kids phoned a special number to ask where Santa was, and the President and the First Lady picked up some of the calls. The people who run the number, NORAD, say they follow the sleigh with satellites and 49 radar stations across the top of Alaska and Canada, like a row of lookouts along a fence. They have done it for 71 years.",
+      "why": "A phone, a row of lookouts, and one big number. Nobody has to argue about Santa.",
+      "why_long": "A six-year-old reasons from what is in front of them, so the script gives them a phone call and a row of lookouts, and leaves every claim with NORAD, where the article leaves it. Your face does the rest; Vygotsky says the words a child trusts are the adult's. Expect 'can I call?' Honest answer: the number works on Christmas Eve."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "Seventy-one years ago a store ad printed the wrong number for Santa, and a child's call rang at a military hotline. NORAD has reported Santa's position every December 24 since, with satellites, jets and 49 radar stations, like an air traffic screen. Yesterday the President answered some calls.",
+      "why": "One accident starts the chain, and this age loves a chain.",
+      "why_long": "This age is working out cause and effect, and this chain starts with an accident: a misprint, a child's call, a military line, and 71 years of tracking since. The radar screen is a mechanism they can picture. Expect 'is it real radar?' Honest answer: the radar is real, and NORAD says what it sees. What you say after that is your call."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Why does a military command spend Christmas Eve telling kids where Santa is? NORAD has done it for 71 years, since a misprinted ad sent a child's call to a military hotline. This year the President and First Lady answered some calls from Mar-a-Lago. Public service, or public relations?",
+      "why": "Two true readings of one phone call: a kindness and a press moment. Let them weigh both.",
+      "why_long": "A teenager can hold two true things at once: a 71-year-old tradition that answers children's calls, and a president taking those calls from Mar-a-Lago. Kuhn says argument is practised, so ask for the case for each reading. Expect 'isn't it all just PR?' Honest answer: some of it is, and the radar stations are real either way."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Can I call Santa too?",
+        "a": "The number works on Christmas Eve. This year the President answered some calls."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "How do they know where Santa is?",
+        "a": "Radar, satellites and jets, NORAD says. For 71 years now."
+      },
+      {
+        "q": "Why does the military do this?",
+        "a": "A misprinted ad sent a kid's call to a military line. It stuck."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Why does NORAD keep doing it?",
+        "a": "It started by accident 71 years ago and never stopped."
+      },
+      {
+        "q": "Why is the President taking the calls?",
+        "a": "At Mar-a-Lago, with the First Lady. Ask what that does for him."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#NORADSanta",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 6,
+    "8-12": 12,
+    "13-17": 16
+  },
+  "photo": "data/images/2026-12-25-noon-alt.jpg",
+  "photo_credit": "Photo: Daniel Torok, Wikimedia Commons, Public domain",
+  "caption": "Radar, satellites and jets, NORAD says. For 71 years now.\n\nTrump and the first lady took kids' calls to NORAD's Santa Tracker line at Mar-a-Lago on Thursday, asking when Santa would reach their town. NORAD has followed the sleigh every December 24 for 71 years, since a child dialed a military hotline after a store ad misprinted the number. It says it uses satellites, jets and 49 radar stations.\n\nSource: BBC News\nPhoto: Daniel Torok, Wikimedia Commons, Public domain\n\nSwipe for what to say at age 6, at 12, and at 16.\n\nThe dinner table question: If you dialed a wrong number, would you play along or hang up? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #NORADSanta #DinnerTableNews"
+}
