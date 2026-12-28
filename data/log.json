@@ -8203,5 +8203,31 @@
   "publish_run": 52284935245,
   "published": "https://www.instagram.com/p/Dhfkp8mEQk0/",
   "published_at": "2026-12-28T13:07:38+0000"
+ },
+ {
+  "slug": "2026-12-28-noon",
+  "slot": "noon",
+  "date": "2026-12-28",
+  "category": "Good news",
+  "headline": "Serbia's students marched for two years. Now they govern.",
+  "cluster_headline": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+  "outlet": "PBS NewsHour",
+  "photo": true,
+  "photo_subject": "Novi dvor",
+  "cover_band": "8-12",
+  "ages_named": {
+   "5-7": 6,
+   "8-12": 10,
+   "13-17": 13
+  },
+  "publish_target": "2026-12-28T12:08-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-28-noon-alt",
+   "category": "World",
+   "headline": "21 died at a concert gate in Cameroon. Organisers held.",
+   "photo": false
+  },
+  "note": "Noon 2026-12-28. Run fired at 10:10 CT, an hour before the task's 11:10, for the 12:00 slot; the schedule is still pinned to UTC. Target drawn once at 10:11 CT: 2026-12-28T12:08-06:00. The stored headlines were the 11:13Z pull, five hours old, so fetch.yml was dispatched through gh api at 16:12Z (run 52334087576, success) and the 16:14Z pull merged before ranking. Rank after the refresh: #1 Little Havana celebrating the Cuba strikes, with Axios's drone photos (AP x2, Axios, BBC, PBS, 6 outlets, 11 items), #2 Trump refusing to sign the chip bill (5), #3 Serbia's student candidate Saicic winning the presidency, now with AP's early official tally confirming it (AP x2, BBC, PBS; 3 outlets, 4 items), #4 the Yaounde concert crush with the organisers detained (3), #5 Trump's Somalia remittance ban (3), #6 and #7 more Cuba strike coverage (2 each), #8 coast-to-coast storms (2), #9 a Sikh temple shooting in California (2), #10 experts calling the Cuba strike illegal (2), #11 Russian strikes on Ukraine (2), #12 Hasina barred from Bangladesh (2), #13 the US-Cuba timeline (2), #14 Japan's executions (2), #15 Eisenkot's 'firm hand' (2). The ISS spacewalk, the obvious Good news story in the stale ranking at #14, fell to #23 after the refresh, one outlet and a video page. Rule 3: the last Good news entry is 2026-12-26-evening and four stories have run since (12-27 morning, noon, evening, 12-28 morning), count 4, so this is the positive slot. The most uplifting cluster in the top 15 is #3: a movement that began with 16 dead under a station canopy spent two years asking who was responsible, won parliament in October and the presidency on Sunday, and the early official count confirms it. Labelled Good news. It was this morning's alternate, which never ran, so it stays fair game. Rule 1: #1, #6, #7, #10 and #13 are the Cuba strike that ran this morning; #2 ran last night. Rule 2: this morning's lead subject was the United States; Serbia is a new subject. Categories in the last seven days: Good news 4, World 3, Security 4, Government 2, Technology 1, Culture 1, Economy 1, Sports 1, Climate 1, Health 1. Rule 8: the positive slot takes the highest remaining cluster of any other category, which is #4, the crush, category World; it was 12-27-evening's alternate and never ran. Sources: the primary from PBS NewsHour's AP wire (8d67588ea8c4): Saicic, 65, chemistry professor at Belgrade university, the students' 86.6% claim, Vucic toppled after 14 years of his party's rule, SNS boycotting over detentions and investigations, lower turnout than 25 October, the president commanding the army with the executive role belonging to the prime minister, the Prva Iskra blasts of 12 December with 20 dead. The BBC (b6e9c58fef66) gave CRTA's 83.7%, no experience of politics, the Novi Sad canopy collapse of November 2024 with 16 dead, 13 accused and no trial date, sabotage not ruled out. The AP 'early official tally' piece (8bd13b09a0e9) has no text; its headline and the PBS summary's 'around 82% at fewer than half of polling stations' gave the summary's 'near 82%'. The school walkout and the hand kept up are ours. Alternate from the BBC (0eb6b66894ea): organisers detained, 21 dead and 31 injured all stable, minister Rene Emmanuel Sadi on the unofficial ticketing system and the 5,000 capacity significantly exceeded, the label cancelling the rest of the Africa tour. PBS's AP wire (a47c3da466f2) read for the 15,000 figure, which was dropped in favour of the BBC's capacity number. The classroom door and the fire drill are ours. Photos: the last two entries are evening Trump, morning none, so the rule allows one. Primary: commons.yml dispatched for Novi dvor, the president's seat in Belgrade, at 16:16Z (run 52334822193, success): Vanja Kovac, CC BY-SA 4.0, a single photograph, no photo_zoom needed. The same subject carried this morning's unpublished alternate; Saicic's only Commons image was refused as too small yesterday. Alternate: no photo, a crush with 21 dead has no subject that qualifies. Cover band 8-12 after this morning's 5-7; the primary drew 10 (and 6 and 13), the alternate 8 (and 6 and 17). Primary cover question 'Can students pick a president?', answer 'In Serbia, yes. They picked a professor and he won.' Alternate cover question 'Why did people get crushed?', answer 'Too many tickets, one gate. People at the front fell.' Render: the primary failed TOO LOW on 8-12 (48px) and 13-17 (13px, then 13 again); the scripts were cut to about 300 characters and the Try answers to one line. The alternate failed TOO LOW on 8-12 (83px) and 13-17 (24px); the same cuts. The alternate's cover question wrapped to three lines under a two-line headline and was shortened to one. The primary's 5-7 why line was a rule-of-three and was rewritten. Both exit 0, all ten slides looked at, both headlines two lines, both cover questions two lines. voice.py flagged nothing; site.py built clean. No card had room for the extra developmental sentence in why; it lives in why_long. Reel built for the primary after its last text change, 13.6s, no REEL line, caption 1,859 characters. Publish: no GitHub MCP tool in the session; publish.yml dispatched through gh api, as the previous runs."
  }
 ]
