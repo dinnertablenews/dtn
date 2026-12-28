@@ -8165,5 +8165,40 @@
   "publish_run": 52194525056,
   "published": "https://www.instagram.com/p/DheY413DAxQ/",
   "published_at": "2026-12-28T02:05:31+0000"
+ },
+ {
+  "slug": "2026-12-28-morning",
+  "slot": "morning",
+  "date": "2026-12-28",
+  "category": "Security",
+  "headline": "US jets struck a shipyard in Havana. Cuba calls it illegal.",
+  "cluster_headline": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+  "outlet": "PBS NewsHour",
+  "photo": false,
+  "photo_subject": null,
+  "cover_band": "5-7",
+  "ages_named": {
+   "5-7": 6,
+   "8-12": 9,
+   "13-17": 13
+  },
+  "publish_target": "2026-12-28T07:07-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2026-12-28-morning-alt",
+   "category": "World",
+   "headline": "Serbia's students picked a chemistry professor. He won.",
+   "photo": true,
+   "photo_subject": "Novi dvor",
+   "cluster_headline": "Serbia's student-led movement declares victory in presidential election",
+   "outlet": "BBC News",
+   "cover_band": "5-7",
+   "ages_named": {
+    "5-7": 7,
+    "8-12": 12,
+    "13-17": 17
+   }
+  },
+  "note": "Morning 2026-12-28. Run fired at 05:10 CT, an hour before the task's 06:10, for the 07:00 slot; the schedule is still pinned to UTC. Target drawn once at 05:11 CT: 2026-12-28T07:07-06:00. The stored headlines were the 08:15Z pull, three hours old, so fetch.yml was dispatched through gh api at 11:12Z (run 52282893187, success) and the 11:14Z pull merged before ranking. Rank: #1 Trump refusing to sign the chip bill (Axios, BBC, PBS, Semafor, The Hill; 5 outlets, 6 items), #2 the Yaounde concert crush, now with the organisers detained and a third Nigeria stampede in the cluster (AP x3, BBC, PBS; 3 outlets, 5 items), #3 Serbia's student movement winning the presidency (AP x2, BBC, PBS; 3), #4 Trump's plan to ban remittances to Somalia (Axios, BBC, The Hill; 3), #5 Russian attacks killing 12 in Ukraine with drone incursions in Poland and Moldova (AP, PBS, The Hill; 3), #6 the US strikes on Cuba, clustered under the AP timeline and 'what to know' pieces (AP x2, PBS x3; 2 outlets, 5 items), #7 Japan executing two death-row inmates (2), #8 the Somali remittances AP wire (2), #9 the Ecuador boat capsizing (2), #10 the nor'easter (2), #11 Eisenkot's 'firm hand' (2), #12 Congo's Ebola cases passing 14,000 (2), #13 marzipan pigs in Germany (1), #14 the ISS spacewalk (1), #15 the Hezbollah commander's funeral (1). Rule 3: the last Good news entry is 2026-12-26-evening and three stories have run since (12-27 morning, noon, evening), count 3; not the positive slot. Rule 1: #1 ran last night; #12 is the Ebola story that ran 12-27-noon; #15 is 12-27-morning's story. Rule 4 read mechanically gives #2, the crush, which was last night's alternate and fair game. The run took #6 instead, under the override: Trump announced at 08:35Z that F-35s had destroyed a naval shipyard in Havana, the most direct US action against Cuba since the Bay of Pigs, and the cluster sits at #6 only because it broke two hours before the pull and the ranker counts outlets, not weight. PBS's text is AP's own wire, so AP and PBS both carry it; the FAA shut Cuban airspace to US airlines; Democrats spent the weekend warning against it. It is the story every kid will hear about today, and the crush is a follow-up to a story that was already an alternate. Written in the log as a judgment call rather than a rule, so Dan can see it. Rule 2: no entry in today's log yet; lead subject the United States, no repeat. Category Security, as the 12-26-noon Finland missile and 12-27-morning Israel strike were. Categories in the last seven days: Good news 4, World 4, Security 3, Government 3, Sports 2, Technology 2, Science 1, Culture 2, Economy 1, Climate 1, Health 1. Rule 8: the primary is hard, so the alternate is the highest remaining cluster of another category that is not hard: #2 the crush is World and hard, #3 Serbia is World and not, so #3. The Somalia remittances story (#4, Government) shares the primary's lead subject anyway. Sources: the primary from PBS NewsHour's AP wire (a0e3fafce650): Trump's early-Monday announcement, 'precision strikes' to 'eliminate' a drone and missile program, 'not clear if Cuba has such a program' and no threat publicly highlighted by US military officials, the F-35s and the naval shipyard in the Port of Havana from the Pentagon, the Bay of Pigs comparison, Havana calm, the Ministry of Communications calling it a violation of international law, Rubio on the drones as a threat, Trump and Hegseth warning against retaliation and 'a much more powerful and severe attack', the sanctions, the oil blockade and the blackouts, the exercises a week earlier, and Democrats warning him over the weekend. The CARICOM piece (17d4bedc584e) was read but not used. 'A garage for boats' and the dimmer switch are ours. Alternate from the BBC (b6e9c58fef66): Saicic, 65, chemistry professor, no political experience, CRTA's 83.7%, lower turnout, the Novi Sad canopy collapse of November 2024 with 16 dead, 13 accused and no trial date, SNS fielding no candidate in protest at persecution, the president's five-year largely ceremonial term, the Baric blast of 12 December with 20 dead and 1,800 injured and sabotage not ruled out. PBS's AP wire (8d67588ea8c4) gave the students' own 86.6% claim, the party boycott and the 14 years. The 'over 80%' on the cards is the BBC's 83.7% rounded down. The school walkout and the hand kept up are ours. Photos: the last two entries are noon none, evening Trump, so the rule allows one. The primary has no subject that qualifies: Trump was last night's photo, and a postcard of Havana under a strike is not a photo of the story. Alternate: commons.yml dispatched for Radomir Saicic at 11:17Z (run 52283677920), the only Commons image is 225x300 and commons.py refused it as too small; redispatched for Novi dvor, the president's seat in Belgrade, at 11:19Z (run 52283975602, success): Vanja Kovac, CC BY-SA 4.0, a single photograph, no photo_zoom needed. photo_subject recorded as Novi dvor. Cover band 5-7 after last night's 13-17; the primary drew 6 (and 9 and 13), the alternate 7 (and 12 and 17). Primary cover question 'Are we at war with Cuba?', answer 'No. The US hit one shipyard and told Cuba not to hit back.' Alternate cover question 'Can students run a country?', answer 'In Serbia, now, yes. They chose a professor to be president.' Render: the primary failed TOO LOW on the 8-12 and 13-17 cards (83px each), then 13 and 48, then 13; the scripts were cut from about 335 to about 290 characters and the Try answers to one line. The alternate failed TOO LOW on 8-12 and 13-17 (142 and 127px) and WHY TOO LONG on 13-17 three times for a handful of characters; the same cuts, and the cover question shortened from three lines to two under a two-line headline, and a 13-17 question that wrapped shortened to one line. Both exit 0, all ten slides looked at, both headlines two lines, both cover questions two lines. voice.py flagged nothing on either post; site.py built clean. No card had room for the extra developmental sentence in why; it lives in why_long. Reel built for the primary after its last text change, 14.8s, no REEL line, caption 1,892 characters. Publish: no GitHub MCP tool in the session; publish.yml dispatched through gh api, as the previous runs."
  }
 ]

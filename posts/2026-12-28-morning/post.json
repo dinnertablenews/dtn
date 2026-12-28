@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-28",
+  "category": "Security",
+  "outlet": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+  "source_domain": "pbs.org/newshour",
+  "headline": "US jets struck a shipyard in Havana. Cuba calls it illegal.",
+  "summary": "Trump said early Monday that US F-35s had destroyed a naval shipyard in the Port of Havana, where he says Cuba was building attack drones. It is not clear Cuba has such a program. It is the most direct US action against Cuba since the Bay of Pigs, more than 60 years ago. Cuba's government called it a violation of international law.",
+  "cover_question": {
+    "band": "5-7",
+    "q": "Are we at war with Cuba?"
+  },
+  "cover_answer": "No. The US hit one shipyard and told Cuba not to hit back.",
+  "table_question": "Can you hit first because you think someone might hit you?",
+  "ages": {
+    "5-7": {
+      "shield": true,
+      "script": "Last night American warplanes bombed a shipyard in Havana, the capital of Cuba, an island south of Florida. A shipyard is where ships get built and fixed, like a garage for boats. The president says Cuba was making drones there that could hurt us. Cuba says it did nothing wrong. It was one place, one night, and you are safe.",
+      "why": "One place, one night. Only if they hear it first.",
+      "why_long": "A child this age takes one vivid feature for the whole event, and here the word is bombed, so the script gives the shipyard a job they know, a garage for boats, before anyone's reasons. Cantor found children fear what could reach them: it stays one place, one night. Expect 'will they bomb us back?' Honest answer: not so far."
+    },
+    "8-12": {
+      "chip": "Bring it up if it fits the day",
+      "script": "For months the US squeezed Cuba: more sanctions, then an oil blockade, so the lights went out across the island. Last week US ships drilled nearby. On Monday F-35 jets destroyed a naval shipyard in Havana, where Trump says Cuba built attack drones. A dimmer switch, turned up a notch at a time.",
+      "why": "Sanctions, drills, jets. Each notch was a choice.",
+      "why_long": "This age is working out chains of cause and effect, so the script runs the months in order: sanctions, oil blockade, blackouts, drills offshore, then jets. The dimmer switch makes each notch a choice someone made. Expect 'why now?' Honest answer: the article doesn't say, and nobody in it has shown Cuba had the drones."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Can a president bomb a country because he says it might threaten us? Trump says Cuba built attack drones at a Havana shipyard, so F-35s destroyed it on Monday. AP says it is not clear Cuba has such a program, and US officials have named no threat from Cuba all year. Who checks that claim?",
+      "why": "A claim and a gap. Let them find it.",
+      "why_long": "A teenager can hold two true things at once: the president says the drones were a threat, and no one in the article has shown they exist. The script sets the claim beside the gap and asks who checks it, Kuhn's argument as a practised skill. Expect 'is this legal?' Honest answer: Cuba says no, Rubio says yes, Congress wasn't asked."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Are we at war with Cuba?",
+        "a": "No. The US hit one shipyard and told Cuba not to hit back."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why did we bomb them?",
+        "a": "Trump says Cuba built attack drones there. No proof has been shown."
+      },
+      {
+        "q": "Will Cuba fight back?",
+        "a": "Trump warned a far bigger attack would follow if it did."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Is this legal?",
+        "a": "Cuba says it breaks international law. Rubio says the drones were a threat."
+      },
+      {
+        "q": "Does Congress get a say?",
+        "a": "Not yet. Democrats, in charge next month, warned him off all weekend."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#Cuba",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 6,
+    "8-12": 9,
+    "13-17": 13
+  },
+  "caption": "No. The US hit one shipyard and told Cuba not to hit back.\n\nTrump said early Monday that US F-35s had destroyed a naval shipyard in the Port of Havana, where he says Cuba was building attack drones. It is not clear Cuba has such a program. It is the most direct US action against Cuba since the Bay of Pigs, more than 60 years ago. Cuba's government called it a violation of international law.\n\nSource: PBS NewsHour\n\nSwipe for what to say at age 6, at 9, and at 13.\n\nThe dinner table question: Can you hit first because you think someone might hit you? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #Cuba #DinnerTableNews"
+}
