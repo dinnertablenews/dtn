@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-29",
+  "category": "Science",
+  "outlet": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/science/a-solar-eclipse-a-giant-asteroid-and-rover-moon-landings-2027-promises-another-big-year-in-space",
+  "source_domain": "pbs.org/newshour",
+  "headline": "A 6-minute eclipse, a half-mile asteroid, four astronauts.",
+  "summary": "NASA aims to launch Artemis III this summer: four astronauts orbit Earth to test two moon landers, one from SpaceX, one from Blue Origin. On August 2 a solar eclipse runs from Spain to Somalia with 6 minutes and 23 seconds of darkness, a mark that stands until 2114. Five days later a half-mile asteroid passes, no closer than the moon.",
+  "cover_question": {
+    "band": "8-12",
+    "q": "Why does this eclipse last so long?"
+  },
+  "cover_answer": "Near moon, far sun, long shadow. 6 minutes, 23 seconds.",
+  "table_question": "Would you rather see an eclipse or a moon landing?",
+  "ages": {
+    "5-7": {
+      "chip": "Good one to bring up",
+      "script": "Next summer the moon will slide in front of the sun, and in places like Egypt the day will go dark for six minutes, about as long as brushing your teeth three times. Four astronauts will fly up to practise with new moon landers. A big space rock will pass by too, farther away than the moon. Nothing is coming our way.",
+      "why": "Six minutes of dark, measured in toothbrushes. A six-year-old needs a thing they can picture, and brushing is one.",
+      "why_long": "A six-year-old takes one vivid feature for the whole, so the script gives them the sky going dark and measures it in something they do every night. Cantor says a passing rock frightens this age unless the distance is concrete, so it sits farther than the moon. Expect 'will it hit us?' Honest answer: no, it stays past the moon's path."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "In August the moon slides between Earth and the sun and blocks it for 6 minutes and 23 seconds. The moon will be near Earth and Earth far from the sun, so the shadow lingers, like a hand near a lamp casting a bigger shadow. Five days later a half-mile asteroid passes, no closer than the moon.",
+      "why": "Near moon, far sun, long shadow. Test it with a lamp. This age wants a cause it can check, and a lamp is one.",
+      "why_long": "This age is working out cause and effect, so the script hands them a chain they can check: a nearer moon and a farther sun make a longer eclipse, the way a hand near a lamp throws a bigger shadow. Expect 'how do they know the asteroid will miss?' Honest answer: its path is tracked and it stays outside the moon's orbit."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Would you race China to the moon? NASA is: Artemis III sends four astronauts up this summer to test landers from SpaceX and Blue Origin. The better one carries a crew to the moon's south pole by decade's end. Three huge rockets must launch within days. A plan, or a gamble?",
+      "why": "A race and a risk. Let them weigh both. A teenager can hold a goal and its cost at once.",
+      "why_long": "A teenager can hold two true things: NASA is back in a moon race it may not win, and the plan needs three huge rockets to fly within days of each other, a first, the pilot says. The script asks if that is a plan or a gamble. Expect 'why go back?' Honest answer: a moon base is the goal, the article says. Worth it? That is the argument."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Will the space rock hit us?",
+        "a": "No. It stays farther away than the moon. People will watch it go past with binoculars."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why does this eclipse last so long?",
+        "a": "A near moon and a far sun make a long shadow. Next longer one: 2114."
+      },
+      {
+        "q": "Can I see the eclipse?",
+        "a": "Not from here. Spain to Somalia on August 2, through Egypt."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Would you race China to the moon?",
+        "a": "NASA is. Four astronauts test two landers this summer."
+      },
+      {
+        "q": "What could go wrong?",
+        "a": "Three giant rockets within days of each other. Never been done."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#ArtemisIII",
+    "#DinnerTableNews"
+  ],
+  "photo_subject": "Space Launch System",
+  "ages_named": {
+    "5-7": 7,
+    "8-12": 8,
+    "13-17": 17
+  },
+  "photo": "data/images/2026-12-29-noon.jpg",
+  "photo_credit": "Photo: https://www.nasa.gov/marshall/, Wikimedia Commons, Public domain",
+  "caption": "Near moon, far sun, long shadow. 6 minutes, 23 seconds.\n\nNASA aims to launch Artemis III this summer: four astronauts orbit Earth to test two moon landers, one from SpaceX, one from Blue Origin. On August 2 a solar eclipse runs from Spain to Somalia with 6 minutes and 23 seconds of darkness, a mark that stands until 2114. Five days later a half-mile asteroid passes, no closer than the moon.\n\nSource: PBS NewsHour\nPhoto: https://www.nasa.gov/marshall/, Wikimedia Commons, Public domain\n\nSwipe for what to say at age 7, at 8, and at 17.\n\nThe dinner table question: Would you rather see an eclipse or a moon landing? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #ArtemisIII #DinnerTableNews"
+}
