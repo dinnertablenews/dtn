@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-30",
+  "category": "Technology",
+  "outlet": "BBC News",
+  "source_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+  "source_domain": "bbc.com",
+  "headline": "A hacker stole Google's AI code over Christmas.",
+  "summary": "Google says a hacker broke into a testing platform on December 24 and 25 and copied the code behind two Gemini 4 models, Hydrogen and Carbon. The way in was one employee's credential, such as a password. Google blocked the access, says no customer data was touched, and is working with the FBI. The FBI declined to comment.",
+  "cover_question": {
+    "band": "5-7",
+    "q": "How do you steal a computer brain?"
+  },
+  "cover_answer": "You copy it. Google still has its code. So does the thief.",
+  "table_question": "If someone copies your homework, have they stolen it?",
+  "ages": {
+    "5-7": {
+      "chip": "Good one to bring up",
+      "script": "Google makes computer programs that answer questions. Over Christmas someone sneaked into Google's computers with a worker's password and copied the instructions for its newest one. It is like taking a photo of a secret recipe: Google still has it, but now someone else does too. Nobody was hurt, and the police are looking.",
+      "why": "A photographed recipe is theft a six-year-old gets. Google still having it is the surprise.",
+      "why_long": "A six-year-old reasons from objects, and code is not one, so the script turns it into a recipe someone photographed: the owner keeps it and the thief has it too. That is the one idea the story needs. Expect 'did they take Google's money?' Honest answer: no, they took instructions, and Google says its products still work."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "Google tested two new Gemini AI models in a test area of its computers. On December 24 and 25 a hacker got in with one employee's login, like a borrowed key, and copied the code. Google locked the door, called the FBI, and says no customer data was touched. A rival with that code could catch up.",
+      "why": "One borrowed key, one locked door. A chain from a password to the FBI.",
+      "why_long": "This age is working out cause and effect, so the script runs the chain: one login, a way in, copied code, a locked door, the FBI. The borrowed key makes the password at home real. Expect 'can they make their own Google now?' Honest answer: stolen code can help a rival, the BBC was told. Who has it, nobody knows."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "If one password can open Google, what does yours open? A hacker used one employee's credential over Christmas to copy the code behind two Gemini 4 models. Google kept its code; so did the thief, and the FBI is looking. Second: is copying theft, if nothing went missing?",
+      "why": "What a password is worth, and whether copying is theft. Stakes they own.",
+      "why_long": "A teenager can hold two true things: Google lost nothing it still has, and a stranger now holds code that took years to build. The script asks whether that is theft, then turns it on their own passwords, a stake they own. Expect 'was it China?' Honest answer: Google has not said who, and the FBI declined to comment."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "How do you steal a computer brain?",
+        "a": "You copy its instructions, like photographing a recipe. Google still has it. So does the sneak."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "How did the hacker get in?",
+        "a": "One employee's login, Google says. Like a borrowed key."
+      },
+      {
+        "q": "Did they steal people's stuff too?",
+        "a": "Google says no: no customer data was touched."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "What does my password open?",
+        "a": "Email, photos, school accounts. Google's lesson applies at your desk."
+      },
+      {
+        "q": "Is copying code even theft?",
+        "a": "Google still has the code. A rival with a copy could catch up."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#GoogleGemini",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 6,
+    "8-12": 9,
+    "13-17": 17
+  },
+  "caption": "You copy it. Google still has its code. So does the thief.\n\nGoogle says a hacker broke into a testing platform on December 24 and 25 and copied the code behind two Gemini 4 models, Hydrogen and Carbon. The way in was one employee's credential, such as a password. Google blocked the access, says no customer data was touched, and is working with the FBI. The FBI declined to comment.\n\nSource: BBC News\n\nSwipe for what to say at age 6, at 9, and at 17.\n\nThe dinner table question: If someone copies your homework, have they stolen it? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #GoogleGemini #DinnerTableNews"
+}
