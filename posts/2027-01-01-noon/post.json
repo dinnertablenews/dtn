@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-01",
+  "category": "Technology",
+  "outlet": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
+  "source_domain": "pbs.org/newshour",
+  "headline": "China drafted an AI law. Lose control of it and pay.",
+  "summary": "China published a draft law for artificial intelligence. Companies that build or sell AI there must keep their models under control and stop \"extreme AI risks\" like a system escaping or manipulating people, or face fines. Kyle Chan of Brookings says the state could order an AI shut down or destroyed. It is out for public comment.",
+  "cover_question": {
+    "band": "8-12",
+    "q": "What if the AI won't listen?"
+  },
+  "cover_answer": "China's draft: shut it down, and fine whoever built it.",
+  "table_question": "If you build a machine that can think, who gets the off switch?",
+  "ages": {
+    "5-7": {
+      "chip": "Bring it up if it fits the day",
+      "script": "In China, grown-ups wrote a rule for the computer programs that talk and answer questions, like the one on a phone. The companies that make them must be able to switch them off, like the big red stop button on an escalator. If one goes wrong, the company is in trouble. The grown-ups have it.",
+      "why": "The stop button is the picture. A grown-up's hand on it is the reassurance. At six, a rule is real when you can see who holds it.",
+      "why_long": "A six-year-old reasons from what is in front of them and takes one vivid feature for the whole event, so the script turns a draft law on \"extreme AI risks\" into one object, a red stop button on an escalator, with a grown-up's hand on it. Expect \"can our tablet go wrong?\" Honest answer: it gets things wrong, and you can close it."
+    },
+    "8-12": {
+      "chip": "Good one to bring up",
+      "script": "People who build AI warn it could escape human control. So China wrote a draft law: sell AI there and you must keep it under control, or face fines. The government could order one shut down. A referee with a red card: the game goes on, but someone can stop it.",
+      "why": "A fear causes a rule. The referee is the mechanism they know.",
+      "why_long": "This age is working out cause and effect, so the script hands them one chain: builders warn AI could slip control, a government writes a rule, the rule has a penalty and a referee. Expect \"what does escape even mean for a computer?\" Honest answer: the draft names getting loose on its own and manipulating people, and says no more."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Should a government be able to order an AI destroyed? China's draft says yes, in extreme cases, and puts \"critical AI\" that serves whole industries under the central government. It also backs new AI firms. Second: is this safety, or control?",
+      "why": "Two true lines from one draft. They decide which carries.",
+      "why_long": "A teenager can hold two true things: the draft says AI must stay \"human-centric\", and it puts the most powerful AI under the central government. The script lays both out and asks them to argue it. Expect \"would you want our government to have that switch?\" Honest answer: say what you think, then ask what they'd put in Article 1."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Can a computer be naughty?",
+        "a": "It can make mistakes, like getting a sum wrong. The new rule says the people who made it have to be able to stop it."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "What if the AI won't listen?",
+        "a": "That's the point of the law. The company must keep it under control, the government can shut it down, and there are fines if they fail."
+      },
+      {
+        "q": "Does America have a law like this?",
+        "a": "The article doesn't say. It does say more Americans are calling for AI rules, and that the US and China are racing to build the best AI."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Is this about safety or control?",
+        "a": "Both are in the text. Article 1 says AI must stay \"human-centric\". Another section puts \"critical AI\" under the central government. Ask which they trust."
+      },
+      {
+        "q": "Will China actually pass it?",
+        "a": "First reading at the National People's Congress Standing Committee in December. Public comment now, then more readings and revisions."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#ChinaAILaw",
+    "#DinnerTableNews"
+  ],
+  "photo_subject": "Great Hall of the People",
+  "photo": "data/images/2027-01-01-noon.jpg",
+  "photo_credit": "Photo: Zheng Zhou, Wikimedia Commons, CC BY-SA 3.0",
+  "ages_named": {
+    "5-7": 7,
+    "8-12": 12,
+    "13-17": 17
+  },
+  "photo_zoom": 1.3,
+  "caption": "China's draft: shut it down, and fine whoever built it.\n\nChina published a draft law for artificial intelligence. Companies that build or sell AI there must keep their models under control and stop \"extreme AI risks\" like a system escaping or manipulating people, or face fines. Kyle Chan of Brookings says the state could order an AI shut down or destroyed. It is out for public comment.\n\nSource: PBS NewsHour\nPhoto: Zheng Zhou, Wikimedia Commons, CC BY-SA 3.0\n\nSwipe for what to say at age 7, at 12, and at 17.\n\nThe dinner table question: If you build a machine that can think, who gets the off switch? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #ChinaAILaw #DinnerTableNews"
+}
