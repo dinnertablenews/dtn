@@ -8540,5 +8540,40 @@
   "publish_run": 53062105889,
   "published": "https://www.instagram.com/p/DhoruS5Fu_N/",
   "published_at": "2027-01-01T02:02:31+0000"
+ },
+ {
+  "slug": "2027-01-01-morning",
+  "slot": "morning",
+  "date": "2027-01-01",
+  "category": "World",
+  "headline": "Snow buried a Kashmir village. 30 dead, dozens missing.",
+  "cluster_headline": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
+  "outlet": "BBC News",
+  "photo": false,
+  "photo_subject": null,
+  "cover_band": "5-7",
+  "ages_named": {
+   "5-7": 6,
+   "8-12": 9,
+   "13-17": 15
+  },
+  "publish_target": "2027-01-01T07:10-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2027-01-01-morning-alt",
+   "category": "Government",
+   "headline": "Trump gave the EPA chief a second job: UN ambassador.",
+   "photo": false,
+   "photo_subject": null,
+   "cluster_headline": "Trump names Lee Zeldin as new UN ambassador",
+   "outlet": "Axios",
+   "cover_band": "5-7",
+   "ages_named": {
+    "5-7": 6,
+    "8-12": 11,
+    "13-17": 17
+   }
+  },
+  "note": "Morning 2027-01-01. Run fired at 05:10 CT, an hour before the task's 06:10, for the 07:00 slot; the schedule is still pinned to UTC. Target drawn once at 05:11 CT: 2027-01-01T07:10-06:00. The stored headlines were the 08:27Z pull, so fetch.yml was dispatched through gh api at 11:12Z (run 53130311838, success) and the 11:14Z pull merged before ranking. No GitHub MCP tool in the session; gh api did the dispatches, as on the previous runs. Rank after the refresh: #1 Trump signing the Chinese car ban (AP, BBC, PBS, The Hill; 4 outlets), #2 the Kashmir avalanche, 30 to 65 dead (AP, BBC, PBS; 3 outlets, 5 items), #3 Trump on Iran, 'nothing imminent' (3), #4 Zeldin named acting UN ambassador (3), #5 the Russia-Ukraine New Year ceasefire and prisoner swap (3), #6 the NCPC approving Trump's DC golf course (3), #7 the California storm (2), #8 Xi and Lai on Taiwan (2), #9 the Rose Parade going ahead Saturday (2), #10 Israeli strikes in Gaza (2), #11 the Rose Parade postponed (2), #12 the Cuba anti-communist probes (2), #13 Macron's farewell address (2), #14 Cuba releasing an activist (2), #15 the aviation safety bill (2). Rule 3: the last Good news entry is 2026-12-31-evening and nothing has run since, count 0, so this is not the positive slot. Rule 4: #1 ran 2026-12-31-morning under rule 1, so morning takes #2, the avalanche in GG Sheikh, Gurez valley. Category World, lead subject Kashmir, nothing in today's log. A hard story: shield on 5-7. Rule 8: the highest remaining cluster of another category passing rules 1, 2 and 6 is #3 (Security, Trump weighing Iran strikes) level with #4 (Government, Zeldin); the primary is hard, so the rule's preference for an alternate that is not takes #4, Zeldin doubling as acting UN ambassador while keeping the EPA. Not hard: no shield. #3 stays in the pool, as does #6, the DC golf course. Sources: the primary from the BBC's second-day piece (a7749593784f): more than 30 dead and dozens missing per the Indian Army, a federal minister's 65, GG Sheikh in Gurez valley, the army opening a route on day two, helicopters unable to land, police reaching the village on foot, Abdullah on the network being down and the army not knowing, neighbours' 27 December, the Bandipora protest alleging official lapses, the heaviest snow in several years, 'an avalanche of this scale in December is unusual' (the BBC's local-media experts, not named). PBS NewsHour's AP wire (db725910aa79) gave the road that closes November through May and the stocking-up, the Srinagar protest and Jameed Ahmed's 'They romanticize the snow and its beauty, but we are the ones who bear the brunt of it', and 'heaviest in a decade'. The BBC's first-day piece (07c35b44f1c1) gave the rotor-gust fear and the Razdan Pass. The 13-17 script shortens the Ahmed quote to 'They romanticize the snow, but we bear the brunt of it.' The wave of snow and the ship at sea are ours. AP's own items had no text. Alternate from Axios (32c64d9810f5), the only article in the cluster with text: Zeldin doubling as acting UN ambassador effective immediately, Waltz to press secretary Friday as the third of the term, Rubio holding secretary of state and national security adviser, 'multiple powerful government positions to individual loyalists', the repeal of the greenhouse gas finding, Guterres's term ending Thursday with no successor agreed and the US veto. The Hill's RSS summaries (378eba7a5ce1, d13e2a783f41) confirmed he keeps the EPA. Class captain and safety patrol, and the substitute covering two classrooms, are ours. Photos: the last two entries both had photos, so none on either post under the photo rule; the primary is a death story in any case, and the alternate would have been Lee Zeldin. Cover band 5-7 after evening's 13-17; the primary drew 6 (and 9 and 15), the alternate 6 (and 10 and 15). Primary cover question 'Can snow really bury a house?', answer 'Yes, when a whole mountainside of it slides at once.' Alternate cover question 'Can one person have two jobs?', answer 'Yes. He runs the EPA and now speaks for the US at the UN.' Render: the primary failed TOO LOW on 8-12 and 13-17 (120 and 142px over) and WHY TOO LONG on 13-17; the scripts were cut from about 330-360 to about 255-260 characters over four passes and the why_long lines trimmed under the 329-character summary. The alternate failed TOO LOW on 8-12 and 13-17 (83 and 118px) and WHY TOO LONG on 5-7 then 13-17 three times; scripts cut to 231 and 249, why_long lines to 300-316 against a 318-character summary. A straight single quote on the alternate's 13-17 'acting' question was swapped for double quotes. The extra developmental sentence in why fit on both 5-7 cards; on the 8-12 and 13-17 cards it ran 2px over and was dropped. Both exit 0, all ten slides looked at, both headlines two lines, both cover questions two lines. voice.py flagged nothing; site.py built clean. Reel built for the primary after its last text change, 13.9s, no REEL line, caption 1,786 characters."
  }
 ]
