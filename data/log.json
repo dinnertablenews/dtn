@@ -8654,5 +8654,40 @@
   "publish_run": 53222385432,
   "published": "https://www.instagram.com/p/DhrPYJcFWHz/",
   "published_at": "2027-01-02T01:52:33+0000"
+ },
+ {
+  "slug": "2027-01-02-morning",
+  "slot": "morning",
+  "date": "2027-01-02",
+  "category": "Government",
+  "headline": "Mike Waltz takes the podium. The 37th press secretary.",
+  "cluster_headline": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+  "outlet": "PBS NewsHour",
+  "photo": true,
+  "photo_subject": "Mike Waltz",
+  "cover_band": "5-7",
+  "ages_named": {
+   "5-7": 6,
+   "8-12": 11,
+   "13-17": 13
+  },
+  "publish_target": "2027-01-02T07:08-06:00",
+  "chosen": "primary",
+  "alternate": {
+   "folder": "posts/2027-01-02-morning-alt",
+   "category": "Security",
+   "headline": "A truck blew up in Manhattan. A propane stove. 8 hurt.",
+   "photo": false,
+   "photo_subject": null,
+   "cluster_headline": "Propane tank on truck's makeshift stove blamed for NYC explosion that injured 8",
+   "outlet": "PBS NewsHour",
+   "cover_band": "5-7",
+   "ages_named": {
+    "5-7": 6,
+    "8-12": 11,
+    "13-17": 16
+   }
+  },
+  "note": "Morning 2027-01-02. Run fired at 05:10 CT, an hour before the task's 06:10, for the 07:00 slot; the schedule is still pinned to UTC. Target drawn once at 05:11 CT: 2027-01-02T07:08-06:00. No GitHub MCP tool in the session; gh api did the dispatches, as on the previous runs. The session opened on a claude/ working branch; the run checked out main. The stored headlines were the 06:29Z pull, nearly five hours old, so fetch.yml was dispatched through gh api at 11:13Z (run 53289360749, success) and the 11:16Z pull was re-ranked before the picks were final; the order did not change. Rank: #1 the US and Israel striking Iran (AP, Axios, BBC, PBS, Semafor, The Hill; 6 outlets, 15 items), #2 a mixed cluster of the White House declassifying Iran intelligence, Jim Himes on retaliation, and Mike Waltz becoming press secretary (AP, PBS, The Hill; 3 outlets, 4 items), #3 the California storm and the Rose Bowl postponement (3), #4 the 'Mother of All Bombs' dropped on Iran (3), #5 the NYC propane truck explosion (AP, BBC, PBS, The Hill after the refresh; 3 outlets, 3 items), #6 Trump's chemical-weapons justification and Fetterman backing the strikes (2), #7 the Crans-Montana fire anniversary (2), #8 where things stand on Iran (2), #9 Cuba on the drones the US hit (2), #10 Gaza strikes (2), #11 Newsom opting California into federal school choice (2), #12 Brendan Dassey's commutation (2), #13 the national parks repair bill (2), #14 Louie Perez of Los Lobos dying at 73 (2), #15 Kashmir avalanche survivors (2). Rule 3: the last Good news entry is 2026-12-31-evening and three stories have run since, count 3, so this is not the positive slot; noon is fifth. Rule 4 and rule 1: #1 ran yesterday evening (2027-01-01-evening, the Iran strikes); #4, #6 and #8 are the same event with the headline moved on, skipped. #2 is next. Its lead item with text is Waltz formally taking over as press secretary on Friday, yesterday's evening alternate, which never ran and stays fair game. Primary: Waltz, category Government, lead subject Waltz, today's log empty. #3 is the storm that postponed the Rose Parade, which ran 2026-12-31-noon; the Rose Bowl is the same event moved on, skipped as on the previous run. #15 is the Kashmir avalanche, which ran 2027-01-01-morning. Rule 8: the highest remaining cluster not Government and not Iran is #5, the East Village propane truck explosion, category Security, no lead subject. The primary is not a hard story, so no preference applies; the alternate is hard, shield on its 5-7 card. #7, #9, #10, #11, #12, #13 and #14 stay in the pool (#11 and #13 are Government, same as the primary). Sources: the primary from PBS NewsHour's AP wire (b31575be8eec, the only article in the cluster with text, 6,000 characters, cut off after Karoline Leavitt's departure): 37th press secretary, formally takes over Friday, named in early December, 52, former Green Beret and congressman, national security adviser until the Signal chat with The Atlantic's editor he called a mistake, Trump making him UN ambassador rather than firing him, Sean Spicer on policy depth, his stated aim of reining in a press corps he calls biased and explaining policy to ordinary Americans, Democrats controlling both chambers, and the White House essentially without a press secretary since Leavitt stepped down in late August. The classroom messenger and the captain at the post-game interview are ours. Alternate from PBS NewsHour's AP wire (1deb8cfd060a, 1,589 characters): box truck on an East Village street, shortly after 11:30 a.m. Friday, at least eight injured, five to hospital, two severe, walls and roof blown out, five buildings with windows blown out, police calling it accidental with 'no evidence of nefarious intent', the person operating the propane stove in the cargo area taken into custody, the bomb squad on scene, fire crews responding within four minutes, and the mayor's post. The leak-closed-space-spark chain and 'quicker than brushing your teeth' are ours; nobody in custody is named, and the article names no one. Photos: the last two entries were one and none, so photos allowed. Primary photo_subject 'Mike Waltz' (commons.yml run 53289511902 through gh api, his official UN ambassador portrait, public domain, credited to the United States Mission to the United Nations), a single headshot, no zoom needed; not in the last three entries' photo subjects (Great Hall of the People, none, none). The alternate has no public-figure subject, so no photo. Cover band 5-7 after yesterday evening's 13-17; the primary drew {\"5-7\": 6, \"8-12\": 11, \"13-17\": 13}, the alternate {\"5-7\": 6, \"8-12\": 11, \"13-17\": 16}. Primary cover question 'Who talks for the president?', answer 'Mike Waltz, from Friday. He takes the questions, all day.' Alternate cover question 'Could a truck blow up on our street?', answer 'Almost never. Someone was cooking on a stove in a truck.' Render: the primary passed on the first pass; its first cover question ran three lines under a two-line headline, so it was shortened, and the extra developmental sentence fit on the 5-7 card and tipped 8-12 and 13-17 over by 2px, so it was dropped there. The alternate failed three times, WHY TOO LONG on all three bands and TOO LOW on 8-12 and 13-17 (61px over); the 8-12 and 13-17 scripts were cut from 331 and 337 to 259 and 250, the why lines to one sentence, and the why_long lines trimmed under the 319-character summary. Both exit 0, all ten slides looked at, both headlines two lines, both cover questions two lines. voice.py flagged nothing on either."
  }
 ]

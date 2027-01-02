@@ -1,0 +1,75 @@
+{
+  "date": "2027-01-02",
+  "category": "Security",
+  "outlet": "PBS NewsHour",
+  "source_url": "https://www.pbs.org/newshour/nation/small-truck-explosion-on-new-york-street-injures-8-fdny-says",
+  "source_domain": "pbs.org/newshour",
+  "headline": "A truck blew up in Manhattan. A propane stove. 8 hurt.",
+  "summary": "A box truck parked on an East Village street exploded just after 11:30 a.m. Friday, blowing out its walls and roof and the windows of five buildings. Eight people were hurt, two of them badly. Police blamed a propane stove someone was running in the cargo area, called it an accident, and took that person into custody.",
+  "cover_question": {
+    "band": "5-7",
+    "q": "Could a truck blow up on our street?"
+  },
+  "cover_answer": "Almost never. Someone was cooking on a stove in a truck.",
+  "table_question": "Which safety rule at home would you never skip, even once?",
+  "ages": {
+    "5-7": {
+      "shield": true,
+      "script": "A truck parked on a street in New York blew up yesterday because someone was cooking on a gas stove inside it. Eight people got hurt and doctors are looking after them. Firefighters got there in four minutes, quicker than brushing your teeth. The grown-ups have it.",
+      "why": "One cause a child can picture, a stove where it shouldn't be, and the firefighters' four minutes to hold on to. A six-year-old takes the loudest detail for the whole event, so give them the helpers first.",
+      "why_long": "A six-year-old takes one vivid feature for the whole event, here the bang. So the script hands them a cause they can picture, a stove where a stove should not be, and the firefighters' four minutes to hold instead. Expect \"did anyone die?\" Honest answer: no. Eight hurt, two badly, and the hospital has them."
+    },
+    "8-12": {
+      "chip": "Bring it up if it fits the day",
+      "script": "Someone ran a propane stove in the back of a box truck in Manhattan. Propane leaks, fills a closed space, and a spark sets it off. The blast took the truck's walls off and blew out five buildings' windows. Police called it an accident and still held the cook.",
+      "why": "Leak, closed space, spark: a chain they can check against the kitchen.",
+      "why_long": "This age builds chains of cause and effect, so the script gives them one with three links: a leak, a closed box, a spark. A truck is not a kitchen is a rule they can test, and custody after an accident shows a broken rule still counts. Expect \"is it their fault if they didn't mean it?\" Honest answer: partly, yes."
+    },
+    "13-17": {
+      "chip": "Ask first, then talk",
+      "script": "Police found no evidence of \"nefarious intent,\" and still took the person running the stove into custody. What is the charge when nobody meant it? Second: the bomb squad went anyway. Caution, or a city knowing how a blast reads before the facts land?",
+      "why": "Intent against harm, and what a city does before it knows what it was.",
+      "why_long": "A teenager can hold two true things at once: nobody meant this, and someone is in custody for it. The script asks what the law should do with that gap, then adds a bomb squad sent to an accident and a mayor posting within hours. Expect \"would you have arrested them?\" Honest answer: say what you think, then listen."
+    }
+  },
+  "questions": {
+    "5-7": [
+      {
+        "q": "Could a truck blow up on our street?",
+        "a": "Almost never. This happened because someone cooked on a gas stove inside a closed truck. Nobody does that on our street."
+      }
+    ],
+    "8-12": [
+      {
+        "q": "Why does propane explode?",
+        "a": "It is a gas that burns. Leaking into a closed space like a truck, it builds up until one spark sets all of it off at once."
+      },
+      {
+        "q": "Did they arrest someone?",
+        "a": "Police took the person running the stove into custody. They also said it was an accident, with no sign anyone meant harm."
+      }
+    ],
+    "13-17": [
+      {
+        "q": "Why send the bomb squad for an accident?",
+        "a": "They did not know it was one yet. A truck blast in Manhattan gets the bomb squad first and the explanation after."
+      },
+      {
+        "q": "Is it a crime if nobody meant it?",
+        "a": "Police said no sign of bad intent, and still took the person into custody. What the charge is, if any, the article does not say."
+      }
+    ]
+  },
+  "hashtags": [
+    "#Parenting",
+    "#KidsAndNews",
+    "#EastVillage",
+    "#DinnerTableNews"
+  ],
+  "ages_named": {
+    "5-7": 6,
+    "8-12": 11,
+    "13-17": 16
+  },
+  "caption": "Almost never. Someone was cooking on a stove in a truck.\n\nA box truck parked on an East Village street exploded just after 11:30 a.m. Friday, blowing out its walls and roof and the windows of five buildings. Eight people were hurt, two of them badly. Police blamed a propane stove someone was running in the cargo area, called it an accident, and took that person into custody.\n\nSource: PBS NewsHour\n\nSwipe for what to say at age 6, at 11, and at 16.\n\nThe dinner table question: Which safety rule at home would you never skip, even once? Tell us what your kid said, and how old they are.\n\n#Parenting #KidsAndNews #EastVillage #DinnerTableNews"
+}
